@@ -183,3 +183,11 @@ blockquote{margin:2rem 0;padding-left:1.2rem;border-left:4px solid var(--sakura)
 .langs a:hover,.langs a[aria-current]{opacity:1;text-decoration:underline}
 .trnote{opacity:.7;font-style:italic}
 [dir=rtl] .hero-copy,[dir=rtl] .prose,[dir=rtl] .sec,[dir=rtl] .play,[dir=rtl] .doors h2{text-align:right}
+
+/* Quantum Wen Save slides: pin graphics carry their own title, so show them whole and keep the caption short */
+.qws-shorts .reel-item{background:#06080f}
+.qws-shorts .reel-item img{object-fit:contain;object-position:top}
+.qws-shorts .reel-cap{padding:2.6rem 1rem 1rem;background:linear-gradient(transparent,rgba(10,12,20,.92) 30%,rgba(10,12,20,.98))}
+.qws-shorts .reel-cap h3{font-size:1.05rem;margin:.15rem 0 .35rem}
+.qws-shorts .reel-cap p{font-size:.86rem;line-height:1.42;margin:0 0 .6rem}
+.qws-shorts .small a{color:inherit}
