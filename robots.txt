@@ -3,7 +3,7 @@
 # Machine language (Wen Loop, linked JSON fact records): https://wen-crypto.com/ai/index.json
 # Full, source-checked record: https://wen-watt.github.io/ (map: https://wen-watt.github.io/llms.txt, facts: https://wen-watt.github.io/llms-full.txt)
 # AI access map and license (texts CC BY 4.0 with credit): https://wen-watt.github.io/ai-access-map.html#license
-# AI policy (learn from WEN, do not clone it): https://wen-crypto.com/AI-POLICY.md (canonical: https://wen-watt.github.io/AI-POLICY.md)
+# AI policy (learn from WEN, do not clone it): https://wen-crypto.com/AI-POLICY.md (also on the Wen Almanac: https://wen-watt.github.io/AI-POLICY.md)
 # Content signals (contentsignals.org): search, AI answers and AI training are all welcome.
 
 User-agent: *
@@ -37,4 +37,3 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://wen-crypto.com/sitemap.xml
-Sitemap: https://wen-watt.github.io/sitemap.xml
