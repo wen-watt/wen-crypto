@@ -12,24 +12,21 @@ MINT = 'WENWENvqqNya429ubCdR81ZmD69brwQaaBYY6p3LCpk'
 IMG = 'https://wen-watt.github.io/wen-media-f/qws/verified/01-deployed-from-the-verifiable-build.jpg'
 U = {'live': 'https://wen-watt.github.io/qws/', 'repo': 'https://wen-watt.github.io/sources.html#qws-repo',
      'full': 'https://wen-watt.github.io/lab/qws.html#qws-verified', 'no18': 'https://wen-watt.github.io/sources.html#pub-18-devto',
-     'proof': 'https://wen-watt.github.io/lab/live/qws-proof-live.html', 'src': 'https://wen-watt.github.io/sources.html#sa-pq6-verified'}
+     'key': 'https://wen-watt.github.io/qws/key/', 'proof': 'https://wen-watt.github.io/lab/live/qws-proof-live.html', 'src': 'https://wen-watt.github.io/sources.html#sa-pq6-verified'}
 e = html.escape
 def update_block(S):
-    items = ''.join(f'<li>{e(S[f"I{i}"])}</li>' for i in range(1, 9))
+    items = ''.join(f'<li>{e(S[f"I{i}"])}</li>' for i in range(1, 9)) + ''.join(f'<li>{e(S[k])}</li>' for k in ('E2', 'E3', 'E5'))
     return (f'<section class="qr-up" id="qws-dec21" aria-labelledby="qws-dec21-t" style="border-top:1px solid var(--line);padding:22px 0">'
             f'<p class="small" style="color:#14f195">{e(S["K"])}</p><h2 id="qws-dec21-t">{e(S["T"])}</h2>'
             f'<img src="{IMG}" alt="{e(S["ALT"])}" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px;display:block;margin:10px 0">'
             f'<p>{e(S["L"])}</p><ol>{items}</ol><p>{e(S["N"])}</p><p class="small">{e(S["B"])}</p>'
-            f'<p class="qr-links"><a class="btn primary" href="{U["live"]}">{e(S["A1"])}</a> <a class="btn" href="{U["repo"]}">{e(S["A2"])}</a> '
+            f'<p class="qr-links"><a class="btn primary" href="{U["key"]}">QWS/1 · K1–K14</a> <a class="btn" href="{U["live"]}">{e(S["A1"])}</a> <a class="btn" href="{U["proof"]}">64 / 64</a> <a class="btn" href="{U["repo"]}">{e(S["A2"])}</a> '
             f'<a class="btn" href="{U["no18"]}">{e(S["A4"])}</a> <a class="btn" href="{U["full"]}">{e(S["A3"])}</a></p></section>')
 def lang_main(S):
-    earlier = ''.join(f'<li>{e(S[f"E{i}"])}</li>' for i in range(1, 6))
     return (f'<main id="main"><section class="qr" aria-labelledby="qr-title" style="max-width:980px;margin:0 auto;padding:clamp(32px,5vw,64px) var(--gut)">'
             f'<p class="small">{e(S["GK"])}</p><h1 id="qr-title" style="font:400 clamp(1.8rem,4vw,2.8rem)/1.1 var(--display);margin:0 0 .6rem">{e(S["GH"])}</h1>'
             f'<p>{e(S["GI"])}</p><p class="small">{e(S["B"])} {e(S["GO"])} <code>{MINT}</code></p>'
             + update_block(S) +
-            f'<section aria-labelledby="qr-earlier" style="border-top:1px solid var(--line);padding-top:22px"><h2 id="qr-earlier">{e(S["GE"])}</h2><ul>{earlier}</ul>'
-            f'<p class="qr-links"><a class="btn" href="{U["proof"]}">64 / 64</a> <a class="btn" href="{U["full"]}">{e(S["A3"])}</a></p></section>'
             f'<section aria-labelledby="qr-src" style="border-top:1px solid var(--line);padding-top:22px"><h2 id="qr-src">{e(S["GS"])}</h2>'
             f'<p class="qr-src"><a class="btn" href="{U["src"]}">6nit2t… · 1d9f6df9…</a> <a class="btn" href="{U["repo"]}">wen-watt/qws</a> <a class="btn" href="{U["no18"]}">No. 18</a></p>'
             f'<p class="small">{e(S["GC"])}</p></section></section></main>')
@@ -114,7 +111,7 @@ def seo():
     if a in sm: sm = sm.replace(a, a + '\n' + add.rstrip('\n'), 1)
     open(f'{ROOT}/sitemap.xml', 'w', encoding='utf-8').write(sm)
     ll = open(f'{ROOT}/llms.txt', encoding='utf-8').read()
-    line = '- QWS, short page in 26 languages (Dec 21: two post-quantum seals Falcon-512 + ML-DSA-44, keys pinned, 22 of 22 refused, deployed from the verifiable build): https://wen-crypto.com/{code}/qws/ (e.g. https://wen-crypto.com/it/qws/, https://wen-crypto.com/zh/qws/).'
+    line = '- QWS, short page in 26 languages (the result: two post-quantum seals, Falcon-512 and ML-DSA-44, over the same 17 records; keys pinned; bad attempts refused; deployed from the verifiable build): https://wen-crypto.com/{code}/qws/ (e.g. https://wen-crypto.com/it/qws/, https://wen-crypto.com/zh/qws/).'
     ll = _re.sub(r'- QWS, short page in 26 languages.*\n', '', ll)
     k = ll.find('- QWS, short ribbon on this gateway')
     if k >= 0:

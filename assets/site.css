@@ -18,6 +18,8 @@ img{max-width:100%;height:auto;display:block}
 code{font:.9em/1.4 ui-monospace,Menlo,monospace;background:var(--deep);padding:.1em .35em;border-radius:4px;overflow-wrap:anywhere}
 .skip{position:absolute;left:-999px;top:0;background:var(--amber);color:var(--night);padding:.5rem 1rem;z-index:20}
 .skip:focus{left:var(--gut)}
+[dir=rtl] .skip{left:auto;right:-999px}
+[dir=rtl] .skip:focus{right:var(--gut)}
 .petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 .top,main,.foot{position:relative;z-index:1}
 
