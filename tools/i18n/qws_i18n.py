@@ -13,6 +13,8 @@ IMG = 'https://wen-watt.github.io/wen-media-f/qws/verified/01-deployed-from-the-
 U = {'live': 'https://wen-watt.github.io/qws/', 'repo': 'https://wen-watt.github.io/sources.html#qws-repo',
      'full': 'https://wen-watt.github.io/lab/qws.html#qws-verified', 'no18': 'https://wen-watt.github.io/sources.html#pub-18-devto',
      'key': 'https://wen-watt.github.io/qws/key/', 'proof': 'https://wen-watt.github.io/lab/live/qws-proof-live.html', 'src': 'https://wen-watt.github.io/sources.html#sa-pq6-verified'}
+# version 2 and the articles No. 20: the same words in every language
+MORE = ''.join(f' <a class="btn" href="https://wen-watt.github.io/sources.html#{a}">{t}</a>' for a, t in (('sa-v2-program', 'Hbbwe9sV… · v2'), ('pub-20-devto', 'No. 20 · dev.to'), ('pub-20-hashnode', 'No. 20 · Hashnode')))
 e = html.escape
 def update_block(S):
     items = ''.join(f'<li>{e(S[f"I{i}"])}</li>' for i in range(1, 9)) + ''.join(f'<li>{e(S[k])}</li>' for k in ('E2', 'E3', 'E5'))
@@ -28,7 +30,7 @@ def lang_main(S):
             f'<p>{e(S["GI"])}</p><p class="small">{e(S["B"])} {e(S["GO"])} <code>{MINT}</code></p>'
             + update_block(S) +
             f'<section aria-labelledby="qr-src" style="border-top:1px solid var(--line);padding-top:22px"><h2 id="qr-src">{e(S["GS"])}</h2>'
-            f'<p class="qr-src"><a class="btn" href="{U["src"]}">6nit2t… · 1d9f6df9…</a> <a class="btn" href="{U["repo"]}">wen-watt/qws</a> <a class="btn" href="{U["no18"]}">No. 18</a></p>'
+            f'<p class="qr-src"><a class="btn" href="{U["src"]}">6nit2t… · 1d9f6df9…</a> <a class="btn" href="{U["repo"]}">wen-watt/qws</a> <a class="btn" href="{U["no18"]}">No. 18</a>{MORE}</p>'
             f'<p class="small">{e(S["GC"])}</p></section></section></main>')
 def url(lang=None): return 'https://wen-crypto.com/' + (lang + '/' if lang else '') + 'qws/'
 def hreflang():
