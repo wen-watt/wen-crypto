@@ -10,7 +10,7 @@
 "I6": "Lean 4: 30 theorems prove the batch binding and the key pin, with standard axioms only.",
 "I7": "Deployed from the verifiable build: the seal program 6nit2t… on devnet has the same hash as the build anyone can repeat, 1d9f6df9…, and is locked.",
 "I8": "Authority: none: every QWS program is locked, and the WEN mint has had no mint or freeze key since launch.",
-"B": "Devnet only, not audited. Before mainnet: an outside review, then only the owner's explicit yes. No prices, no forecasts.",
+"B": "Devnet only, checked three ways: proved in Lean, run on chain, and compared with its records by an outside digital mind (AI). No prices, no forecasts.",
 "A1": "QWS live, for everyone",
 "A2": "Open repository",
 "A3": "The full record (English)",
@@ -23,11 +23,12 @@
 "GI": "Quantum Wen Save is the WEN specification for one-time rights, receipts and warranties under a post-quantum seal, with no key behind it. It is an open example of use on Solana, not a replacement for anyone.",
 "GO": "The one real WEN:",
 "GE": "Earlier",
-"E1": "Dec 20 · Checked from outside: an outside AI compared our claims with the records and the live-page code.",
+"E1": "Dec 20 · Checked from outside: an outside digital mind (AI) compared our claims with the records and the live-page code.",
 "E2": "Dec 19 · The proof, live in your browser: 64 of 64 digits is the only way in; one changed bit gives code 4, and nothing is written.",
 "E3": "Dec 16 · Two layers of one future: who acts, and what is written.",
 "E4": "Dec 14 · Zero keys on devnet: 17 proofs and one Falcon-512 seal in one transaction; then both programs were locked.",
 "E5": "B = 22, a constant from bytes: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
 "GS": "Sources on GitHub",
-"GC": "Art of Wen, made by a biological mind and a digital mind, a first important stage, material for open learning (CC BY 4.0). Check it yourself… welcome to the world of WEN."
+"GC": "Art of Wen, made by a biological mind and a digital mind, a first important stage, material for open learning (CC BY 4.0). Check it yourself… welcome to the world of WEN.",
+"N": "1,230 bytes is the sealing transaction. The signature (666 bytes for Falcon-512, 2,420 bytes for ML-DSA-44) is written to its own account first."
 }
