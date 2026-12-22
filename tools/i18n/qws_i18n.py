@@ -19,7 +19,7 @@ def update_block(S):
     return (f'<section class="qr-up" id="qws-dec21" aria-labelledby="qws-dec21-t" style="border-top:1px solid var(--line);padding:22px 0">'
             f'<p class="small" style="color:#14f195">{e(S["K"])}</p><h2 id="qws-dec21-t">{e(S["T"])}</h2>'
             f'<img src="{IMG}" alt="{e(S["ALT"])}" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px;display:block;margin:10px 0">'
-            f'<p>{e(S["L"])}</p><ol>{items}</ol><p class="small">{e(S["B"])}</p>'
+            f'<p>{e(S["L"])}</p><ol>{items}</ol><p>{e(S["N"])}</p><p class="small">{e(S["B"])}</p>'
             f'<p class="qr-links"><a class="btn primary" href="{U["live"]}">{e(S["A1"])}</a> <a class="btn" href="{U["repo"]}">{e(S["A2"])}</a> '
             f'<a class="btn" href="{U["no18"]}">{e(S["A4"])}</a> <a class="btn" href="{U["full"]}">{e(S["A3"])}</a></p></section>')
 def lang_main(S):
@@ -109,8 +109,8 @@ def seo():
     sm = open(f'{ROOT}/sitemap.xml', encoding='utf-8').read()
     import re as _re
     sm = _re.sub(r'<url><loc>https://wen-crypto.com/[a-z-]+/qws/</loc>.*?</url>\n?', '', sm)
-    add = ''.join(f'<url><loc>{url(l[0])}</loc><lastmod>2026-12-21</lastmod></url>\n' for l in LANGS)
-    a = '<url><loc>https://wen-crypto.com/qws/</loc><lastmod>2026-12-21</lastmod></url>'
+    add = ''.join(f'<url><loc>{url(l[0])}</loc><lastmod>2026-12-22</lastmod></url>\n' for l in LANGS)
+    a = '<url><loc>https://wen-crypto.com/qws/</loc><lastmod>2026-12-22</lastmod></url>'
     if a in sm: sm = sm.replace(a, a + '\n' + add.rstrip('\n'), 1)
     open(f'{ROOT}/sitemap.xml', 'w', encoding='utf-8').write(sm)
     ll = open(f'{ROOT}/llms.txt', encoding='utf-8').read()
