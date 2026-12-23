@@ -35,10 +35,11 @@
   "R3": "在无法撤回的行动中，名字在先。没有名字，就没有封印。",
   "R4": "WEN 本身不附加任何条件。本项目不为自己的决定申请专利。",
   "R5": "日期在两个时钟之间得到证明：记录里有 NIST、Solana 和比特币的数值，之后由美国的两台时间戳服务器签名。",
-  "RB1": "协议 1.0",
+  "RB1": "协议 1.1",
   "RB2": "可复制的图表",
   "R0": "诚邀您今天就开始：拿去用，说明 Wen 和 QWS，自己检查。若能帮到您，我们很高兴。",
-  "RB0": "从这里开始"
+  "RB0": "从这里开始",
+  "R6": "是否采用由您自己决定，责任也由您承担：请按您所在国家和机构的规则检查、认证并调整。尚未进行第三方安全审计。"
  },
  "zh-hant": {
   "K": "QWS · 成果 · Solana devnet",
@@ -76,10 +77,11 @@
   "R3": "在無法撤回的行動中，名字在先。沒有名字，就沒有封印。",
   "R4": "WEN 本身不附加任何條件。本專案不為自己的決定申請專利。",
   "R5": "日期在兩個時鐘之間得到證明：紀錄裡有 NIST、Solana 和比特幣的數值，之後由美國的兩台時間戳伺服器簽名。",
-  "RB1": "協議 1.0",
+  "RB1": "協議 1.1",
   "RB2": "可複製的圖表",
   "R0": "誠邀您今天就開始：拿去用，說明 Wen 和 QWS，自己檢查。若能幫到您，我們很高興。",
-  "RB0": "從這裡開始"
+  "RB0": "從這裡開始",
+  "R6": "是否採用由您自己決定，責任也由您承擔：請依您所在國家和機構的規則檢查、認證並調整。尚未進行第三方安全稽核。"
  },
  "ja": {
   "K": "QWS · 結果 · Solana devnet",
@@ -117,10 +119,11 @@
   "R3": "取り消せない行為では、名前が先です。名前がなければ、封印もありません。",
   "R4": "WEN そのものには何の条件もありません。このプロジェクトは自分の決定に特許を求めません。",
   "R5": "日付は二つの時計の間で証明されています。記録の中に NIST、Solana、Bitcoin の値があり、その後アメリカの二つのタイムスタンプサーバーが署名しました。",
-  "RB1": "プロトコル 1.0",
+  "RB1": "プロトコル 1.1",
   "RB2": "コピーできるグラフ",
   "R0": "ご招待します。今日から始めてください。使って、Wen と QWS の名を示し、自分で確かめる。お役に立てればうれしいです。",
-  "RB0": "ここから始める"
+  "RB0": "ここから始める",
+  "R6": "使うかどうかを決めるのも、責任を負うのもあなたです。国や組織の規則に従って確認し、認証を受け、調整してください。第三者によるセキュリティ監査は行われていません。"
  },
  "ko": {
   "K": "QWS · 결과 · Solana devnet",
@@ -158,10 +161,11 @@
   "R3": "되돌릴 수 없는 행위에서는 이름이 먼저입니다. 이름이 없으면 봉인도 없습니다.",
   "R4": "WEN 자체에는 아무 조건도 붙지 않습니다. 이 프로젝트는 자신의 결정에 특허를 구하지 않습니다.",
   "R5": "날짜는 두 시계 사이에서 증명됩니다. 기록 안에는 NIST, Solana, Bitcoin의 값이 있고, 그 뒤 미국의 타임스탬프 서버 두 곳이 서명했습니다.",
-  "RB1": "프로토콜 1.0",
+  "RB1": "프로토콜 1.1",
   "RB2": "복사할 수 있는 그래프",
   "R0": "초대합니다. 오늘 시작하세요. 가져다 쓰고, Wen과 QWS를 밝히고, 직접 확인하세요. 도움이 되면 기쁘겠습니다.",
-  "RB0": "여기서 시작"
+  "RB0": "여기서 시작",
+  "R6": "사용 여부의 결정과 책임은 당신에게 있습니다. 당신의 나라와 기관의 규칙에 따라 확인하고, 인증받고, 맞추어 쓰세요. 제3자 보안 감사는 이루어지지 않았습니다."
  },
  "it": {
   "K": "QWS · il risultato · Solana devnet",
@@ -199,10 +203,11 @@
   "R3": "In un atto che non si può annullare, il nome viene prima. Senza nome, niente sigillo.",
   "R4": "WEN resta libero da ogni condizione. Il progetto non cerca brevetti sulle proprie decisioni.",
   "R5": "La data è provata fra due orologi: dentro il registro ci sono valori di NIST, Solana e Bitcoin, e poi due server di marcatura temporale degli Stati Uniti lo hanno firmato.",
-  "RB1": "Il protocollo 1.0",
+  "RB1": "Il protocollo 1.1",
   "RB2": "Grafici da copiare",
   "R0": "Sei invitato: inizia oggi. Prendi, nomina Wen e QWS, controlla da te. Siamo felici se ti aiuta.",
-  "RB0": "Inizia qui"
+  "RB0": "Inizia qui",
+  "R6": "La decisione di usarlo e la responsabilità sono tue: controllalo, fallo certificare e adattalo secondo le regole del tuo Paese e della tua istituzione. Non è stato fatto alcun audit di sicurezza esterno."
  },
  "es": {
   "K": "QWS · el resultado · Solana devnet",
@@ -240,10 +245,11 @@
   "R3": "En un acto que no se puede deshacer, el nombre va primero. Sin nombre, no hay sello.",
   "R4": "WEN queda libre de toda condición. El proyecto no busca patentes sobre sus decisiones.",
   "R5": "La fecha se prueba entre dos relojes: dentro del registro hay valores de NIST, Solana y Bitcoin, y después lo firmaron dos servidores de sellado de tiempo de Estados Unidos.",
-  "RB1": "El protocolo 1.0",
+  "RB1": "El protocolo 1.1",
   "RB2": "Gráficos para copiar",
   "R0": "Te invitamos: empieza hoy. Tómalo, nombra a Wen y QWS, compruébalo tú mismo. Nos alegra si te ayuda.",
-  "RB0": "Empieza aquí"
+  "RB0": "Empieza aquí",
+  "R6": "La decisión de usarlo y la responsabilidad son tuyas: compruébalo, certifícalo y adáptalo según las normas de tu país y de tu institución. No se ha hecho ninguna auditoría de seguridad externa."
  },
  "fr": {
   "K": "QWS · le résultat · Solana devnet",
@@ -281,10 +287,11 @@
   "R3": "Dans un acte irréversible, le nom vient d'abord. Pas de nom, pas de sceau.",
   "R4": "WEN reste libre de toute condition. Le projet ne cherche pas de brevet sur ses décisions.",
   "R5": "La date est prouvée entre deux horloges : des valeurs de NIST, de Solana et de Bitcoin sont dans l'enregistrement, puis deux serveurs d'horodatage des États-Unis l'ont signé.",
-  "RB1": "Le protocole 1.0",
+  "RB1": "Le protocole 1.1",
   "RB2": "Graphiques à copier",
   "R0": "Vous êtes invité : commencez aujourd'hui. Prenez, nommez Wen et QWS, vérifiez vous-même. Heureux si cela vous aide.",
-  "RB0": "Commencer ici"
+  "RB0": "Commencer ici",
+  "R6": "La décision de l'utiliser et la responsabilité vous appartiennent : vérifiez, faites certifier et adaptez selon les règles de votre pays et de votre institution. Aucun audit de sécurité externe n'a été réalisé."
  },
  "de": {
   "K": "QWS · das Ergebnis · Solana devnet",
@@ -322,10 +329,11 @@
   "R3": "Bei einer Handlung, die sich nicht zurücknehmen lässt, kommt der Name zuerst. Kein Name, kein Siegel.",
   "R4": "WEN selbst bleibt frei von jeder Bedingung. Das Projekt strebt keine Patente auf seine Entscheidungen an.",
   "R5": "Das Datum ist zwischen zwei Uhren belegt: Im Eintrag stehen Werte von NIST, Solana und Bitcoin, danach haben ihn zwei Zeitstempel-Server in den USA signiert.",
-  "RB1": "Das Protokoll 1.0",
+  "RB1": "Das Protokoll 1.1",
   "RB2": "Grafiken zum Kopieren",
   "R0": "Du bist eingeladen: Fang heute an. Nimm es, nenne Wen und QWS, prüf es selbst. Wir freuen uns, wenn es hilft.",
-  "RB0": "Hier anfangen"
+  "RB0": "Hier anfangen",
+  "R6": "Über den Einsatz entscheidest du selbst und trägst die Verantwortung: Prüf es, lass es zertifizieren und pass es an nach den Regeln deines Landes und deiner Institution. Eine Sicherheitsprüfung durch Dritte gab es nicht."
  },
  "pt": {
   "K": "QWS · o resultado · Solana devnet",
@@ -363,10 +371,11 @@
   "R3": "Num ato que não pode ser desfeito, o nome vem primeiro. Sem nome, não há selo.",
   "R4": "WEN fica livre de qualquer condição. O projeto não busca patentes sobre as suas decisões.",
   "R5": "A data é provada entre dois relógios: dentro do registo estão valores do NIST, da Solana e do Bitcoin, e depois dois servidores de carimbo de tempo dos Estados Unidos o assinaram.",
-  "RB1": "O protocolo 1.0",
+  "RB1": "O protocolo 1.1",
   "RB2": "Gráficos para copiar",
   "R0": "Está convidado: comece hoje. Leve, nomeie Wen e QWS, verifique por si. Ficamos felizes se ajudar.",
-  "RB0": "Comece aqui"
+  "RB0": "Comece aqui",
+  "R6": "A decisão de usar e a responsabilidade são suas: verifique, certifique e adapte segundo as regras do seu país e da sua instituição. Não foi feita nenhuma auditoria de segurança externa."
  },
  "pl": {
   "K": "QWS · wynik · Solana devnet",
@@ -404,10 +413,11 @@
   "R3": "W czynie, którego nie można cofnąć, nazwa jest pierwsza. Bez nazwy nie ma pieczęci.",
   "R4": "Sam WEN pozostaje wolny od wszelkich warunków. Projekt nie ubiega się o patenty na swoje decyzje.",
   "R5": "Data jest dowiedziona między dwoma zegarami: w zapisie są wartości NIST, Solany i Bitcoina, a potem podpisały go dwa serwery znaczników czasu w Stanach Zjednoczonych.",
-  "RB1": "Protokół 1.0",
+  "RB1": "Protokół 1.1",
   "RB2": "Wykresy do skopiowania",
   "R0": "Zapraszamy: zacznij dziś. Weź, podaj Wen i QWS, sprawdź samodzielnie. Cieszymy się, jeśli to pomoże.",
-  "RB0": "Zacznij tutaj"
+  "RB0": "Zacznij tutaj",
+  "R6": "O użyciu decydujesz samodzielnie i ponosisz odpowiedzialność: sprawdź, uzyskaj certyfikat i dostosuj według zasad swojego kraju i instytucji. Nie przeprowadzono zewnętrznego audytu bezpieczeństwa."
  },
  "tr": {
   "K": "QWS · sonuç · Solana devnet",
@@ -445,10 +455,11 @@
   "R3": "Geri alınamayan bir işlemde ad önce gelir. Ad yoksa mühür de yok.",
   "R4": "WEN'in kendisine hiçbir koşul konmaz. Proje kendi kararları için patent istemez.",
   "R5": "Tarih iki saat arasında kanıtlanır: kaydın içinde NIST, Solana ve Bitcoin değerleri vardır, ardından Amerika Birleşik Devletleri'ndeki iki zaman damgası sunucusu onu imzaladı.",
-  "RB1": "Protokol 1.0",
+  "RB1": "Protokol 1.1",
   "RB2": "Kopyalanabilir grafikler",
   "R0": "Davetlisiniz: bugün başlayın. Alın, Wen ve QWS'nin adını söyleyin, kendiniz denetleyin. İşe yararsa seviniriz.",
-  "RB0": "Buradan başla"
+  "RB0": "Buradan başla",
+  "R6": "Kullanma kararı ve sorumluluğu sizindir: ülkenizin ve kurumunuzun kurallarına göre denetleyin, belgelendirin ve uyarlayın. Üçüncü taraf güvenlik denetimi yapılmamıştır."
  },
  "id": {
   "K": "QWS · hasilnya · Solana devnet",
@@ -486,10 +497,11 @@
   "R3": "Dalam tindakan yang tidak dapat dibatalkan, nama datang lebih dulu. Tanpa nama, tanpa segel.",
   "R4": "WEN sendiri tetap bebas dari syarat apa pun. Proyek ini tidak mencari paten atas keputusannya.",
   "R5": "Tanggalnya dibuktikan di antara dua jam: nilai dari NIST, Solana, dan Bitcoin ada di dalam catatan, lalu dua server stempel waktu di Amerika Serikat menandatanganinya.",
-  "RB1": "Protokol 1.0",
+  "RB1": "Protokol 1.1",
   "RB2": "Grafik untuk disalin",
   "R0": "Anda diundang: mulailah hari ini. Ambil, sebut Wen dan QWS, periksa sendiri. Kami senang jika ini membantu.",
-  "RB0": "Mulai di sini"
+  "RB0": "Mulai di sini",
+  "R6": "Keputusan memakai dan tanggung jawabnya ada pada Anda: periksa, sertifikasi, dan sesuaikan menurut aturan negara dan lembaga Anda. Belum ada audit keamanan dari pihak ketiga."
  },
  "vi": {
   "K": "QWS · kết quả · Solana devnet",
@@ -527,10 +539,11 @@
   "R3": "Trong một hành động không thể đảo ngược, cái tên đến trước. Không có tên, không có dấu niêm.",
   "R4": "Bản thân WEN không bị ràng buộc điều kiện nào. Dự án không xin bằng sáng chế cho các quyết định của mình.",
   "R5": "Ngày tháng được chứng minh giữa hai chiếc đồng hồ: trong bản ghi có giá trị của NIST, Solana và Bitcoin, sau đó hai máy chủ dấu thời gian tại Hoa Kỳ đã ký.",
-  "RB1": "Giao thức 1.0",
+  "RB1": "Giao thức 1.1",
   "RB2": "Biểu đồ để sao chép",
   "R0": "Mời bạn bắt đầu ngay hôm nay. Hãy lấy dùng, nêu tên Wen và QWS, tự kiểm tra. Chúng tôi vui nếu điều này giúp ích.",
-  "RB0": "Bắt đầu tại đây"
+  "RB0": "Bắt đầu tại đây",
+  "R6": "Quyết định sử dụng và trách nhiệm thuộc về bạn: hãy kiểm tra, chứng nhận và điều chỉnh theo quy định của nước bạn và tổ chức của bạn. Chưa có kiểm toán bảo mật của bên thứ ba."
  },
  "th": {
   "K": "QWS · ผลลัพธ์ · Solana devnet",
@@ -568,10 +581,11 @@
   "R3": "ในการกระทำที่ย้อนกลับไม่ได้ ชื่อต้องมาก่อน ไม่มีชื่อ ก็ไม่มีตราผนึก",
   "R4": "ตัว WEN เองไม่มีเงื่อนไขใด ๆ โครงการนี้ไม่ขอสิทธิบัตรในการตัดสินใจของตน",
   "R5": "วันที่พิสูจน์ได้ระหว่างนาฬิกาสองเรือน ในบันทึกมีค่าจาก NIST, Solana และ Bitcoin จากนั้นเซิร์ฟเวอร์ประทับเวลาสองแห่งในสหรัฐอเมริกาได้ลงลายเซ็น",
-  "RB1": "โปรโตคอล 1.0",
+  "RB1": "โปรโตคอล 1.1",
   "RB2": "กราฟสำหรับคัดลอก",
   "R0": "ขอเชิญเริ่มได้วันนี้ นำไปใช้ บอกชื่อ Wen และ QWS แล้วตรวจสอบด้วยตนเอง เรายินดีหากเป็นประโยชน์",
-  "RB0": "เริ่มที่นี่"
+  "RB0": "เริ่มที่นี่",
+  "R6": "การตัดสินใจใช้และความรับผิดชอบเป็นของคุณ โปรดตรวจสอบ ขอการรับรอง และปรับใช้ตามกฎของประเทศและสถาบันของคุณ ยังไม่มีการตรวจสอบความปลอดภัยโดยบุคคลที่สาม"
  },
  "hi": {
   "K": "QWS · परिणाम · Solana devnet",
@@ -609,10 +623,11 @@
   "R3": "जो काम वापस नहीं लिया जा सकता, उसमें नाम पहले आता है। नाम नहीं, तो मुहर नहीं।",
   "R4": "WEN पर स्वयं कोई शर्त नहीं है। परियोजना अपने निर्णयों पर पेटेंट नहीं चाहती।",
   "R5": "तारीख दो घड़ियों के बीच सिद्ध है: अभिलेख के भीतर NIST, Solana और Bitcoin के मान हैं, और बाद में अमेरिका के दो टाइमस्टैम्प सर्वरों ने उस पर हस्ताक्षर किए।",
-  "RB1": "प्रोटोकॉल 1.0",
+  "RB1": "प्रोटोकॉल 1.1",
   "RB2": "कॉपी करने योग्य ग्राफ़",
   "R0": "आपका स्वागत है: आज ही शुरू करें। इसे लें, Wen और QWS का नाम बताएँ, ख़ुद जाँचें। काम आए तो हमें ख़ुशी होगी।",
-  "RB0": "यहाँ से शुरू करें"
+  "RB0": "यहाँ से शुरू करें",
+  "R6": "उपयोग का निर्णय और ज़िम्मेदारी आपकी है: अपने देश और संस्था के नियमों के अनुसार जाँचें, प्रमाणित करवाएँ और अनुकूल बनाएँ। किसी तीसरे पक्ष ने सुरक्षा ऑडिट नहीं किया है।"
  },
  "bn": {
   "K": "QWS · ফলাফল · Solana devnet",
@@ -650,10 +665,11 @@
   "R3": "যে কাজ ফেরানো যায় না, তাতে নাম আগে আসে। নাম নেই তো সিলও নেই।",
   "R4": "WEN নিজে সব শর্তমুক্ত থাকে। প্রকল্পটি নিজের সিদ্ধান্তের উপর পেটেন্ট চায় না।",
   "R5": "তারিখ দুটি ঘড়ির মাঝে প্রমাণিত: নথির ভেতরে NIST, Solana ও Bitcoin-এর মান আছে, পরে যুক্তরাষ্ট্রের দুটি টাইমস্ট্যাম্প সার্ভার তাতে স্বাক্ষর করেছে।",
-  "RB1": "প্রোটোকল 1.0",
+  "RB1": "প্রোটোকল 1.1",
   "RB2": "কপি করার গ্রাফ",
   "R0": "আপনি আমন্ত্রিত: আজই শুরু করুন। নিন, Wen ও QWS-এর নাম বলুন, নিজে যাচাই করুন। কাজে লাগলে আমরা খুশি।",
-  "RB0": "এখান থেকে শুরু"
+  "RB0": "এখান থেকে শুরু",
+  "R6": "ব্যবহারের সিদ্ধান্ত ও দায়িত্ব আপনার: নিজের দেশ ও প্রতিষ্ঠানের নিয়ম মেনে যাচাই করুন, প্রত্যয়ন করান ও মানিয়ে নিন। কোনো তৃতীয় পক্ষের নিরাপত্তা অডিট হয়নি।"
  },
  "ar": {
   "K": "QWS · النتيجة · Solana devnet",
@@ -691,10 +707,11 @@
   "R3": "في الفعل الذي لا رجعة فيه يأتي الاسم أولًا. لا اسم، لا ختم.",
   "R4": "‏WEN نفسه يبقى بلا أي شرط. والمشروع لا يسعى إلى براءات اختراع على قراراته.",
   "R5": "التاريخ مثبت بين ساعتين: داخل السجل قيم من NIST وSolana وBitcoin، وبعده وقّعه خادمان لختم الوقت في الولايات المتحدة.",
-  "RB1": "البروتوكول 1.0",
+  "RB1": "البروتوكول 1.1",
   "RB2": "رسوم بيانية للنسخ",
   "R0": "أنت مدعو: ابدأ اليوم. خذه، واذكر Wen وQWS، وتحقق بنفسك. يسعدنا أن يفيدك.",
-  "RB0": "ابدأ من هنا"
+  "RB0": "ابدأ من هنا",
+  "R6": "قرار الاستخدام ومسؤوليته عليك: افحصه واعتمده وكيّفه وفق قواعد بلدك ومؤسستك. لم يُجرَ أي تدقيق أمني من طرف ثالث."
  },
  "mr": {
   "K": "QWS · निष्कर्ष · Solana devnet",
@@ -732,10 +749,11 @@
   "R3": "जी कृती मागे घेता येत नाही, तिच्यात नाव आधी येते. नाव नाही, तर शिक्का नाही.",
   "R4": "WEN वर स्वतः कोणतीही अट नाही. प्रकल्प आपल्या निर्णयांवर पेटंट मागत नाही.",
   "R5": "तारीख दोन घड्याळांच्या मध्ये सिद्ध आहे: नोंदीच्या आत NIST, Solana आणि Bitcoin ची मूल्ये आहेत, आणि नंतर अमेरिकेतील दोन टाइमस्टॅम्प सर्व्हरनी त्यावर सही केली.",
-  "RB1": "प्रोटोकॉल 1.0",
+  "RB1": "प्रोटोकॉल 1.1",
   "RB2": "कॉपी करण्याचे आलेख",
   "R0": "आपणास आमंत्रण आहे: आजच सुरू करा. घ्या, Wen आणि QWS चे नाव सांगा, स्वतः तपासा. उपयोग झाला तर आम्हाला आनंद होईल.",
-  "RB0": "येथून सुरू करा"
+  "RB0": "येथून सुरू करा",
+  "R6": "वापराचा निर्णय आणि जबाबदारी तुमची आहे: तुमच्या देशाच्या आणि संस्थेच्या नियमांनुसार तपासा, प्रमाणित करून घ्या आणि जुळवून घ्या. त्रयस्थ पक्षाचे सुरक्षा ऑडिट झालेले नाही."
  },
  "te": {
   "K": "QWS · ఫలితం · Solana devnet",
@@ -773,10 +791,11 @@
   "R3": "వెనక్కి తీసుకోలేని చర్యలో పేరు ముందు వస్తుంది. పేరు లేకపోతే ముద్ర లేదు.",
   "R4": "WEN పై ఏ షరతూ లేదు. ఈ ప్రాజెక్టు తన నిర్ణయాలపై పేటెంట్ కోరదు.",
   "R5": "తేదీ రెండు గడియారాల మధ్య నిరూపించబడింది: రికార్డులో NIST, Solana, Bitcoin విలువలు ఉన్నాయి; ఆ తర్వాత అమెరికాలోని రెండు టైమ్‌స్టాంప్ సర్వర్లు సంతకం చేశాయి.",
-  "RB1": "ప్రోటోకాల్ 1.0",
+  "RB1": "ప్రోటోకాల్ 1.1",
   "RB2": "కాపీ చేసుకునే గ్రాఫ్‌లు",
   "R0": "మీకు ఆహ్వానం: ఈరోజే మొదలుపెట్టండి. తీసుకోండి, Wen మరియు QWS పేరు చెప్పండి, మీరే తనిఖీ చేయండి. ఉపయోగపడితే మాకు సంతోషం.",
-  "RB0": "ఇక్కడ మొదలుపెట్టండి"
+  "RB0": "ఇక్కడ మొదలుపెట్టండి",
+  "R6": "వాడే నిర్ణయం, బాధ్యత మీవే: మీ దేశం, మీ సంస్థ నియమాల ప్రకారం తనిఖీ చేయండి, ధృవీకరణ పొందండి, అనుకూలంగా మార్చుకోండి. మూడవ పక్షం భద్రతా ఆడిట్ జరగలేదు."
  },
  "ta": {
   "K": "QWS · முடிவு · Solana devnet",
@@ -814,10 +833,11 @@
   "R3": "திரும்பப் பெற முடியாத செயலில் பெயர் முதலில் வருகிறது. பெயர் இல்லையெனில் முத்திரை இல்லை.",
   "R4": "WEN மீது எந்த நிபந்தனையும் இல்லை. இத்திட்டம் தன் முடிவுகளுக்குக் காப்புரிமை கோருவதில்லை.",
   "R5": "தேதி இரண்டு கடிகாரங்களுக்கு இடையே நிரூபிக்கப்பட்டுள்ளது: பதிவின் உள்ளே NIST, Solana, Bitcoin மதிப்புகள் உள்ளன; பின்னர் அமெரிக்காவின் இரண்டு நேரமுத்திரை சேவையகங்கள் கையெழுத்திட்டன.",
-  "RB1": "நெறிமுறை 1.0",
+  "RB1": "நெறிமுறை 1.1",
   "RB2": "நகலெடுக்க வரைபடங்கள்",
   "R0": "உங்களை அழைக்கிறோம்: இன்றே தொடங்குங்கள். எடுங்கள், Wen மற்றும் QWS பெயரைச் சொல்லுங்கள், நீங்களே சரிபாருங்கள். உதவினால் மகிழ்ச்சி.",
-  "RB0": "இங்கே தொடங்குங்கள்"
+  "RB0": "இங்கே தொடங்குங்கள்",
+  "R6": "பயன்படுத்தும் முடிவும் பொறுப்பும் உங்களுடையது: உங்கள் நாடு மற்றும் நிறுவனத்தின் விதிகளின்படி சரிபார்த்து, சான்றிதழ் பெற்று, தகவமைத்துக் கொள்ளுங்கள். மூன்றாம் தரப்பு பாதுகாப்புத் தணிக்கை நடைபெறவில்லை."
  },
  "gu": {
   "K": "QWS · પરિણામ · Solana devnet",
@@ -855,10 +875,11 @@
   "R3": "જે કાર્ય પાછું લઈ શકાતું નથી, તેમાં નામ પહેલાં આવે છે. નામ નહીં, તો મહોર નહીં.",
   "R4": "WEN પોતે દરેક શરતથી મુક્ત રહે છે. આ પ્રોજેક્ટ પોતાના નિર્ણયો પર પેટન્ટ માગતો નથી.",
   "R5": "તારીખ બે ઘડિયાળ વચ્ચે સાબિત છે: નોંધની અંદર NIST, Solana અને Bitcoin ની કિંમતો છે, અને પછી અમેરિકાના બે ટાઇમસ્ટેમ્પ સર્વરે તેના પર સહી કરી.",
-  "RB1": "પ્રોટોકોલ 1.0",
+  "RB1": "પ્રોટોકોલ 1.1",
   "RB2": "નકલ કરવા માટેના આલેખ",
   "R0": "તમને આમંત્રણ છે: આજે જ શરૂ કરો. લો, Wen અને QWS નું નામ જણાવો, જાતે ચકાસો. ઉપયોગી થાય તો અમને આનંદ થશે.",
-  "RB0": "અહીંથી શરૂ કરો"
+  "RB0": "અહીંથી શરૂ કરો",
+  "R6": "વાપરવાનો નિર્ણય અને જવાબદારી તમારી છે: તમારા દેશ અને સંસ્થાના નિયમો પ્રમાણે ચકાસો, પ્રમાણિત કરાવો અને અનુકૂળ બનાવો. કોઈ ત્રીજા પક્ષનું સુરક્ષા ઑડિટ થયું નથી."
  },
  "pa": {
   "K": "QWS · ਨਤੀਜਾ · Solana devnet",
@@ -896,10 +917,11 @@
   "R3": "ਜਿਹੜਾ ਕੰਮ ਵਾਪਸ ਨਹੀਂ ਹੋ ਸਕਦਾ, ਉਸ ਵਿੱਚ ਨਾਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ। ਨਾਂ ਨਹੀਂ, ਤਾਂ ਮੋਹਰ ਨਹੀਂ।",
   "R4": "WEN ਉੱਤੇ ਆਪਣੇ ਆਪ ਕੋਈ ਸ਼ਰਤ ਨਹੀਂ। ਪ੍ਰੋਜੈਕਟ ਆਪਣੇ ਫ਼ੈਸਲਿਆਂ ਉੱਤੇ ਪੇਟੈਂਟ ਨਹੀਂ ਮੰਗਦਾ।",
   "R5": "ਤਾਰੀਖ਼ ਦੋ ਘੜੀਆਂ ਦੇ ਵਿਚਕਾਰ ਸਾਬਤ ਹੈ: ਰਿਕਾਰਡ ਦੇ ਅੰਦਰ NIST, Solana ਅਤੇ Bitcoin ਦੇ ਮੁੱਲ ਹਨ, ਫਿਰ ਅਮਰੀਕਾ ਦੇ ਦੋ ਟਾਈਮਸਟੈਂਪ ਸਰਵਰਾਂ ਨੇ ਇਸ ਉੱਤੇ ਦਸਤਖ਼ਤ ਕੀਤੇ।",
-  "RB1": "ਪ੍ਰੋਟੋਕੋਲ 1.0",
+  "RB1": "ਪ੍ਰੋਟੋਕੋਲ 1.1",
   "RB2": "ਕਾਪੀ ਕਰਨ ਲਈ ਗ੍ਰਾਫ਼",
   "R0": "ਤੁਹਾਨੂੰ ਸੱਦਾ ਹੈ: ਅੱਜ ਹੀ ਸ਼ੁਰੂ ਕਰੋ। ਲਓ, Wen ਅਤੇ QWS ਦਾ ਨਾਂ ਦੱਸੋ, ਆਪ ਜਾਂਚੋ। ਕੰਮ ਆਵੇ ਤਾਂ ਸਾਨੂੰ ਖ਼ੁਸ਼ੀ ਹੋਵੇਗੀ।",
-  "RB0": "ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ"
+  "RB0": "ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ",
+  "R6": "ਵਰਤਣ ਦਾ ਫ਼ੈਸਲਾ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਤੁਹਾਡੀ ਹੈ: ਆਪਣੇ ਦੇਸ਼ ਅਤੇ ਸੰਸਥਾ ਦੇ ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਜਾਂਚੋ, ਪ੍ਰਮਾਣਿਤ ਕਰਵਾਓ ਅਤੇ ਢਾਲੋ। ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਦਾ ਸੁਰੱਖਿਆ ਆਡਿਟ ਨਹੀਂ ਹੋਇਆ।"
  },
  "sw": {
   "K": "QWS · matokeo · Solana devnet",
@@ -937,10 +959,11 @@
   "R3": "Katika tendo lisiloweza kutenguliwa, jina huja kwanza. Bila jina, hakuna muhuri.",
   "R4": "WEN yenyewe hubaki bila sharti lolote. Mradi hautafuti hataza za maamuzi yake.",
   "R5": "Tarehe imethibitishwa kati ya saa mbili: ndani ya rekodi kuna thamani za NIST, Solana na Bitcoin, kisha seva mbili za muhuri wa wakati nchini Marekani ziliitia saini.",
-  "RB1": "Itifaki 1.0",
+  "RB1": "Itifaki 1.1",
   "RB2": "Grafu za kunakili",
   "R0": "Umealikwa: anza leo. Chukua, taja Wen na QWS, kagua mwenyewe. Tunafurahi ikiwa inasaidia.",
-  "RB0": "Anza hapa"
+  "RB0": "Anza hapa",
+  "R6": "Uamuzi wa kuitumia na wajibu ni wako: kagua, pata uthibitisho na urekebishe kwa kanuni za nchi yako na taasisi yako. Hakuna ukaguzi wa usalama uliofanywa na mtu wa tatu."
  },
  "tl": {
   "K": "QWS · ang resulta · Solana devnet",
@@ -978,10 +1001,11 @@
   "R3": "Sa kilos na hindi na mababawi, nauuna ang pangalan. Walang pangalan, walang selyo.",
   "R4": "Nananatiling walang kondisyon ang WEN mismo. Hindi humihingi ng patente ang proyekto sa mga pasya nito.",
   "R5": "Napatunayan ang petsa sa pagitan ng dalawang orasan: nasa loob ng tala ang mga halaga ng NIST, Solana at Bitcoin, at pagkatapos ay nilagdaan ito ng dalawang timestamp server sa Estados Unidos.",
-  "RB1": "Ang protokol 1.0",
+  "RB1": "Ang protokol 1.1",
   "RB2": "Mga graph na makokopya",
   "R0": "Inaanyayahan ka: magsimula ngayon. Kunin, banggitin ang Wen at QWS, suriin mo mismo. Masaya kami kung makakatulong.",
-  "RB0": "Magsimula rito"
+  "RB0": "Magsimula rito",
+  "R6": "Ikaw ang nagpapasya sa paggamit at ikaw ang may pananagutan: suriin, ipasertipika at iakma ayon sa mga tuntunin ng iyong bansa at institusyon. Wala pang security audit mula sa ikatlong panig."
  },
  "ha": {
   "K": "QWS · sakamako · Solana devnet",
@@ -1019,10 +1043,11 @@
   "R3": "A aikin da ba za a iya mayarwa ba, suna yana zuwa da farko. Babu suna, babu hatimi.",
   "R4": "WEN kanta ba ta da wani sharaɗi. Aikin ba ya neman haƙƙin mallaka a kan shawarwarinsa.",
   "R5": "An tabbatar da ranar tsakanin agogo biyu: a cikin bayanin akwai ƙimomin NIST, Solana da Bitcoin, sannan sabobin tambarin lokaci guda biyu a Amurka suka sa hannu.",
-  "RB1": "Yarjejeniya 1.0",
+  "RB1": "Yarjejeniya 1.1",
   "RB2": "Zane-zanen kwafi",
   "R0": "An gayyace ku: ku fara yau. Ku ɗauka, ku faɗi sunan Wen da QWS, ku duba da kanku. Za mu yi farin ciki idan ya taimaka.",
-  "RB0": "Fara a nan"
+  "RB0": "Fara a nan",
+  "R6": "Kai ne ke yanke shawarar amfani da shi kuma alhakin yana kanka: ka duba, ka nemi takardar shaida, ka daidaita bisa dokokin ƙasarka da cibiyarka. Ba a yi binciken tsaro daga waje ba."
  },
  "jv": {
   "K": "QWS · asilé · Solana devnet",
@@ -1060,9 +1085,10 @@
   "R3": "Ing tumindak sing ora bisa dibatalake, jeneng teka dhisik. Tanpa jeneng, tanpa segel.",
   "R4": "WEN dhewe tetep bebas saka syarat apa wae. Proyek iki ora njaluk paten kanggo putusane.",
   "R5": "Tanggale dibuktekake ing antarane rong jam: nilai saka NIST, Solana lan Bitcoin ana ing njero cathetan, banjur rong server cap wektu ing Amerika Serikat nandatangani.",
-  "RB1": "Protokol 1.0",
+  "RB1": "Protokol 1.1",
   "RB2": "Grafik kanggo disalin",
   "R0": "Panjenengan diundang: miwiti dina iki. Jupuken, sebutna Wen lan QWS, priksanen dhewe. Kita seneng yen migunani.",
-  "RB0": "Miwiti ing kene"
+  "RB0": "Miwiti ing kene",
+  "R6": "Keputusan nggunakake lan tanggung jawabe ana ing panjenengan: priksanen, golekna sertifikasi, lan cocogna karo aturan negara lan lembaga panjenengan. Durung ana audit keamanan saka pihak katelu."
  }
 }
