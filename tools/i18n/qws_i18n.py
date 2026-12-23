@@ -27,7 +27,7 @@ def update_block(S):
 def rights_block(S):
     """The protocol of QWS in six lines: open rights, one duty. The full page is on the main site."""
     items = ''.join(f'<li>{e(S[f"R{i}"])}</li>' for i in (1, 2, 3, 4, 6, 5))
-    return (f'<section class="qr-rights" id="qws-rights" aria-labelledby="qws-rights-t" style="border:2px solid #14f195;border-radius:14px;padding:18px 20px;margin:22px 0">'
+    return (f'<section class="qr-rights" id="qws-rights" aria-labelledby="qws-rights-t" style="border:2px solid #14f195;border-radius:14px;padding:18px 20px;margin:22px 0;scroll-margin-top:110px">'
             f'<h2 id="qws-rights-t">{e(S["RT"])}</h2><p><strong>{e(S["R0"])}</strong></p><ul>{items}</ul>'
             f'<p class="qr-links"><a class="btn primary" href="https://wen-watt.github.io/qws/start/" title="{e(S["RB0"])} · WEN · QWS">{e(S["RB0"])}</a> <a class="btn" href="https://wen-watt.github.io/qws/protocol/" title="{e(S["RF"])} · {e(S["RB1"])} · QWS · WEN"><strong>{e(S["RF"])}</strong> · {e(S["RB1"])}</a> <a class="btn" href="https://wen-watt.github.io/lab/graphs.html" title="{e(S["RB2"])} · WEN · QWS">{e(S["RB2"])}</a></p></section>')
 def lang_main(S):
