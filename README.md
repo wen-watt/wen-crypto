@@ -47,6 +47,8 @@ Corrections are welcome through the community on X: https://x.com/i/communities/
 
 ## Rights of QWS on this gateway
 
+**You are invited: start today.** Take it, name Wen and QWS, check it yourself: https://wen-watt.github.io/qws/start/
+
 The decisions of QWS are open to everyone, for commercial work too. The one duty is to say which decisions are used and that the ground is WEN; in an act that cannot be undone, the name comes first. WEN itself stays free of any condition. The protocol 1.0, adopted on 23 December 2026 with an independently signed time: https://wen-watt.github.io/qws/protocol/. In 27 languages here: https://wen-crypto.com/qws/ and `/{language}/qws/`.
 
 Graphs with the code to copy, from Shor's curve to the seals of QWS: https://wen-watt.github.io/lab/graphs.html

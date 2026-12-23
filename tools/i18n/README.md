@@ -13,3 +13,5 @@ Run order: `build.py` → `machine.py` → `seo.py`. `machine.py` writes `/ai/` 
 ## QWS short page (26 languages)
 
 `qws_i18n.py` builds `/qws/` (adds the dated update block to the English page) and `/<lang>/qws/` from `qws/en.json` and `qws/tr.json`, reusing each language's header and footer, adds the QWS item to the menus of the translated pages, and adds the pages to `sitemap.xml` and `llms.txt`. Run it after `build.py` and `seo.py`. Change a string in `en.json`, then the same key in every language of `tr.json`.
+
+`keywords.py` runs last: it writes the keywords of every page by the rule book of the main site and names the target in the links of the English pages. A second run changes nothing.
