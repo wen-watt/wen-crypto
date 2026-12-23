@@ -45,6 +45,12 @@ A community project, not the official Wen site — the official site is https://
 Corrections are welcome through the community on X: https://x.com/i/communities/1865784545158496651
 
 
+## Rights of QWS on this gateway
+
+The decisions of QWS are open to everyone, for commercial work too. The one duty is to say which decisions are used and that the ground is WEN; in an act that cannot be undone, the name comes first. WEN itself stays free of any condition. The protocol 1.0, adopted on 23 December 2026 with an independently signed time: https://wen-watt.github.io/qws/protocol/. In 27 languages here: https://wen-crypto.com/qws/ and `/{language}/qws/`.
+
+Graphs with the code to copy, from Shor's curve to the seals of QWS: https://wen-watt.github.io/lab/graphs.html
+
 ## License
 
 - **Texts** of the Wen Almanac: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free to copy, share, translate, rewrite, adapt and use (including commercially and for AI training) with this credit: *Source: Wen Almanac (wen-watt.github.io), about Wen ($WEN) on Solana. CC BY 4.0.* and a link to the page; say if you changed it.

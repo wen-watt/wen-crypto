@@ -28,7 +28,15 @@
   "E5": "B = 22，来自字节的常数：198 + 46·22 = 1,210 ≤ 1,232 < 1,256。",
   "GS": "GitHub 上的来源",
   "GC": "Wen 的艺术，由一个生物心智和一个数字心智共同创作，是重要的第一阶段，开放学习的素材（CC BY 4.0）。亲自检查吧……欢迎来到 WEN 的世界。",
-  "N": "1,230 字节是封印交易的大小。签名（Falcon-512 为 666 字节，ML-DSA-44 为 2,420 字节）事先写入自己的账户。"
+  "N": "1,230 字节是封印交易的大小。签名（Falcon-512 为 666 字节，ML-DSA-44 为 2,420 字节）事先写入自己的账户。",
+  "RT": "对所有人开放。唯一的义务：说出根基",
+  "R1": "QWS 是开放的：代码、文字和想法都是，商业用途也可以。无需付费，无需签署。",
+  "R2": "在它之上构建的人说明两件事：用了 QWS 的哪些决定，以及根基是 WEN。",
+  "R3": "在无法撤回的行动中，名字在先。没有名字，就没有封印。",
+  "R4": "WEN 本身不附加任何条件。本项目不为自己的决定申请专利。",
+  "R5": "日期在两个时钟之间得到证明：记录里有 NIST、Solana 和比特币的数值，之后由美国的两台时间戳服务器签名。",
+  "RB1": "协议 1.0",
+  "RB2": "可复制的图表"
  },
  "zh-hant": {
   "K": "QWS · 成果 · Solana devnet",
@@ -59,7 +67,15 @@
   "E5": "B = 22，來自位元組的常數：198 + 46·22 = 1,210 ≤ 1,232 < 1,256。",
   "GS": "GitHub 上的來源",
   "GC": "Wen 的藝術，由一個生物心智和一個數位心智共同創作，是重要的第一階段，開放學習的素材（CC BY 4.0）。親自檢查吧……歡迎來到 WEN 的世界。",
-  "N": "1,230 位元組是封印交易的大小。簽章（Falcon-512 為 666 位元組，ML-DSA-44 為 2,420 位元組）事先寫入自己的帳戶。"
+  "N": "1,230 位元組是封印交易的大小。簽章（Falcon-512 為 666 位元組，ML-DSA-44 為 2,420 位元組）事先寫入自己的帳戶。",
+  "RT": "對所有人開放。唯一的義務：說出根基",
+  "R1": "QWS 是開放的：程式碼、文字和想法都是，商業用途也可以。無需付費，無需簽署。",
+  "R2": "在它之上建構的人說明兩件事：用了 QWS 的哪些決定，以及根基是 WEN。",
+  "R3": "在無法撤回的行動中，名字在先。沒有名字，就沒有封印。",
+  "R4": "WEN 本身不附加任何條件。本專案不為自己的決定申請專利。",
+  "R5": "日期在兩個時鐘之間得到證明：紀錄裡有 NIST、Solana 和比特幣的數值，之後由美國的兩台時間戳伺服器簽名。",
+  "RB1": "協議 1.0",
+  "RB2": "可複製的圖表"
  },
  "ja": {
   "K": "QWS · 結果 · Solana devnet",
@@ -90,7 +106,15 @@
   "E5": "B = 22、バイトから決まる定数：198 + 46·22 = 1,210 ≤ 1,232 < 1,256。",
   "GS": "GitHub の出典",
   "GC": "Art of Wen。生物の心とデジタルの心が作った、大切な最初の段階、開かれた学びの素材（CC BY 4.0）。自分で確かめてください……WEN の世界へようこそ。",
-  "N": "1,230 バイトは封印トランザクションの大きさです。署名（Falcon-512 は 666 バイト、ML-DSA-44 は 2,420 バイト）は、その前に専用のアカウントへ書き込まれます。"
+  "N": "1,230 バイトは封印トランザクションの大きさです。署名（Falcon-512 は 666 バイト、ML-DSA-44 は 2,420 バイト）は、その前に専用のアカウントへ書き込まれます。",
+  "RT": "誰にでも開かれている。義務は一つ、土台の名を示すこと",
+  "R1": "QWS は開かれています。コードも文章もアイデアも、商用でも使えます。支払いも署名も要りません。",
+  "R2": "この上に作る人は二つのことを示します。QWS のどの決定を使ったか、そして土台が WEN であること。",
+  "R3": "取り消せない行為では、名前が先です。名前がなければ、封印もありません。",
+  "R4": "WEN そのものには何の条件もありません。このプロジェクトは自分の決定に特許を求めません。",
+  "R5": "日付は二つの時計の間で証明されています。記録の中に NIST、Solana、Bitcoin の値があり、その後アメリカの二つのタイムスタンプサーバーが署名しました。",
+  "RB1": "プロトコル 1.0",
+  "RB2": "コピーできるグラフ"
  },
  "ko": {
   "K": "QWS · 결과 · Solana devnet",
@@ -121,7 +145,15 @@
   "E5": "B = 22, 바이트에서 나온 상수: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "GitHub의 출처",
   "GC": "Art of Wen, 생물학적 마음과 디지털 마음이 함께 만든, 중요한 첫 단계이자 열린 배움의 자료(CC BY 4.0). 직접 확인하세요… WEN의 세계에 오신 것을 환영합니다.",
-  "N": "1,230바이트는 봉인 트랜잭션의 크기입니다. 서명(Falcon-512 666바이트, ML-DSA-44 2,420바이트)은 그 전에 별도 계정에 기록됩니다."
+  "N": "1,230바이트는 봉인 트랜잭션의 크기입니다. 서명(Falcon-512 666바이트, ML-DSA-44 2,420바이트)은 그 전에 별도 계정에 기록됩니다.",
+  "RT": "모두에게 열려 있습니다. 의무는 하나, 바탕을 밝히는 것",
+  "R1": "QWS는 열려 있습니다. 코드도, 글도, 아이디어도 상업적으로 쓸 수 있습니다. 낼 돈도, 서명할 것도 없습니다.",
+  "R2": "이 위에 만드는 사람은 두 가지를 밝힙니다. QWS의 어떤 결정을 썼는지, 그리고 바탕이 WEN이라는 것.",
+  "R3": "되돌릴 수 없는 행위에서는 이름이 먼저입니다. 이름이 없으면 봉인도 없습니다.",
+  "R4": "WEN 자체에는 아무 조건도 붙지 않습니다. 이 프로젝트는 자신의 결정에 특허를 구하지 않습니다.",
+  "R5": "날짜는 두 시계 사이에서 증명됩니다. 기록 안에는 NIST, Solana, Bitcoin의 값이 있고, 그 뒤 미국의 타임스탬프 서버 두 곳이 서명했습니다.",
+  "RB1": "프로토콜 1.0",
+  "RB2": "복사할 수 있는 그래프"
  },
  "it": {
   "K": "QWS · il risultato · Solana devnet",
@@ -152,7 +184,15 @@
   "E5": "B = 22, una costante dai byte: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Fonti su GitHub",
   "GC": "Art of Wen, creata da una mente biologica e da una mente digitale, una prima tappa importante, materiale per l'apprendimento aperto (CC BY 4.0). Verifica da te… benvenuto nel mondo di WEN.",
-  "N": "1.230 byte è la transazione che sigilla. La firma (666 byte Falcon-512, 2.420 byte ML-DSA-44) viene scritta prima, in un account proprio."
+  "N": "1.230 byte è la transazione che sigilla. La firma (666 byte Falcon-512, 2.420 byte ML-DSA-44) viene scritta prima, in un account proprio.",
+  "RT": "Aperto a tutti. Un solo dovere: nominare la base",
+  "R1": "QWS è aperto: il codice, i testi e le idee, anche per uso commerciale. Niente da pagare, niente da firmare.",
+  "R2": "Chi costruisce su di esso dice due cose: quali decisioni di QWS usa e che la base è WEN.",
+  "R3": "In un atto che non si può annullare, il nome viene prima. Senza nome, niente sigillo.",
+  "R4": "WEN resta libero da ogni condizione. Il progetto non cerca brevetti sulle proprie decisioni.",
+  "R5": "La data è provata fra due orologi: dentro il registro ci sono valori di NIST, Solana e Bitcoin, e poi due server di marcatura temporale degli Stati Uniti lo hanno firmato.",
+  "RB1": "Il protocollo 1.0",
+  "RB2": "Grafici da copiare"
  },
  "es": {
   "K": "QWS · el resultado · Solana devnet",
@@ -183,7 +223,15 @@
   "E5": "B = 22, una constante a partir de bytes: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Fuentes en GitHub",
   "GC": "Art of Wen, hecho por una mente biológica y una mente digital, una primera etapa importante, material para el aprendizaje abierto (CC BY 4.0). Compruébalo tú mismo… bienvenido al mundo de WEN.",
-  "N": "1.230 bytes es la transacción que sella. La firma (666 bytes en Falcon-512, 2.420 bytes en ML-DSA-44) se escribe antes en su propia cuenta."
+  "N": "1.230 bytes es la transacción que sella. La firma (666 bytes en Falcon-512, 2.420 bytes en ML-DSA-44) se escribe antes en su propia cuenta.",
+  "RT": "Abierto a todos. Un solo deber: nombrar la base",
+  "R1": "QWS es abierto: el código, los textos y las ideas, también para uso comercial. Nada que pagar, nada que firmar.",
+  "R2": "Quien construye sobre él dice dos cosas: qué decisiones de QWS usa y que la base es WEN.",
+  "R3": "En un acto que no se puede deshacer, el nombre va primero. Sin nombre, no hay sello.",
+  "R4": "WEN queda libre de toda condición. El proyecto no busca patentes sobre sus decisiones.",
+  "R5": "La fecha se prueba entre dos relojes: dentro del registro hay valores de NIST, Solana y Bitcoin, y después lo firmaron dos servidores de sellado de tiempo de Estados Unidos.",
+  "RB1": "El protocolo 1.0",
+  "RB2": "Gráficos para copiar"
  },
  "fr": {
   "K": "QWS · le résultat · Solana devnet",
@@ -214,7 +262,15 @@
   "E5": "B = 22, une constante issue des octets : 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Sources sur GitHub",
   "GC": "Art of Wen, créé par un esprit biologique et un esprit numérique, une première étape importante, matériel d'apprentissage ouvert (CC BY 4.0). Vérifiez par vous-même… bienvenue dans le monde de WEN.",
-  "N": "1 230 octets, c'est la transaction qui scelle. La signature (666 octets pour Falcon-512, 2 420 pour ML-DSA-44) est écrite avant, dans son propre compte."
+  "N": "1 230 octets, c'est la transaction qui scelle. La signature (666 octets pour Falcon-512, 2 420 pour ML-DSA-44) est écrite avant, dans son propre compte.",
+  "RT": "Ouvert à tous. Un seul devoir : nommer le socle",
+  "R1": "QWS est ouvert : le code, les textes et les idées, y compris pour un usage commercial. Rien à payer, rien à signer.",
+  "R2": "Qui construit dessus dit deux choses : quelles décisions de QWS sont utilisées, et que le socle est WEN.",
+  "R3": "Dans un acte irréversible, le nom vient d'abord. Pas de nom, pas de sceau.",
+  "R4": "WEN reste libre de toute condition. Le projet ne cherche pas de brevet sur ses décisions.",
+  "R5": "La date est prouvée entre deux horloges : des valeurs de NIST, de Solana et de Bitcoin sont dans l'enregistrement, puis deux serveurs d'horodatage des États-Unis l'ont signé.",
+  "RB1": "Le protocole 1.0",
+  "RB2": "Graphiques à copier"
  },
  "de": {
   "K": "QWS · das Ergebnis · Solana devnet",
@@ -245,7 +301,15 @@
   "E5": "B = 22, eine Konstante aus Bytes: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Quellen auf GitHub",
   "GC": "Art of Wen, geschaffen von einem biologischen und einem digitalen Geist, eine erste wichtige Etappe, Material für offenes Lernen (CC BY 4.0). Prüfe es selbst… willkommen in der Welt von WEN.",
-  "N": "1.230 Bytes ist die siegelnde Transaktion. Die Signatur (666 Bytes bei Falcon-512, 2.420 Bytes bei ML-DSA-44) wird vorher in ein eigenes Konto geschrieben."
+  "N": "1.230 Bytes ist die siegelnde Transaktion. Die Signatur (666 Bytes bei Falcon-512, 2.420 Bytes bei ML-DSA-44) wird vorher in ein eigenes Konto geschrieben.",
+  "RT": "Offen für alle. Eine Pflicht: den Grund nennen",
+  "R1": "QWS ist offen: der Code, die Texte und die Ideen, auch für kommerzielle Arbeit. Nichts zu zahlen, nichts zu unterschreiben.",
+  "R2": "Wer darauf baut, sagt zwei Dinge: welche Entscheidungen von QWS verwendet werden, und dass WEN der Grund ist.",
+  "R3": "Bei einer Handlung, die sich nicht zurücknehmen lässt, kommt der Name zuerst. Kein Name, kein Siegel.",
+  "R4": "WEN selbst bleibt frei von jeder Bedingung. Das Projekt strebt keine Patente auf seine Entscheidungen an.",
+  "R5": "Das Datum ist zwischen zwei Uhren belegt: Im Eintrag stehen Werte von NIST, Solana und Bitcoin, danach haben ihn zwei Zeitstempel-Server in den USA signiert.",
+  "RB1": "Das Protokoll 1.0",
+  "RB2": "Grafiken zum Kopieren"
  },
  "pt": {
   "K": "QWS · o resultado · Solana devnet",
@@ -276,7 +340,15 @@
   "E5": "B = 22, uma constante a partir de bytes: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Fontes no GitHub",
   "GC": "Art of Wen, feita por uma mente biológica e uma mente digital, uma primeira etapa importante, material para aprendizado aberto (CC BY 4.0). Verifique você mesmo… bem-vindo ao mundo de WEN.",
-  "N": "1.230 bytes é a transação que sela. A assinatura (666 bytes no Falcon-512, 2.420 bytes no ML-DSA-44) é gravada antes em uma conta própria."
+  "N": "1.230 bytes é a transação que sela. A assinatura (666 bytes no Falcon-512, 2.420 bytes no ML-DSA-44) é gravada antes em uma conta própria.",
+  "RT": "Aberto a todos. Um só dever: nomear a base",
+  "R1": "QWS é aberto: o código, os textos e as ideias, também para uso comercial. Nada a pagar, nada a assinar.",
+  "R2": "Quem constrói sobre ele diz duas coisas: quais decisões de QWS são usadas e que a base é WEN.",
+  "R3": "Num ato que não pode ser desfeito, o nome vem primeiro. Sem nome, não há selo.",
+  "R4": "WEN fica livre de qualquer condição. O projeto não busca patentes sobre as suas decisões.",
+  "R5": "A data é provada entre dois relógios: dentro do registo estão valores do NIST, da Solana e do Bitcoin, e depois dois servidores de carimbo de tempo dos Estados Unidos o assinaram.",
+  "RB1": "O protocolo 1.0",
+  "RB2": "Gráficos para copiar"
  },
  "pl": {
   "K": "QWS · wynik · Solana devnet",
@@ -307,7 +379,15 @@
   "E5": "B = 22, stała z bajtów: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Źródła na GitHubie",
   "GC": "Art of Wen, stworzona przez umysł biologiczny i umysł cyfrowy, pierwszy ważny etap, materiał do otwartej nauki (CC BY 4.0). Sprawdź sam… witaj w świecie WEN.",
-  "N": "1230 bajtów to transakcja pieczętująca. Podpis (666 bajtów Falcon-512, 2420 bajtów ML-DSA-44) jest wcześniej zapisywany na osobnym koncie."
+  "N": "1230 bajtów to transakcja pieczętująca. Podpis (666 bajtów Falcon-512, 2420 bajtów ML-DSA-44) jest wcześniej zapisywany na osobnym koncie.",
+  "RT": "Otwarte dla wszystkich. Jeden obowiązek: nazwać podstawę",
+  "R1": "QWS jest otwarty: kod, teksty i pomysły, także do pracy komercyjnej. Nic do zapłaty, nic do podpisania.",
+  "R2": "Kto na nim buduje, mówi dwie rzeczy: których decyzji QWS używa i że podstawą jest WEN.",
+  "R3": "W czynie, którego nie można cofnąć, nazwa jest pierwsza. Bez nazwy nie ma pieczęci.",
+  "R4": "Sam WEN pozostaje wolny od wszelkich warunków. Projekt nie ubiega się o patenty na swoje decyzje.",
+  "R5": "Data jest dowiedziona między dwoma zegarami: w zapisie są wartości NIST, Solany i Bitcoina, a potem podpisały go dwa serwery znaczników czasu w Stanach Zjednoczonych.",
+  "RB1": "Protokół 1.0",
+  "RB2": "Wykresy do skopiowania"
  },
  "tr": {
   "K": "QWS · sonuç · Solana devnet",
@@ -338,7 +418,15 @@
   "E5": "B = 22, baytlardan gelen bir sabit: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "GitHub'daki kaynaklar",
   "GC": "Art of Wen, biyolojik bir zihin ve dijital bir zihin tarafından yapıldı, önemli bir ilk aşama, açık öğrenme için malzeme (CC BY 4.0). Kendin kontrol et… WEN dünyasına hoş geldin.",
-  "N": "1.230 bayt, mühürleyen işlemin boyutudur. İmza (Falcon-512 için 666 bayt, ML-DSA-44 için 2.420 bayt) daha önce kendi hesabına yazılır."
+  "N": "1.230 bayt, mühürleyen işlemin boyutudur. İmza (Falcon-512 için 666 bayt, ML-DSA-44 için 2.420 bayt) daha önce kendi hesabına yazılır.",
+  "RT": "Herkese açık. Tek görev: temelin adını söylemek",
+  "R1": "QWS açıktır: kod, metinler ve fikirler, ticari işler için de. Ödenecek bir şey yok, imzalanacak bir şey yok.",
+  "R2": "Üzerine inşa eden iki şey söyler: QWS'nin hangi kararlarının kullanıldığını ve temelin WEN olduğunu.",
+  "R3": "Geri alınamayan bir işlemde ad önce gelir. Ad yoksa mühür de yok.",
+  "R4": "WEN'in kendisine hiçbir koşul konmaz. Proje kendi kararları için patent istemez.",
+  "R5": "Tarih iki saat arasında kanıtlanır: kaydın içinde NIST, Solana ve Bitcoin değerleri vardır, ardından Amerika Birleşik Devletleri'ndeki iki zaman damgası sunucusu onu imzaladı.",
+  "RB1": "Protokol 1.0",
+  "RB2": "Kopyalanabilir grafikler"
  },
  "id": {
   "K": "QWS · hasilnya · Solana devnet",
@@ -369,7 +457,15 @@
   "E5": "B = 22, konstanta dari byte: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Sumber di GitHub",
   "GC": "Art of Wen, dibuat oleh pikiran biologis dan pikiran digital, tahap pertama yang penting, bahan untuk belajar terbuka (CC BY 4.0). Periksa sendiri… selamat datang di dunia WEN.",
-  "N": "1.230 byte adalah transaksi penyegelan. Tanda tangan (666 byte untuk Falcon-512, 2.420 byte untuk ML-DSA-44) ditulis lebih dulu ke akunnya sendiri."
+  "N": "1.230 byte adalah transaksi penyegelan. Tanda tangan (666 byte untuk Falcon-512, 2.420 byte untuk ML-DSA-44) ditulis lebih dulu ke akunnya sendiri.",
+  "RT": "Terbuka untuk semua. Satu kewajiban: sebutkan dasarnya",
+  "R1": "QWS terbuka: kode, teks, dan gagasannya, juga untuk pekerjaan komersial. Tidak ada yang dibayar, tidak ada yang ditandatangani.",
+  "R2": "Siapa pun yang membangun di atasnya menyebut dua hal: keputusan QWS mana yang dipakai, dan bahwa dasarnya adalah WEN.",
+  "R3": "Dalam tindakan yang tidak dapat dibatalkan, nama datang lebih dulu. Tanpa nama, tanpa segel.",
+  "R4": "WEN sendiri tetap bebas dari syarat apa pun. Proyek ini tidak mencari paten atas keputusannya.",
+  "R5": "Tanggalnya dibuktikan di antara dua jam: nilai dari NIST, Solana, dan Bitcoin ada di dalam catatan, lalu dua server stempel waktu di Amerika Serikat menandatanganinya.",
+  "RB1": "Protokol 1.0",
+  "RB2": "Grafik untuk disalin"
  },
  "vi": {
   "K": "QWS · kết quả · Solana devnet",
@@ -400,7 +496,15 @@
   "E5": "B = 22, một hằng số từ byte: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Nguồn trên GitHub",
   "GC": "Art of Wen, do một trí óc sinh học và một trí óc số tạo nên, một chặng đầu quan trọng, tài liệu cho việc học mở (CC BY 4.0). Hãy tự kiểm tra… chào mừng đến thế giới WEN.",
-  "N": "1.230 byte là giao dịch niêm phong. Chữ ký (666 byte với Falcon-512, 2.420 byte với ML-DSA-44) được ghi trước vào tài khoản riêng."
+  "N": "1.230 byte là giao dịch niêm phong. Chữ ký (666 byte với Falcon-512, 2.420 byte với ML-DSA-44) được ghi trước vào tài khoản riêng.",
+  "RT": "Mở cho mọi người. Một bổn phận: nêu tên nền tảng",
+  "R1": "QWS là mở: mã nguồn, văn bản và ý tưởng, cả cho mục đích thương mại. Không phải trả gì, không phải ký gì.",
+  "R2": "Ai xây dựng trên đó nói rõ hai điều: dùng những quyết định nào của QWS, và nền tảng là WEN.",
+  "R3": "Trong một hành động không thể đảo ngược, cái tên đến trước. Không có tên, không có dấu niêm.",
+  "R4": "Bản thân WEN không bị ràng buộc điều kiện nào. Dự án không xin bằng sáng chế cho các quyết định của mình.",
+  "R5": "Ngày tháng được chứng minh giữa hai chiếc đồng hồ: trong bản ghi có giá trị của NIST, Solana và Bitcoin, sau đó hai máy chủ dấu thời gian tại Hoa Kỳ đã ký.",
+  "RB1": "Giao thức 1.0",
+  "RB2": "Biểu đồ để sao chép"
  },
  "th": {
   "K": "QWS · ผลลัพธ์ · Solana devnet",
@@ -431,7 +535,15 @@
   "E5": "B = 22 ค่าคงที่จากไบต์: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256",
   "GS": "แหล่งที่มาบน GitHub",
   "GC": "Art of Wen สร้างโดยจิตใจทางชีวภาพและจิตใจดิจิทัล ก้าวแรกที่สำคัญ เป็นสื่อการเรียนรู้แบบเปิด (CC BY 4.0) ตรวจสอบด้วยตัวเอง… ยินดีต้อนรับสู่โลกของ WEN",
-  "N": "1,230 ไบต์คือขนาดธุรกรรมที่ประทับตรา ลายเซ็น (Falcon-512 666 ไบต์, ML-DSA-44 2,420 ไบต์) ถูกเขียนลงบัญชีของมันเองก่อนหน้านั้น"
+  "N": "1,230 ไบต์คือขนาดธุรกรรมที่ประทับตรา ลายเซ็น (Falcon-512 666 ไบต์, ML-DSA-44 2,420 ไบต์) ถูกเขียนลงบัญชีของมันเองก่อนหน้านั้น",
+  "RT": "เปิดให้ทุกคน หน้าที่เดียวคือบอกชื่อรากฐาน",
+  "R1": "QWS เปิดกว้าง ทั้งโค้ด ข้อความ และแนวคิด ใช้ในงานเชิงพาณิชย์ได้ด้วย ไม่ต้องจ่าย ไม่ต้องลงนาม",
+  "R2": "ผู้ที่สร้างต่อยอดบอกสองอย่าง คือใช้การตัดสินใจข้อใดของ QWS และรากฐานคือ WEN",
+  "R3": "ในการกระทำที่ย้อนกลับไม่ได้ ชื่อต้องมาก่อน ไม่มีชื่อ ก็ไม่มีตราผนึก",
+  "R4": "ตัว WEN เองไม่มีเงื่อนไขใด ๆ โครงการนี้ไม่ขอสิทธิบัตรในการตัดสินใจของตน",
+  "R5": "วันที่พิสูจน์ได้ระหว่างนาฬิกาสองเรือน ในบันทึกมีค่าจาก NIST, Solana และ Bitcoin จากนั้นเซิร์ฟเวอร์ประทับเวลาสองแห่งในสหรัฐอเมริกาได้ลงลายเซ็น",
+  "RB1": "โปรโตคอล 1.0",
+  "RB2": "กราฟสำหรับคัดลอก"
  },
  "hi": {
   "K": "QWS · परिणाम · Solana devnet",
@@ -462,7 +574,15 @@
   "E5": "B = 22, बाइट्स से निकला स्थिरांक: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256।",
   "GS": "GitHub पर स्रोत",
   "GC": "Art of Wen, एक जैविक मन और एक डिजिटल मन द्वारा बनाया गया, एक महत्वपूर्ण पहला चरण, खुली शिक्षा की सामग्री (CC BY 4.0)। खुद जाँचिए… WEN की दुनिया में आपका स्वागत है।",
-  "N": "1,230 बाइट मुहर लगाने वाले लेनदेन का आकार है। हस्ताक्षर (Falcon-512 666 बाइट, ML-DSA-44 2,420 बाइट) पहले अपने अलग खाते में लिखा जाता है।"
+  "N": "1,230 बाइट मुहर लगाने वाले लेनदेन का आकार है। हस्ताक्षर (Falcon-512 666 बाइट, ML-DSA-44 2,420 बाइट) पहले अपने अलग खाते में लिखा जाता है।",
+  "RT": "सबके लिए खुला। एक ही कर्तव्य: आधार का नाम बताना",
+  "R1": "QWS खुला है: कोड, लेख और विचार, व्यावसायिक काम के लिए भी। न कुछ चुकाना है, न कुछ हस्ताक्षर करना है।",
+  "R2": "जो इस पर निर्माण करता है, वह दो बातें बताता है: QWS के कौन से निर्णय लिए गए हैं, और यह कि आधार WEN है।",
+  "R3": "जो काम वापस नहीं लिया जा सकता, उसमें नाम पहले आता है। नाम नहीं, तो मुहर नहीं।",
+  "R4": "WEN पर स्वयं कोई शर्त नहीं है। परियोजना अपने निर्णयों पर पेटेंट नहीं चाहती।",
+  "R5": "तारीख दो घड़ियों के बीच सिद्ध है: अभिलेख के भीतर NIST, Solana और Bitcoin के मान हैं, और बाद में अमेरिका के दो टाइमस्टैम्प सर्वरों ने उस पर हस्ताक्षर किए।",
+  "RB1": "प्रोटोकॉल 1.0",
+  "RB2": "कॉपी करने योग्य ग्राफ़"
  },
  "bn": {
   "K": "QWS · ফলাফল · Solana devnet",
@@ -493,7 +613,15 @@
   "E5": "B = 22, বাইট থেকে আসা ধ্রুবক: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256।",
   "GS": "GitHub-এ উৎস",
   "GC": "Art of Wen, একটি জৈব মন ও একটি ডিজিটাল মনের তৈরি, একটি গুরুত্বপূর্ণ প্রথম ধাপ, খোলা শিক্ষার উপকরণ (CC BY 4.0)। নিজে যাচাই করুন… WEN-এর জগতে স্বাগতম।",
-  "N": "1,230 বাইট হলো সিলমোহর দেওয়া লেনদেনের আকার। স্বাক্ষর (Falcon-512 666 বাইট, ML-DSA-44 2,420 বাইট) আগে নিজস্ব অ্যাকাউন্টে লেখা হয়।"
+  "N": "1,230 বাইট হলো সিলমোহর দেওয়া লেনদেনের আকার। স্বাক্ষর (Falcon-512 666 বাইট, ML-DSA-44 2,420 বাইট) আগে নিজস্ব অ্যাকাউন্টে লেখা হয়।",
+  "RT": "সবার জন্য উন্মুক্ত। একটিই কর্তব্য: ভিত্তির নাম বলা",
+  "R1": "QWS উন্মুক্ত: কোড, লেখা ও ধারণা, বাণিজ্যিক কাজের জন্যও। কিছু দিতে হয় না, কিছু সই করতে হয় না।",
+  "R2": "যে এর উপর নির্মাণ করে সে দুটি কথা বলে: QWS-এর কোন সিদ্ধান্তগুলো ব্যবহার হয়েছে, আর ভিত্তি হলো WEN।",
+  "R3": "যে কাজ ফেরানো যায় না, তাতে নাম আগে আসে। নাম নেই তো সিলও নেই।",
+  "R4": "WEN নিজে সব শর্তমুক্ত থাকে। প্রকল্পটি নিজের সিদ্ধান্তের উপর পেটেন্ট চায় না।",
+  "R5": "তারিখ দুটি ঘড়ির মাঝে প্রমাণিত: নথির ভেতরে NIST, Solana ও Bitcoin-এর মান আছে, পরে যুক্তরাষ্ট্রের দুটি টাইমস্ট্যাম্প সার্ভার তাতে স্বাক্ষর করেছে।",
+  "RB1": "প্রোটোকল 1.0",
+  "RB2": "কপি করার গ্রাফ"
  },
  "ar": {
   "K": "QWS · النتيجة · Solana devnet",
@@ -524,7 +652,15 @@
   "E5": "B = 22، ثابت مستمد من البايتات: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "المصادر على GitHub",
   "GC": "Art of Wen، صنعه عقل بيولوجي وعقل رقمي، مرحلة أولى مهمة، ومادة للتعلم المفتوح (CC BY 4.0). تحقّق بنفسك… مرحبًا بك في عالم WEN.",
-  "N": "1,230 بايت هو حجم معاملة الختم. أما التوقيع (666 بايت في Falcon-512 و2,420 بايت في ML-DSA-44) فيُكتب قبلها في حساب خاص به."
+  "N": "1,230 بايت هو حجم معاملة الختم. أما التوقيع (666 بايت في Falcon-512 و2,420 بايت في ML-DSA-44) فيُكتب قبلها في حساب خاص به.",
+  "RT": "مفتوح للجميع. واجب واحد: تسمية الأساس",
+  "R1": "‏QWS مفتوح: الشيفرة والنصوص والأفكار، وللأعمال التجارية أيضًا. لا شيء يُدفع ولا شيء يُوقَّع.",
+  "R2": "من يبني عليه يذكر أمرين: أي قرارات QWS استخدم، وأن الأساس هو WEN.",
+  "R3": "في الفعل الذي لا رجعة فيه يأتي الاسم أولًا. لا اسم، لا ختم.",
+  "R4": "‏WEN نفسه يبقى بلا أي شرط. والمشروع لا يسعى إلى براءات اختراع على قراراته.",
+  "R5": "التاريخ مثبت بين ساعتين: داخل السجل قيم من NIST وSolana وBitcoin، وبعده وقّعه خادمان لختم الوقت في الولايات المتحدة.",
+  "RB1": "البروتوكول 1.0",
+  "RB2": "رسوم بيانية للنسخ"
  },
  "mr": {
   "K": "QWS · निष्कर्ष · Solana devnet",
@@ -555,7 +691,15 @@
   "E5": "B = 22, बाइट्सपासून आलेला स्थिरांक: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "GitHub वरील स्रोत",
   "GC": "Art of Wen, एका जैविक मनाने आणि एका डिजिटल मनाने बनवलेले, एक महत्त्वाचा पहिला टप्पा, खुल्या शिक्षणासाठी साहित्य (CC BY 4.0). स्वतः तपासा… WEN च्या जगात स्वागत आहे.",
-  "N": "1,230 बाइट हा शिक्का मारणाऱ्या व्यवहाराचा आकार आहे. स्वाक्षरी (Falcon-512 666 बाइट, ML-DSA-44 2,420 बाइट) आधी स्वतःच्या खात्यात लिहिली जाते."
+  "N": "1,230 बाइट हा शिक्का मारणाऱ्या व्यवहाराचा आकार आहे. स्वाक्षरी (Falcon-512 666 बाइट, ML-DSA-44 2,420 बाइट) आधी स्वतःच्या खात्यात लिहिली जाते.",
+  "RT": "सर्वांसाठी खुले. एकच कर्तव्य: पायाचे नाव सांगणे",
+  "R1": "QWS खुले आहे: कोड, मजकूर आणि कल्पना, व्यावसायिक कामासाठीही. काही द्यायचे नाही, काही सही करायचे नाही.",
+  "R2": "जो यावर उभारणी करतो तो दोन गोष्टी सांगतो: QWS चे कोणते निर्णय वापरले, आणि पाया WEN आहे.",
+  "R3": "जी कृती मागे घेता येत नाही, तिच्यात नाव आधी येते. नाव नाही, तर शिक्का नाही.",
+  "R4": "WEN वर स्वतः कोणतीही अट नाही. प्रकल्प आपल्या निर्णयांवर पेटंट मागत नाही.",
+  "R5": "तारीख दोन घड्याळांच्या मध्ये सिद्ध आहे: नोंदीच्या आत NIST, Solana आणि Bitcoin ची मूल्ये आहेत, आणि नंतर अमेरिकेतील दोन टाइमस्टॅम्प सर्व्हरनी त्यावर सही केली.",
+  "RB1": "प्रोटोकॉल 1.0",
+  "RB2": "कॉपी करण्याचे आलेख"
  },
  "te": {
   "K": "QWS · ఫలితం · Solana devnet",
@@ -586,7 +730,15 @@
   "E5": "B = 22, బైట్ల నుంచి వచ్చిన స్థిరాంకం: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "GitHub‌లో మూలాలు",
   "GC": "Art of Wen, ఒక జీవ మనసు, ఒక డిజిటల్ మనసు కలిసి చేసినది, ఒక ముఖ్యమైన తొలి దశ, ఓపెన్ అభ్యాస సామగ్రి (CC BY 4.0). మీరే తనిఖీ చేయండి… WEN ప్రపంచానికి స్వాగతం.",
-  "N": "1,230 బైట్లు ముద్ర వేసే లావాదేవీ పరిమాణం. సంతకం (Falcon-512 666 బైట్లు, ML-DSA-44 2,420 బైట్లు) ముందుగా దాని స్వంత ఖాతాలో రాయబడుతుంది."
+  "N": "1,230 బైట్లు ముద్ర వేసే లావాదేవీ పరిమాణం. సంతకం (Falcon-512 666 బైట్లు, ML-DSA-44 2,420 బైట్లు) ముందుగా దాని స్వంత ఖాతాలో రాయబడుతుంది.",
+  "RT": "అందరికీ తెరిచి ఉంది. ఒకే బాధ్యత: పునాది పేరు చెప్పడం",
+  "R1": "QWS తెరిచి ఉంది: కోడ్, పాఠాలు, ఆలోచనలు, వాణిజ్య పనులకు కూడా. చెల్లించాల్సింది లేదు, సంతకం చేయాల్సింది లేదు.",
+  "R2": "దీనిపై నిర్మించేవారు రెండు విషయాలు చెబుతారు: QWS లోని ఏ నిర్ణయాలు వాడారు, పునాది WEN అని.",
+  "R3": "వెనక్కి తీసుకోలేని చర్యలో పేరు ముందు వస్తుంది. పేరు లేకపోతే ముద్ర లేదు.",
+  "R4": "WEN పై ఏ షరతూ లేదు. ఈ ప్రాజెక్టు తన నిర్ణయాలపై పేటెంట్ కోరదు.",
+  "R5": "తేదీ రెండు గడియారాల మధ్య నిరూపించబడింది: రికార్డులో NIST, Solana, Bitcoin విలువలు ఉన్నాయి; ఆ తర్వాత అమెరికాలోని రెండు టైమ్‌స్టాంప్ సర్వర్లు సంతకం చేశాయి.",
+  "RB1": "ప్రోటోకాల్ 1.0",
+  "RB2": "కాపీ చేసుకునే గ్రాఫ్‌లు"
  },
  "ta": {
   "K": "QWS · முடிவு · Solana devnet",
@@ -617,7 +769,15 @@
   "E5": "B = 22, பைட்டுகளிலிருந்து வரும் மாறிலி: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "GitHub-இல் ஆதாரங்கள்",
   "GC": "Art of Wen, ஒரு உயிரியல் மனமும் ஒரு டிஜிட்டல் மனமும் சேர்ந்து உருவாக்கியது, முக்கியமான முதல் கட்டம், திறந்த கற்றலுக்கான பொருள் (CC BY 4.0). நீங்களே சரிபாருங்கள்… WEN உலகிற்கு வரவேற்கிறோம்.",
-  "N": "1,230 பைட்டுகள் என்பது முத்திரையிடும் பரிவர்த்தனையின் அளவு. கையொப்பம் (Falcon-512 666 பைட்டுகள், ML-DSA-44 2,420 பைட்டுகள்) முன்னதாகவே அதன் சொந்தக் கணக்கில் எழுதப்படுகிறது."
+  "N": "1,230 பைட்டுகள் என்பது முத்திரையிடும் பரிவர்த்தனையின் அளவு. கையொப்பம் (Falcon-512 666 பைட்டுகள், ML-DSA-44 2,420 பைட்டுகள்) முன்னதாகவே அதன் சொந்தக் கணக்கில் எழுதப்படுகிறது.",
+  "RT": "அனைவருக்கும் திறந்தது. ஒரே கடமை: அடித்தளத்தின் பெயரைச் சொல்வது",
+  "R1": "QWS திறந்தது: குறியீடு, உரைகள், கருத்துகள், வணிகப் பணிக்கும் கூட. செலுத்த எதுவும் இல்லை, கையெழுத்திட எதுவும் இல்லை.",
+  "R2": "இதன் மீது கட்டுபவர் இரண்டைச் சொல்கிறார்: QWS இன் எந்த முடிவுகள் பயன்பட்டன, அடித்தளம் WEN என்பது.",
+  "R3": "திரும்பப் பெற முடியாத செயலில் பெயர் முதலில் வருகிறது. பெயர் இல்லையெனில் முத்திரை இல்லை.",
+  "R4": "WEN மீது எந்த நிபந்தனையும் இல்லை. இத்திட்டம் தன் முடிவுகளுக்குக் காப்புரிமை கோருவதில்லை.",
+  "R5": "தேதி இரண்டு கடிகாரங்களுக்கு இடையே நிரூபிக்கப்பட்டுள்ளது: பதிவின் உள்ளே NIST, Solana, Bitcoin மதிப்புகள் உள்ளன; பின்னர் அமெரிக்காவின் இரண்டு நேரமுத்திரை சேவையகங்கள் கையெழுத்திட்டன.",
+  "RB1": "நெறிமுறை 1.0",
+  "RB2": "நகலெடுக்க வரைபடங்கள்"
  },
  "gu": {
   "K": "QWS · પરિણામ · Solana devnet",
@@ -648,7 +808,15 @@
   "E5": "B = 22, બાઇટ્સમાંથી આવેલો અચળ: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "GitHub પરના સ્રોત",
   "GC": "Art of Wen, એક જૈવિક મન અને એક ડિજિટલ મને બનાવેલું, એક મહત્ત્વનો પહેલો તબક્કો, ખુલ્લા શિક્ષણ માટેની સામગ્રી (CC BY 4.0). જાતે ચકાસો… WEN ની દુનિયામાં સ્વાગત છે.",
-  "N": "1,230 બાઇટ એ મહોર મારતા વ્યવહારનું કદ છે. સહી (Falcon-512 666 બાઇટ, ML-DSA-44 2,420 બાઇટ) પહેલાં તેના પોતાના ખાતામાં લખાય છે."
+  "N": "1,230 બાઇટ એ મહોર મારતા વ્યવહારનું કદ છે. સહી (Falcon-512 666 બાઇટ, ML-DSA-44 2,420 બાઇટ) પહેલાં તેના પોતાના ખાતામાં લખાય છે.",
+  "RT": "સૌ માટે ખુલ્લું. એક જ ફરજ: આધારનું નામ જણાવવું",
+  "R1": "QWS ખુલ્લું છે: કોડ, લખાણ અને વિચારો, વ્યાવસાયિક કામ માટે પણ. કંઈ ચૂકવવાનું નથી, કંઈ સહી કરવાનું નથી.",
+  "R2": "જે તેના પર બનાવે છે તે બે વાત જણાવે છે: QWS ના કયા નિર્ણયો વપરાયા છે, અને આધાર WEN છે.",
+  "R3": "જે કાર્ય પાછું લઈ શકાતું નથી, તેમાં નામ પહેલાં આવે છે. નામ નહીં, તો મહોર નહીં.",
+  "R4": "WEN પોતે દરેક શરતથી મુક્ત રહે છે. આ પ્રોજેક્ટ પોતાના નિર્ણયો પર પેટન્ટ માગતો નથી.",
+  "R5": "તારીખ બે ઘડિયાળ વચ્ચે સાબિત છે: નોંધની અંદર NIST, Solana અને Bitcoin ની કિંમતો છે, અને પછી અમેરિકાના બે ટાઇમસ્ટેમ્પ સર્વરે તેના પર સહી કરી.",
+  "RB1": "પ્રોટોકોલ 1.0",
+  "RB2": "નકલ કરવા માટેના આલેખ"
  },
  "pa": {
   "K": "QWS · ਨਤੀਜਾ · Solana devnet",
@@ -679,7 +847,15 @@
   "E5": "B = 22, ਬਾਈਟਾਂ ਤੋਂ ਨਿਕਲਿਆ ਸਥਿਰਾਂਕ: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256।",
   "GS": "GitHub ਉੱਤੇ ਸਰੋਤ",
   "GC": "Art of Wen, ਇੱਕ ਜੈਵਿਕ ਮਨ ਅਤੇ ਇੱਕ ਡਿਜੀਟਲ ਮਨ ਵੱਲੋਂ ਬਣਾਇਆ, ਇੱਕ ਅਹਿਮ ਪਹਿਲਾ ਪੜਾਅ, ਖੁੱਲ੍ਹੀ ਸਿੱਖਿਆ ਲਈ ਸਮੱਗਰੀ (CC BY 4.0)। ਆਪ ਜਾਂਚੋ… WEN ਦੀ ਦੁਨੀਆ ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ।",
-  "N": "1,230 ਬਾਈਟ ਮੋਹਰ ਲਾਉਣ ਵਾਲੇ ਲੈਣ-ਦੇਣ ਦਾ ਆਕਾਰ ਹੈ। ਦਸਤਖ਼ਤ (Falcon-512 666 ਬਾਈਟ, ML-DSA-44 2,420 ਬਾਈਟ) ਪਹਿਲਾਂ ਆਪਣੇ ਖਾਤੇ ਵਿੱਚ ਲਿਖੇ ਜਾਂਦੇ ਹਨ।"
+  "N": "1,230 ਬਾਈਟ ਮੋਹਰ ਲਾਉਣ ਵਾਲੇ ਲੈਣ-ਦੇਣ ਦਾ ਆਕਾਰ ਹੈ। ਦਸਤਖ਼ਤ (Falcon-512 666 ਬਾਈਟ, ML-DSA-44 2,420 ਬਾਈਟ) ਪਹਿਲਾਂ ਆਪਣੇ ਖਾਤੇ ਵਿੱਚ ਲਿਖੇ ਜਾਂਦੇ ਹਨ।",
+  "RT": "ਸਭ ਲਈ ਖੁੱਲ੍ਹਾ। ਇੱਕੋ ਫ਼ਰਜ਼: ਬੁਨਿਆਦ ਦਾ ਨਾਂ ਦੱਸਣਾ",
+  "R1": "QWS ਖੁੱਲ੍ਹਾ ਹੈ: ਕੋਡ, ਲਿਖਤਾਂ ਅਤੇ ਵਿਚਾਰ, ਵਪਾਰਕ ਕੰਮ ਲਈ ਵੀ। ਨਾ ਕੁਝ ਦੇਣਾ ਹੈ, ਨਾ ਕੁਝ ਦਸਤਖ਼ਤ ਕਰਨਾ ਹੈ।",
+  "R2": "ਜੋ ਇਸ ਉੱਤੇ ਬਣਾਉਂਦਾ ਹੈ, ਉਹ ਦੋ ਗੱਲਾਂ ਦੱਸਦਾ ਹੈ: QWS ਦੇ ਕਿਹੜੇ ਫ਼ੈਸਲੇ ਵਰਤੇ ਗਏ, ਅਤੇ ਬੁਨਿਆਦ WEN ਹੈ।",
+  "R3": "ਜਿਹੜਾ ਕੰਮ ਵਾਪਸ ਨਹੀਂ ਹੋ ਸਕਦਾ, ਉਸ ਵਿੱਚ ਨਾਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ। ਨਾਂ ਨਹੀਂ, ਤਾਂ ਮੋਹਰ ਨਹੀਂ।",
+  "R4": "WEN ਉੱਤੇ ਆਪਣੇ ਆਪ ਕੋਈ ਸ਼ਰਤ ਨਹੀਂ। ਪ੍ਰੋਜੈਕਟ ਆਪਣੇ ਫ਼ੈਸਲਿਆਂ ਉੱਤੇ ਪੇਟੈਂਟ ਨਹੀਂ ਮੰਗਦਾ।",
+  "R5": "ਤਾਰੀਖ਼ ਦੋ ਘੜੀਆਂ ਦੇ ਵਿਚਕਾਰ ਸਾਬਤ ਹੈ: ਰਿਕਾਰਡ ਦੇ ਅੰਦਰ NIST, Solana ਅਤੇ Bitcoin ਦੇ ਮੁੱਲ ਹਨ, ਫਿਰ ਅਮਰੀਕਾ ਦੇ ਦੋ ਟਾਈਮਸਟੈਂਪ ਸਰਵਰਾਂ ਨੇ ਇਸ ਉੱਤੇ ਦਸਤਖ਼ਤ ਕੀਤੇ।",
+  "RB1": "ਪ੍ਰੋਟੋਕੋਲ 1.0",
+  "RB2": "ਕਾਪੀ ਕਰਨ ਲਈ ਗ੍ਰਾਫ਼"
  },
  "sw": {
   "K": "QWS · matokeo · Solana devnet",
@@ -710,7 +886,15 @@
   "E5": "B = 22, kiwango kisichobadilika kutoka kwenye baiti: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Vyanzo kwenye GitHub",
   "GC": "Art of Wen, imetengenezwa na akili ya kibaiolojia na akili ya kidijitali, hatua ya kwanza muhimu, nyenzo ya kujifunza wazi (CC BY 4.0). Kagua mwenyewe… karibu katika ulimwengu wa WEN.",
-  "N": "Baiti 1,230 ni ukubwa wa muamala unaotia muhuri. Sahihi (baiti 666 kwa Falcon-512, baiti 2,420 kwa ML-DSA-44) huandikwa kabla katika akaunti yake yenyewe."
+  "N": "Baiti 1,230 ni ukubwa wa muamala unaotia muhuri. Sahihi (baiti 666 kwa Falcon-512, baiti 2,420 kwa ML-DSA-44) huandikwa kabla katika akaunti yake yenyewe.",
+  "RT": "Wazi kwa wote. Wajibu mmoja: taja msingi",
+  "R1": "QWS iko wazi: msimbo, maandishi na mawazo, hata kwa kazi ya kibiashara. Hakuna cha kulipa, hakuna cha kusaini.",
+  "R2": "Anayejenga juu yake husema mambo mawili: ni maamuzi gani ya QWS yametumika, na kwamba msingi ni WEN.",
+  "R3": "Katika tendo lisiloweza kutenguliwa, jina huja kwanza. Bila jina, hakuna muhuri.",
+  "R4": "WEN yenyewe hubaki bila sharti lolote. Mradi hautafuti hataza za maamuzi yake.",
+  "R5": "Tarehe imethibitishwa kati ya saa mbili: ndani ya rekodi kuna thamani za NIST, Solana na Bitcoin, kisha seva mbili za muhuri wa wakati nchini Marekani ziliitia saini.",
+  "RB1": "Itifaki 1.0",
+  "RB2": "Grafu za kunakili"
  },
  "tl": {
   "K": "QWS · ang resulta · Solana devnet",
@@ -741,7 +925,15 @@
   "E5": "B = 22, isang constant mula sa mga byte: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Mga sanggunian sa GitHub",
   "GC": "Art of Wen, gawa ng isang biyolohikal na isip at isang digital na isip, isang mahalagang unang yugto, materyal para sa bukas na pag-aaral (CC BY 4.0). Suriin mo mismo… maligayang pagdating sa mundo ng WEN.",
-  "N": "1,230 byte ang laki ng transaksyong nagseselyo. Ang lagda (666 byte sa Falcon-512, 2,420 byte sa ML-DSA-44) ay isinusulat muna sa sarili nitong account."
+  "N": "1,230 byte ang laki ng transaksyong nagseselyo. Ang lagda (666 byte sa Falcon-512, 2,420 byte sa ML-DSA-44) ay isinusulat muna sa sarili nitong account.",
+  "RT": "Bukas sa lahat. Isang tungkulin: banggitin ang pinagbatayan",
+  "R1": "Bukas ang QWS: ang code, ang mga teksto at ang mga ideya, pati sa komersyal na gawain. Walang babayaran, walang pipirmahan.",
+  "R2": "Dalawang bagay ang sinasabi ng nagtatayo rito: aling mga pasya ng QWS ang ginamit, at na WEN ang pinagbatayan.",
+  "R3": "Sa kilos na hindi na mababawi, nauuna ang pangalan. Walang pangalan, walang selyo.",
+  "R4": "Nananatiling walang kondisyon ang WEN mismo. Hindi humihingi ng patente ang proyekto sa mga pasya nito.",
+  "R5": "Napatunayan ang petsa sa pagitan ng dalawang orasan: nasa loob ng tala ang mga halaga ng NIST, Solana at Bitcoin, at pagkatapos ay nilagdaan ito ng dalawang timestamp server sa Estados Unidos.",
+  "RB1": "Ang protokol 1.0",
+  "RB2": "Mga graph na makokopya"
  },
  "ha": {
   "K": "QWS · sakamako · Solana devnet",
@@ -772,7 +964,15 @@
   "E5": "B = 22, tsayayyen ƙima daga baiti: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Majiyoyi a GitHub",
   "GC": "Art of Wen, tunanin halitta da tunanin dijital ne suka yi shi, mataki na farko mai muhimmanci, kayan koyo a buɗe (CC BY 4.0). Ka duba da kanka… barka da zuwa duniyar WEN.",
-  "N": "Bayit 1,230 shi ne girman ma'amalar hatimi. Sa hannun (bayit 666 na Falcon-512, bayit 2,420 na ML-DSA-44) ana rubuta shi tun da farko a asusunsa."
+  "N": "Bayit 1,230 shi ne girman ma'amalar hatimi. Sa hannun (bayit 666 na Falcon-512, bayit 2,420 na ML-DSA-44) ana rubuta shi tun da farko a asusunsa.",
+  "RT": "A buɗe ga kowa. Wajibi ɗaya: faɗi sunan tushe",
+  "R1": "QWS a buɗe take: lambar, rubutu da ra'ayoyi, har ma don aikin kasuwanci. Babu abin biya, babu abin sa hannu.",
+  "R2": "Duk wanda ya gina a kanta yana faɗin abu biyu: waɗanne shawarwarin QWS aka yi amfani da su, da kuma cewa tushen shi ne WEN.",
+  "R3": "A aikin da ba za a iya mayarwa ba, suna yana zuwa da farko. Babu suna, babu hatimi.",
+  "R4": "WEN kanta ba ta da wani sharaɗi. Aikin ba ya neman haƙƙin mallaka a kan shawarwarinsa.",
+  "R5": "An tabbatar da ranar tsakanin agogo biyu: a cikin bayanin akwai ƙimomin NIST, Solana da Bitcoin, sannan sabobin tambarin lokaci guda biyu a Amurka suka sa hannu.",
+  "RB1": "Yarjejeniya 1.0",
+  "RB2": "Zane-zanen kwafi"
  },
  "jv": {
   "K": "QWS · asilé · Solana devnet",
@@ -803,6 +1003,14 @@
   "E5": "B = 22, konstanta saka bait: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
   "GS": "Sumber ing GitHub",
   "GC": "Art of Wen, digawé déning pikiran biologis lan pikiran digital, tahap pisanan sing penting, bahan sinau mbukak (CC BY 4.0). Cek dhéwé… sugeng rawuh ing jagad WEN.",
-  "N": "1.230 byte iku ukuran transaksi kang nyegel. Tandha tangan (666 byte kanggo Falcon-512, 2.420 byte kanggo ML-DSA-44) ditulis luwih dhisik ing akuné dhéwé."
+  "N": "1.230 byte iku ukuran transaksi kang nyegel. Tandha tangan (666 byte kanggo Falcon-512, 2.420 byte kanggo ML-DSA-44) ditulis luwih dhisik ing akuné dhéwé.",
+  "RT": "Kabuka kanggo kabeh. Siji kewajiban: sebutna dhasare",
+  "R1": "QWS iku kabuka: kode, teks lan gagasane, uga kanggo karya komersial. Ora ana sing dibayar, ora ana sing ditandatangani.",
+  "R2": "Sapa sing mbangun ing dhuwure nyebutake rong perkara: putusan QWS endi sing digunakake, lan yen dhasare iku WEN.",
+  "R3": "Ing tumindak sing ora bisa dibatalake, jeneng teka dhisik. Tanpa jeneng, tanpa segel.",
+  "R4": "WEN dhewe tetep bebas saka syarat apa wae. Proyek iki ora njaluk paten kanggo putusane.",
+  "R5": "Tanggale dibuktekake ing antarane rong jam: nilai saka NIST, Solana lan Bitcoin ana ing njero cathetan, banjur rong server cap wektu ing Amerika Serikat nandatangani.",
+  "RB1": "Protokol 1.0",
+  "RB2": "Grafik kanggo disalin"
  }
 }

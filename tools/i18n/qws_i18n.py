@@ -24,11 +24,17 @@ def update_block(S):
             f'<p>{e(S["L"])}</p><ol>{items}</ol><p>{e(S["N"])}</p><p class="small">{e(S["B"])}</p>'
             f'<p class="qr-links"><a class="btn primary" href="{U["key"]}">QWS/1 · K1–K14</a> <a class="btn" href="{U["live"]}">{e(S["A1"])}</a> <a class="btn" href="{U["proof"]}">64 / 64</a> <a class="btn" href="{U["repo"]}">{e(S["A2"])}</a> '
             f'<a class="btn" href="{U["no18"]}">{e(S["A4"])}</a> <a class="btn" href="{U["full"]}">{e(S["A3"])}</a></p></section>')
+def rights_block(S):
+    """The protocol of QWS in five lines: open rights, one duty. The full page is on the main site."""
+    items = ''.join(f'<li>{e(S[f"R{i}"])}</li>' for i in range(1, 6))
+    return (f'<section class="qr-rights" id="qws-rights" aria-labelledby="qws-rights-t" style="border:2px solid #14f195;border-radius:14px;padding:18px 20px;margin:22px 0">'
+            f'<h2 id="qws-rights-t">{e(S["RT"])}</h2><ul>{items}</ul>'
+            f'<p class="qr-links"><a class="btn primary" href="https://wen-watt.github.io/qws/protocol/" title="{e(S["RB1"])} · QWS · WEN">{e(S["RB1"])}</a> <a class="btn" href="https://wen-watt.github.io/lab/graphs.html" title="{e(S["RB2"])} · WEN · QWS">{e(S["RB2"])}</a></p></section>')
 def lang_main(S):
     return (f'<main id="main"><section class="qr" aria-labelledby="qr-title" style="max-width:980px;margin:0 auto;padding:clamp(32px,5vw,64px) var(--gut)">'
             f'<p class="small">{e(S["GK"])}</p><h1 id="qr-title" style="font:400 clamp(1.8rem,4vw,2.8rem)/1.1 var(--display);margin:0 0 .6rem">{e(S["GH"])}</h1>'
             f'<p>{e(S["GI"])}</p><p class="small">{e(S["B"])} {e(S["GO"])} <code>{MINT}</code></p>'
-            + update_block(S) +
+            + update_block(S) + rights_block(S) +
             f'<section aria-labelledby="qr-src" style="border-top:1px solid var(--line);padding-top:22px"><h2 id="qr-src">{e(S["GS"])}</h2>'
             f'<p class="qr-src"><a class="btn" href="{U["src"]}">6nit2t… · 1d9f6df9…</a> <a class="btn" href="{U["repo"]}">wen-watt/qws</a> <a class="btn" href="{U["no18"]}">No. 18</a>{MORE}</p>'
             f'<p class="small">{e(S["GC"])}</p></section></section></main>')
@@ -83,7 +89,8 @@ def build_en():
     s = open(p, encoding='utf-8').read()
     s = re.sub(r'<section class="qr-up" id="qws-dec21".*?</section>', '', s, flags=re.S)
     anchor = '<article class="qr-card">'
-    s = s.replace(anchor, update_block(EN) + anchor, 1)
+    s = re.sub(r'<section class="qr-rights" id="qws-rights".*?</section>', '', s, flags=re.S)
+    s = s.replace(anchor, update_block(EN) + rights_block(EN) + anchor, 1)
     s = re.sub(r'\n<link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', s)
     s = s.replace('<link rel="canonical" href="https://wen-crypto.com/qws/">', '<link rel="canonical" href="https://wen-crypto.com/qws/">\n' + hreflang(), 1)
     s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(EN["GD"])}">', s, count=1)
@@ -108,7 +115,7 @@ def seo():
     sm = open(f'{ROOT}/sitemap.xml', encoding='utf-8').read()
     import re as _re
     sm = _re.sub(r'<url><loc>https://wen-crypto.com/[a-z-]+/qws/</loc>.*?</url>\n?', '', sm)
-    add = ''.join(f'<url><loc>{url(l[0])}</loc><lastmod>2026-12-22</lastmod></url>\n' for l in LANGS)
+    add = ''.join(f'<url><loc>{url(l[0])}</loc><lastmod>2026-12-23</lastmod></url>\n' for l in LANGS)
     a = '<url><loc>https://wen-crypto.com/qws/</loc><lastmod>2026-12-22</lastmod></url>'
     if a in sm: sm = sm.replace(a, a + '\n' + add.rstrip('\n'), 1)
     open(f'{ROOT}/sitemap.xml', 'w', encoding='utf-8').write(sm)

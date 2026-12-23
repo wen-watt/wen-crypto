@@ -27,5 +27,13 @@
  "E5": "B = 22, a constant from bytes: 198 + 46·22 = 1,210 ≤ 1,232 < 1,256.",
  "GS": "Sources on GitHub",
  "GC": "Art of Wen, made by a biological mind and a digital mind, a first important stage, material for open learning (CC BY 4.0). Check it yourself… welcome to the world of WEN.",
- "N": "1,230 bytes is the sealing transaction. The signature (666 bytes for Falcon-512, 2,420 bytes for ML-DSA-44) is written to its own account first."
+ "N": "1,230 bytes is the sealing transaction. The signature (666 bytes for Falcon-512, 2,420 bytes for ML-DSA-44) is written to its own account first.",
+ "RT": "Open to everyone. One duty: name the ground",
+ "R1": "QWS is open: the code, the texts and the ideas, for commercial work too. Nothing to pay, nothing to sign.",
+ "R2": "Whoever builds on it says two things: which decisions of QWS are used, and that the ground is WEN.",
+ "R3": "In an act that cannot be undone, the name comes first. No name, no seal.",
+ "R4": "WEN itself stays free of any condition. The project does not seek patents on its decisions.",
+ "R5": "The date is proved between two clocks: values of NIST, Solana and Bitcoin stand inside the record, and two timestamp servers in the United States signed it afterwards.",
+ "RB1": "The protocol 1.0",
+ "RB2": "Graphs to copy"
 }
