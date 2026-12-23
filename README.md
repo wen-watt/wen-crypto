@@ -39,6 +39,8 @@ Plain HTML, CSS and JavaScript served by GitHub Pages from the repository root â
 `assets/js/nav.js` draws the menu and footer on every page; `assets/css/style.css` is the only stylesheet (both are versioned with `?v=`).
 Posts live in `posts/`, the Lab in `lab/` (example code under `lab/code/`, Apache-2.0), image stories in `image-story/`, pictures in `wen-media/`.
 
+After a change run `node tools/meta/dates.mjs`, last of all. It gives a page a new date in `sitemap.xml` only when its own words or pictures changed, and says when a page is missing in the map. IndexNow gets only those pages.
+
 ## Status
 
 A community project, not the official Wen site â€” the official site is https://wenwencoin.com/. Educational content, not financial advice.

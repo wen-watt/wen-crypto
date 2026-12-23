@@ -116,8 +116,9 @@ def seo():
     import re as _re
     sm = _re.sub(r'<url><loc>https://wen-crypto.com/[a-z-]+/qws/</loc>.*?</url>\n?', '', sm)
     add = ''.join(f'<url><loc>{url(l[0])}</loc><lastmod>2026-12-23</lastmod></url>\n' for l in LANGS)
-    a = '<url><loc>https://wen-crypto.com/qws/</loc><lastmod>2026-12-22</lastmod></url>'
-    if a in sm: sm = sm.replace(a, a + '\n' + add.rstrip('\n'), 1)
+    # The place is found by the address, never by a date: on December 23, 2026 a fixed date here dropped 26 pages from the map.
+    sm, n = _re.subn(r'(<url><loc>https://wen-crypto.com/qws/</loc>.*?</url>\n?)', lambda m: m.group(1).rstrip('\n') + '\n' + add, sm, count=1)
+    assert n == 1 and sm.count('/qws/</loc>') == len(LANGS) + 1, 'a page of QWS is missing in sitemap.xml'
     open(f'{ROOT}/sitemap.xml', 'w', encoding='utf-8').write(sm)
     ll = open(f'{ROOT}/llms.txt', encoding='utf-8').read()
     line = '- QWS, short page in 26 languages (the result: two post-quantum seals, Falcon-512 and ML-DSA-44, over the same 17 records; keys pinned; bad attempts refused; deployed from the verifiable build): https://wen-crypto.com/{code}/qws/ (e.g. https://wen-crypto.com/it/qws/, https://wen-crypto.com/zh/qws/).'
