@@ -51,7 +51,7 @@ Corrections are welcome through the community on X: https://x.com/i/communities/
 
 **You are invited: start today.** Take it, name Wen and QWS, check it yourself: https://wen-watt.github.io/qws/start/
 
-The decisions of QWS are open to everyone, for commercial work too. The one duty is to say which decisions are used and that the ground is WEN; in an act that cannot be undone, the name comes first. WEN itself stays free of any condition. Whoever takes it into a product or an institution decides, checks and carries the responsibility. The protocol, version 1.1, adopted on 23 December 2026 with an independently signed time: https://wen-watt.github.io/qws/protocol/. In 27 languages here: https://wen-crypto.com/qws/ and `/{language}/qws/`.
+The decisions of QWS are open to everyone, for commercial work too. The one duty is to say which decisions are used and that the ground is WEN; in an act that cannot be undone, the name comes first. WEN itself stays free of any condition. Whoever takes it into a product or an institution decides, checks and carries the responsibility. The protocol, version 1.2, begins with where WEN comes from: the poem of @weremeow, published on 23 December 2023, its NFT and the mint, read from the network. It was adopted on 23 December 2026 with an independently signed time: https://wen-watt.github.io/qws/protocol/. In 27 languages here: https://wen-crypto.com/qws/ and `/{language}/qws/`.
 
 Graphs with the code to copy, from Shor's curve to the seals of QWS: https://wen-watt.github.io/lab/graphs.html
 

@@ -34,13 +34,14 @@
   "R2": "在它之上构建的人说明两件事：用了 QWS 的哪些决定，以及根基是 WEN。",
   "R3": "在无法撤回的行动中，名字在先。没有名字，就没有封印。",
   "R4": "WEN 本身不附加任何条件。本项目不为自己的决定申请专利。",
-  "R5": "日期在两个时钟之间得到证明：记录里有 NIST、Solana 和比特币的数值，之后由美国的两台时间戳服务器签名。",
-  "RB1": "协议 1.1",
+  "R5": "日期在两个时钟之间得到证明：记录里有 NIST、Solana 和比特币的数值，之后由美国的两台时间戳服务器签名。这只证明日期。他们都没有审查或批准文本。",
+  "RB1": "协议 1.2",
   "RB2": "可复制的图表",
   "R0": "诚邀您今天就开始：拿去用，说明 Wen 和 QWS，自己检查。若能帮到您，我们很高兴。",
   "RB0": "从这里开始",
   "R6": "是否采用由您自己决定，责任也由您承担：请按您所在国家和机构的规则检查、认证并调整。尚未进行第三方安全审计。",
-  "RF": "权利"
+  "RF": "权利",
+  "RO": "WEN 在先，它不属于我们。@weremeow 于 2023年12月23日发表了那首诗。2024年1月23日，这首诗在 Solana 上成为一枚 NFT，同一天早晨 WEN 诞生。"
  },
  "zh-hant": {
   "K": "QWS · 成果 · Solana devnet",
@@ -77,13 +78,14 @@
   "R2": "在它之上建構的人說明兩件事：用了 QWS 的哪些決定，以及根基是 WEN。",
   "R3": "在無法撤回的行動中，名字在先。沒有名字，就沒有封印。",
   "R4": "WEN 本身不附加任何條件。本專案不為自己的決定申請專利。",
-  "R5": "日期在兩個時鐘之間得到證明：紀錄裡有 NIST、Solana 和比特幣的數值，之後由美國的兩台時間戳伺服器簽名。",
-  "RB1": "協議 1.1",
+  "R5": "日期在兩個時鐘之間得到證明：紀錄裡有 NIST、Solana 和比特幣的數值，之後由美國的兩台時間戳伺服器簽名。這只證明日期。他們都沒有審查或批准文本。",
+  "RB1": "協議 1.2",
   "RB2": "可複製的圖表",
   "R0": "誠邀您今天就開始：拿去用，說明 Wen 和 QWS，自己檢查。若能幫到您，我們很高興。",
   "RB0": "從這裡開始",
   "R6": "是否採用由您自己決定，責任也由您承擔：請依您所在國家和機構的規則檢查、認證並調整。尚未進行第三方安全稽核。",
-  "RF": "權利"
+  "RF": "權利",
+  "RO": "WEN 在先，它不屬於我們。@weremeow 於 2023年12月23日發表了那首詩。2024年1月23日，這首詩在 Solana 上成為一枚 NFT，同一天早晨 WEN 誕生。"
  },
  "ja": {
   "K": "QWS · 結果 · Solana devnet",
@@ -120,13 +122,14 @@
   "R2": "この上に作る人は二つのことを示します。QWS のどの決定を使ったか、そして土台が WEN であること。",
   "R3": "取り消せない行為では、名前が先です。名前がなければ、封印もありません。",
   "R4": "WEN そのものには何の条件もありません。このプロジェクトは自分の決定に特許を求めません。",
-  "R5": "日付は二つの時計の間で証明されています。記録の中に NIST、Solana、Bitcoin の値があり、その後アメリカの二つのタイムスタンプサーバーが署名しました。",
-  "RB1": "プロトコル 1.1",
+  "R5": "日付は二つの時計の間で証明されています。記録の中に NIST、Solana、Bitcoin の値があり、その後アメリカの二つのタイムスタンプサーバーが署名しました。これが証明するのは日付だけです。どこも本文を審査も承認もしていません。",
+  "RB1": "プロトコル 1.2",
   "RB2": "コピーできるグラフ",
   "R0": "ご招待します。今日から始めてください。使って、Wen と QWS の名を示し、自分で確かめる。お役に立てればうれしいです。",
   "RB0": "ここから始める",
   "R6": "使うかどうかを決めるのも、責任を負うのもあなたです。国や組織の規則に従って確認し、認証を受け、調整してください。第三者によるセキュリティ監査は行われていません。",
-  "RF": "権利"
+  "RF": "権利",
+  "RO": "まず WEN があり、それは私たちのものではありません。@weremeow が 2023年12月23日に詩を発表しました。2024年1月23日、その詩は Solana 上で NFT になり、同じ朝に WEN が作られました。"
  },
  "ko": {
   "K": "QWS · 결과 · Solana devnet",
@@ -163,13 +166,14 @@
   "R2": "이 위에 만드는 사람은 두 가지를 밝힙니다. QWS의 어떤 결정을 썼는지, 그리고 바탕이 WEN이라는 것.",
   "R3": "되돌릴 수 없는 행위에서는 이름이 먼저입니다. 이름이 없으면 봉인도 없습니다.",
   "R4": "WEN 자체에는 아무 조건도 붙지 않습니다. 이 프로젝트는 자신의 결정에 특허를 구하지 않습니다.",
-  "R5": "날짜는 두 시계 사이에서 증명됩니다. 기록 안에는 NIST, Solana, Bitcoin의 값이 있고, 그 뒤 미국의 타임스탬프 서버 두 곳이 서명했습니다.",
-  "RB1": "프로토콜 1.1",
+  "R5": "날짜는 두 시계 사이에서 증명됩니다. 기록 안에는 NIST, Solana, Bitcoin의 값이 있고, 그 뒤 미국의 타임스탬프 서버 두 곳이 서명했습니다. 이것은 날짜만 증명합니다. 그 어느 곳도 본문을 검토하거나 승인하지 않았습니다.",
+  "RB1": "프로토콜 1.2",
   "RB2": "복사할 수 있는 그래프",
   "R0": "초대합니다. 오늘 시작하세요. 가져다 쓰고, Wen과 QWS를 밝히고, 직접 확인하세요. 도움이 되면 기쁘겠습니다.",
   "RB0": "여기서 시작",
   "R6": "사용 여부의 결정과 책임은 당신에게 있습니다. 당신의 나라와 기관의 규칙에 따라 확인하고, 인증받고, 맞추어 쓰세요. 제3자 보안 감사는 이루어지지 않았습니다.",
-  "RF": "권리"
+  "RF": "권리",
+  "RO": "WEN이 먼저이며, 우리의 것이 아닙니다. @weremeow가 2023년 12월 23일에 시를 발표했습니다. 2024년 1월 23일 그 시는 Solana에서 NFT가 되었고, 같은 날 아침 WEN이 만들어졌습니다."
  },
  "it": {
   "K": "QWS · il risultato · Solana devnet",
@@ -206,13 +210,14 @@
   "R2": "Chi costruisce su di esso dice due cose: quali decisioni di QWS usa e che la base è WEN.",
   "R3": "In un atto che non si può annullare, il nome viene prima. Senza nome, niente sigillo.",
   "R4": "WEN resta libero da ogni condizione. Il progetto non cerca brevetti sulle proprie decisioni.",
-  "R5": "La data è provata fra due orologi: dentro il registro ci sono valori di NIST, Solana e Bitcoin, e poi due server di marcatura temporale degli Stati Uniti lo hanno firmato.",
-  "RB1": "Il protocollo 1.1",
+  "R5": "La data è provata fra due orologi: dentro il registro ci sono valori di NIST, Solana e Bitcoin, e poi due server di marcatura temporale degli Stati Uniti lo hanno firmato. Questo prova una data. Nessuno di loro ha verificato o approvato il testo.",
+  "RB1": "Il protocollo 1.2",
   "RB2": "Grafici da copiare",
   "R0": "Sei invitato: inizia oggi. Prendi, nomina Wen e QWS, controlla da te. Siamo felici se ti aiuta.",
   "RB0": "Inizia qui",
   "R6": "La decisione di usarlo e la responsabilità sono tue: controllalo, fallo certificare e adattalo secondo le regole del tuo Paese e della tua istituzione. Non è stato fatto alcun audit di sicurezza esterno.",
-  "RF": "Diritti"
+  "RF": "Diritti",
+  "RO": "WEN viene prima, e non è nostro. @weremeow ha pubblicato la poesia il 23 dicembre 2023. Il 23 gennaio 2024 la poesia è diventata un NFT su Solana, e la stessa mattina è stato creato WEN."
  },
  "es": {
   "K": "QWS · el resultado · Solana devnet",
@@ -249,13 +254,14 @@
   "R2": "Quien construye sobre él dice dos cosas: qué decisiones de QWS usa y que la base es WEN.",
   "R3": "En un acto que no se puede deshacer, el nombre va primero. Sin nombre, no hay sello.",
   "R4": "WEN queda libre de toda condición. El proyecto no busca patentes sobre sus decisiones.",
-  "R5": "La fecha se prueba entre dos relojes: dentro del registro hay valores de NIST, Solana y Bitcoin, y después lo firmaron dos servidores de sellado de tiempo de Estados Unidos.",
-  "RB1": "El protocolo 1.1",
+  "R5": "La fecha se prueba entre dos relojes: dentro del registro hay valores de NIST, Solana y Bitcoin, y después lo firmaron dos servidores de sellado de tiempo de Estados Unidos. Esto prueba una fecha. Ninguno de ellos ha revisado ni aprobado el texto.",
+  "RB1": "El protocolo 1.2",
   "RB2": "Gráficos para copiar",
   "R0": "Te invitamos: empieza hoy. Tómalo, nombra a Wen y QWS, compruébalo tú mismo. Nos alegra si te ayuda.",
   "RB0": "Empieza aquí",
   "R6": "La decisión de usarlo y la responsabilidad son tuyas: compruébalo, certifícalo y adáptalo según las normas de tu país y de tu institución. No se ha hecho ninguna auditoría de seguridad externa.",
-  "RF": "Derechos"
+  "RF": "Derechos",
+  "RO": "WEN va primero, y no es nuestro. @weremeow publicó el poema el 23 de diciembre de 2023. El 23 de enero de 2024 el poema se convirtió en un NFT en Solana, y esa misma mañana se creó WEN."
  },
  "fr": {
   "K": "QWS · le résultat · Solana devnet",
@@ -292,13 +298,14 @@
   "R2": "Qui construit dessus dit deux choses : quelles décisions de QWS sont utilisées, et que le socle est WEN.",
   "R3": "Dans un acte irréversible, le nom vient d'abord. Pas de nom, pas de sceau.",
   "R4": "WEN reste libre de toute condition. Le projet ne cherche pas de brevet sur ses décisions.",
-  "R5": "La date est prouvée entre deux horloges : des valeurs de NIST, de Solana et de Bitcoin sont dans l'enregistrement, puis deux serveurs d'horodatage des États-Unis l'ont signé.",
-  "RB1": "Le protocole 1.1",
+  "R5": "La date est prouvée entre deux horloges : des valeurs de NIST, de Solana et de Bitcoin sont dans l'enregistrement, puis deux serveurs d'horodatage des États-Unis l'ont signé. Cela prouve une date. Aucun d'eux n'a vérifié ni approuvé le texte.",
+  "RB1": "Le protocole 1.2",
   "RB2": "Graphiques à copier",
   "R0": "Vous êtes invité : commencez aujourd'hui. Prenez, nommez Wen et QWS, vérifiez vous-même. Heureux si cela vous aide.",
   "RB0": "Commencer ici",
   "R6": "La décision de l'utiliser et la responsabilité vous appartiennent : vérifiez, faites certifier et adaptez selon les règles de votre pays et de votre institution. Aucun audit de sécurité externe n'a été réalisé.",
-  "RF": "Droits"
+  "RF": "Droits",
+  "RO": "WEN vient en premier, et il n'est pas à nous. @weremeow a publié le poème le 23 décembre 2023. Le 23 janvier 2024, le poème est devenu un NFT sur Solana, et WEN a été créé le même matin."
  },
  "de": {
   "K": "QWS · das Ergebnis · Solana devnet",
@@ -335,13 +342,14 @@
   "R2": "Wer darauf baut, sagt zwei Dinge: welche Entscheidungen von QWS verwendet werden, und dass WEN der Grund ist.",
   "R3": "Bei einer Handlung, die sich nicht zurücknehmen lässt, kommt der Name zuerst. Kein Name, kein Siegel.",
   "R4": "WEN selbst bleibt frei von jeder Bedingung. Das Projekt strebt keine Patente auf seine Entscheidungen an.",
-  "R5": "Das Datum ist zwischen zwei Uhren belegt: Im Eintrag stehen Werte von NIST, Solana und Bitcoin, danach haben ihn zwei Zeitstempel-Server in den USA signiert.",
-  "RB1": "Das Protokoll 1.1",
+  "R5": "Das Datum ist zwischen zwei Uhren belegt: Im Eintrag stehen Werte von NIST, Solana und Bitcoin, danach haben ihn zwei Zeitstempel-Server in den USA signiert. Das belegt ein Datum. Keiner von ihnen hat den Text geprüft oder genehmigt.",
+  "RB1": "Das Protokoll 1.2",
   "RB2": "Grafiken zum Kopieren",
   "R0": "Du bist eingeladen: Fang heute an. Nimm es, nenne Wen und QWS, prüf es selbst. Wir freuen uns, wenn es hilft.",
   "RB0": "Hier anfangen",
   "R6": "Über den Einsatz entscheidest du selbst und trägst die Verantwortung: Prüf es, lass es zertifizieren und pass es an nach den Regeln deines Landes und deiner Institution. Eine Sicherheitsprüfung durch Dritte gab es nicht.",
-  "RF": "Rechte"
+  "RF": "Rechte",
+  "RO": "WEN kommt zuerst, und es gehört nicht uns. @weremeow veröffentlichte das Gedicht am 23. Dezember 2023. Am 23. Januar 2024 wurde das Gedicht auf Solana zu einem NFT, und am selben Morgen entstand WEN."
  },
  "pt": {
   "K": "QWS · o resultado · Solana devnet",
@@ -378,13 +386,14 @@
   "R2": "Quem constrói sobre ele diz duas coisas: quais decisões de QWS são usadas e que a base é WEN.",
   "R3": "Num ato que não pode ser desfeito, o nome vem primeiro. Sem nome, não há selo.",
   "R4": "WEN fica livre de qualquer condição. O projeto não busca patentes sobre as suas decisões.",
-  "R5": "A data é provada entre dois relógios: dentro do registo estão valores do NIST, da Solana e do Bitcoin, e depois dois servidores de carimbo de tempo dos Estados Unidos o assinaram.",
-  "RB1": "O protocolo 1.1",
+  "R5": "A data é provada entre dois relógios: dentro do registo estão valores do NIST, da Solana e do Bitcoin, e depois dois servidores de carimbo de tempo dos Estados Unidos o assinaram. Isto prova uma data. Nenhum deles verificou ou aprovou o texto.",
+  "RB1": "O protocolo 1.2",
   "RB2": "Gráficos para copiar",
   "R0": "Está convidado: comece hoje. Leve, nomeie Wen e QWS, verifique por si. Ficamos felizes se ajudar.",
   "RB0": "Comece aqui",
   "R6": "A decisão de usar e a responsabilidade são suas: verifique, certifique e adapte segundo as regras do seu país e da sua instituição. Não foi feita nenhuma auditoria de segurança externa.",
-  "RF": "Direitos"
+  "RF": "Direitos",
+  "RO": "WEN vem primeiro, e não é nosso. @weremeow publicou o poema em 23 de dezembro de 2023. Em 23 de janeiro de 2024 o poema tornou-se um NFT na Solana, e na mesma manhã foi criado o WEN."
  },
  "pl": {
   "K": "QWS · wynik · Solana devnet",
@@ -421,13 +430,14 @@
   "R2": "Kto na nim buduje, mówi dwie rzeczy: których decyzji QWS używa i że podstawą jest WEN.",
   "R3": "W czynie, którego nie można cofnąć, nazwa jest pierwsza. Bez nazwy nie ma pieczęci.",
   "R4": "Sam WEN pozostaje wolny od wszelkich warunków. Projekt nie ubiega się o patenty na swoje decyzje.",
-  "R5": "Data jest dowiedziona między dwoma zegarami: w zapisie są wartości NIST, Solany i Bitcoina, a potem podpisały go dwa serwery znaczników czasu w Stanach Zjednoczonych.",
-  "RB1": "Protokół 1.1",
+  "R5": "Data jest dowiedziona między dwoma zegarami: w zapisie są wartości NIST, Solany i Bitcoina, a potem podpisały go dwa serwery znaczników czasu w Stanach Zjednoczonych. To dowodzi daty. Nikt z nich nie sprawdzał ani nie zatwierdzał tekstu.",
+  "RB1": "Protokół 1.2",
   "RB2": "Wykresy do skopiowania",
   "R0": "Zapraszamy: zacznij dziś. Weź, podaj Wen i QWS, sprawdź samodzielnie. Cieszymy się, jeśli to pomoże.",
   "RB0": "Zacznij tutaj",
   "R6": "O użyciu decydujesz samodzielnie i ponosisz odpowiedzialność: sprawdź, uzyskaj certyfikat i dostosuj według zasad swojego kraju i instytucji. Nie przeprowadzono zewnętrznego audytu bezpieczeństwa.",
-  "RF": "Prawa"
+  "RF": "Prawa",
+  "RO": "WEN jest pierwszy i nie jest nasz. @weremeow opublikował wiersz 23 grudnia 2023 r. 23 stycznia 2024 r. wiersz stał się NFT na Solanie, a tego samego ranka powstał WEN."
  },
  "tr": {
   "K": "QWS · sonuç · Solana devnet",
@@ -464,13 +474,14 @@
   "R2": "Üzerine inşa eden iki şey söyler: QWS'nin hangi kararlarının kullanıldığını ve temelin WEN olduğunu.",
   "R3": "Geri alınamayan bir işlemde ad önce gelir. Ad yoksa mühür de yok.",
   "R4": "WEN'in kendisine hiçbir koşul konmaz. Proje kendi kararları için patent istemez.",
-  "R5": "Tarih iki saat arasında kanıtlanır: kaydın içinde NIST, Solana ve Bitcoin değerleri vardır, ardından Amerika Birleşik Devletleri'ndeki iki zaman damgası sunucusu onu imzaladı.",
-  "RB1": "Protokol 1.1",
+  "R5": "Tarih iki saat arasında kanıtlanır: kaydın içinde NIST, Solana ve Bitcoin değerleri vardır, ardından Amerika Birleşik Devletleri'ndeki iki zaman damgası sunucusu onu imzaladı. Bu bir tarihi kanıtlar. Hiçbiri metni incelemedi veya onaylamadı.",
+  "RB1": "Protokol 1.2",
   "RB2": "Kopyalanabilir grafikler",
   "R0": "Davetlisiniz: bugün başlayın. Alın, Wen ve QWS'nin adını söyleyin, kendiniz denetleyin. İşe yararsa seviniriz.",
   "RB0": "Buradan başla",
   "R6": "Kullanma kararı ve sorumluluğu sizindir: ülkenizin ve kurumunuzun kurallarına göre denetleyin, belgelendirin ve uyarlayın. Üçüncü taraf güvenlik denetimi yapılmamıştır.",
-  "RF": "Haklar"
+  "RF": "Haklar",
+  "RO": "Önce WEN gelir ve o bizim değildir. @weremeow şiiri 23 Aralık 2023'te yayımladı. 23 Ocak 2024'te şiir Solana üzerinde bir NFT oldu ve aynı sabah WEN oluşturuldu."
  },
  "id": {
   "K": "QWS · hasilnya · Solana devnet",
@@ -507,13 +518,14 @@
   "R2": "Siapa pun yang membangun di atasnya menyebut dua hal: keputusan QWS mana yang dipakai, dan bahwa dasarnya adalah WEN.",
   "R3": "Dalam tindakan yang tidak dapat dibatalkan, nama datang lebih dulu. Tanpa nama, tanpa segel.",
   "R4": "WEN sendiri tetap bebas dari syarat apa pun. Proyek ini tidak mencari paten atas keputusannya.",
-  "R5": "Tanggalnya dibuktikan di antara dua jam: nilai dari NIST, Solana, dan Bitcoin ada di dalam catatan, lalu dua server stempel waktu di Amerika Serikat menandatanganinya.",
-  "RB1": "Protokol 1.1",
+  "R5": "Tanggalnya dibuktikan di antara dua jam: nilai dari NIST, Solana, dan Bitcoin ada di dalam catatan, lalu dua server stempel waktu di Amerika Serikat menandatanganinya. Ini membuktikan tanggal. Tidak satu pun dari mereka memeriksa atau menyetujui teksnya.",
+  "RB1": "Protokol 1.2",
   "RB2": "Grafik untuk disalin",
   "R0": "Anda diundang: mulailah hari ini. Ambil, sebut Wen dan QWS, periksa sendiri. Kami senang jika ini membantu.",
   "RB0": "Mulai di sini",
   "R6": "Keputusan memakai dan tanggung jawabnya ada pada Anda: periksa, sertifikasi, dan sesuaikan menurut aturan negara dan lembaga Anda. Belum ada audit keamanan dari pihak ketiga.",
-  "RF": "Hak"
+  "RF": "Hak",
+  "RO": "WEN datang lebih dulu, dan itu bukan milik kami. @weremeow menerbitkan puisinya pada 23 Desember 2023. Pada 23 Januari 2024 puisi itu menjadi NFT di Solana, dan pada pagi yang sama WEN dibuat."
  },
  "vi": {
   "K": "QWS · kết quả · Solana devnet",
@@ -550,13 +562,14 @@
   "R2": "Ai xây dựng trên đó nói rõ hai điều: dùng những quyết định nào của QWS, và nền tảng là WEN.",
   "R3": "Trong một hành động không thể đảo ngược, cái tên đến trước. Không có tên, không có dấu niêm.",
   "R4": "Bản thân WEN không bị ràng buộc điều kiện nào. Dự án không xin bằng sáng chế cho các quyết định của mình.",
-  "R5": "Ngày tháng được chứng minh giữa hai chiếc đồng hồ: trong bản ghi có giá trị của NIST, Solana và Bitcoin, sau đó hai máy chủ dấu thời gian tại Hoa Kỳ đã ký.",
-  "RB1": "Giao thức 1.1",
+  "R5": "Ngày tháng được chứng minh giữa hai chiếc đồng hồ: trong bản ghi có giá trị của NIST, Solana và Bitcoin, sau đó hai máy chủ dấu thời gian tại Hoa Kỳ đã ký. Điều này chỉ chứng minh ngày tháng. Không bên nào kiểm tra hay phê duyệt văn bản.",
+  "RB1": "Giao thức 1.2",
   "RB2": "Biểu đồ để sao chép",
   "R0": "Mời bạn bắt đầu ngay hôm nay. Hãy lấy dùng, nêu tên Wen và QWS, tự kiểm tra. Chúng tôi vui nếu điều này giúp ích.",
   "RB0": "Bắt đầu tại đây",
   "R6": "Quyết định sử dụng và trách nhiệm thuộc về bạn: hãy kiểm tra, chứng nhận và điều chỉnh theo quy định của nước bạn và tổ chức của bạn. Chưa có kiểm toán bảo mật của bên thứ ba.",
-  "RF": "Quyền"
+  "RF": "Quyền",
+  "RO": "WEN có trước, và không phải của chúng tôi. @weremeow đăng bài thơ ngày 23 tháng 12 năm 2023. Ngày 23 tháng 1 năm 2024, bài thơ trở thành một NFT trên Solana, và WEN được tạo ra ngay sáng hôm đó."
  },
  "th": {
   "K": "QWS · ผลลัพธ์ · Solana devnet",
@@ -593,13 +606,14 @@
   "R2": "ผู้ที่สร้างต่อยอดบอกสองอย่าง คือใช้การตัดสินใจข้อใดของ QWS และรากฐานคือ WEN",
   "R3": "ในการกระทำที่ย้อนกลับไม่ได้ ชื่อต้องมาก่อน ไม่มีชื่อ ก็ไม่มีตราผนึก",
   "R4": "ตัว WEN เองไม่มีเงื่อนไขใด ๆ โครงการนี้ไม่ขอสิทธิบัตรในการตัดสินใจของตน",
-  "R5": "วันที่พิสูจน์ได้ระหว่างนาฬิกาสองเรือน ในบันทึกมีค่าจาก NIST, Solana และ Bitcoin จากนั้นเซิร์ฟเวอร์ประทับเวลาสองแห่งในสหรัฐอเมริกาได้ลงลายเซ็น",
-  "RB1": "โปรโตคอล 1.1",
+  "R5": "วันที่พิสูจน์ได้ระหว่างนาฬิกาสองเรือน ในบันทึกมีค่าจาก NIST, Solana และ Bitcoin จากนั้นเซิร์ฟเวอร์ประทับเวลาสองแห่งในสหรัฐอเมริกาได้ลงลายเซ็น สิ่งนี้พิสูจน์เพียงวันที่ ไม่มีรายใดตรวจสอบหรืออนุมัติข้อความ",
+  "RB1": "โปรโตคอล 1.2",
   "RB2": "กราฟสำหรับคัดลอก",
   "R0": "ขอเชิญเริ่มได้วันนี้ นำไปใช้ บอกชื่อ Wen และ QWS แล้วตรวจสอบด้วยตนเอง เรายินดีหากเป็นประโยชน์",
   "RB0": "เริ่มที่นี่",
   "R6": "การตัดสินใจใช้และความรับผิดชอบเป็นของคุณ โปรดตรวจสอบ ขอการรับรอง และปรับใช้ตามกฎของประเทศและสถาบันของคุณ ยังไม่มีการตรวจสอบความปลอดภัยโดยบุคคลที่สาม",
-  "RF": "สิทธิ"
+  "RF": "สิทธิ",
+  "RO": "WEN มาก่อน และไม่ใช่ของเรา @weremeow เผยแพร่บทกวีเมื่อวันที่ 23 ธันวาคม 2023 วันที่ 23 มกราคม 2024 บทกวีกลายเป็น NFT บน Solana และ WEN ถูกสร้างขึ้นในเช้าวันเดียวกัน"
  },
  "hi": {
   "K": "QWS · परिणाम · Solana devnet",
@@ -636,13 +650,14 @@
   "R2": "जो इस पर निर्माण करता है, वह दो बातें बताता है: QWS के कौन से निर्णय लिए गए हैं, और यह कि आधार WEN है।",
   "R3": "जो काम वापस नहीं लिया जा सकता, उसमें नाम पहले आता है। नाम नहीं, तो मुहर नहीं।",
   "R4": "WEN पर स्वयं कोई शर्त नहीं है। परियोजना अपने निर्णयों पर पेटेंट नहीं चाहती।",
-  "R5": "तारीख दो घड़ियों के बीच सिद्ध है: अभिलेख के भीतर NIST, Solana और Bitcoin के मान हैं, और बाद में अमेरिका के दो टाइमस्टैम्प सर्वरों ने उस पर हस्ताक्षर किए।",
-  "RB1": "प्रोटोकॉल 1.1",
+  "R5": "तारीख दो घड़ियों के बीच सिद्ध है: अभिलेख के भीतर NIST, Solana और Bitcoin के मान हैं, और बाद में अमेरिका के दो टाइमस्टैम्प सर्वरों ने उस पर हस्ताक्षर किए। यह केवल तारीख सिद्ध करता है। इनमें से किसी ने पाठ की जाँच या स्वीकृति नहीं की।",
+  "RB1": "प्रोटोकॉल 1.2",
   "RB2": "कॉपी करने योग्य ग्राफ़",
   "R0": "आपका स्वागत है: आज ही शुरू करें। इसे लें, Wen और QWS का नाम बताएँ, ख़ुद जाँचें। काम आए तो हमें ख़ुशी होगी।",
   "RB0": "यहाँ से शुरू करें",
   "R6": "उपयोग का निर्णय और ज़िम्मेदारी आपकी है: अपने देश और संस्था के नियमों के अनुसार जाँचें, प्रमाणित करवाएँ और अनुकूल बनाएँ। किसी तीसरे पक्ष ने सुरक्षा ऑडिट नहीं किया है।",
-  "RF": "अधिकार"
+  "RF": "अधिकार",
+  "RO": "सबसे पहले WEN है, और वह हमारा नहीं है। @weremeow ने 23 दिसंबर 2023 को कविता प्रकाशित की। 23 जनवरी 2024 को वह कविता Solana पर NFT बनी, और उसी सुबह WEN बनाया गया।"
  },
  "bn": {
   "K": "QWS · ফলাফল · Solana devnet",
@@ -679,13 +694,14 @@
   "R2": "যে এর উপর নির্মাণ করে সে দুটি কথা বলে: QWS-এর কোন সিদ্ধান্তগুলো ব্যবহার হয়েছে, আর ভিত্তি হলো WEN।",
   "R3": "যে কাজ ফেরানো যায় না, তাতে নাম আগে আসে। নাম নেই তো সিলও নেই।",
   "R4": "WEN নিজে সব শর্তমুক্ত থাকে। প্রকল্পটি নিজের সিদ্ধান্তের উপর পেটেন্ট চায় না।",
-  "R5": "তারিখ দুটি ঘড়ির মাঝে প্রমাণিত: নথির ভেতরে NIST, Solana ও Bitcoin-এর মান আছে, পরে যুক্তরাষ্ট্রের দুটি টাইমস্ট্যাম্প সার্ভার তাতে স্বাক্ষর করেছে।",
-  "RB1": "প্রোটোকল 1.1",
+  "R5": "তারিখ দুটি ঘড়ির মাঝে প্রমাণিত: নথির ভেতরে NIST, Solana ও Bitcoin-এর মান আছে, পরে যুক্তরাষ্ট্রের দুটি টাইমস্ট্যাম্প সার্ভার তাতে স্বাক্ষর করেছে। এটি কেবল একটি তারিখ প্রমাণ করে। তাদের কেউই লেখাটি পরীক্ষা বা অনুমোদন করেনি।",
+  "RB1": "প্রোটোকল 1.2",
   "RB2": "কপি করার গ্রাফ",
   "R0": "আপনি আমন্ত্রিত: আজই শুরু করুন। নিন, Wen ও QWS-এর নাম বলুন, নিজে যাচাই করুন। কাজে লাগলে আমরা খুশি।",
   "RB0": "এখান থেকে শুরু",
   "R6": "ব্যবহারের সিদ্ধান্ত ও দায়িত্ব আপনার: নিজের দেশ ও প্রতিষ্ঠানের নিয়ম মেনে যাচাই করুন, প্রত্যয়ন করান ও মানিয়ে নিন। কোনো তৃতীয় পক্ষের নিরাপত্তা অডিট হয়নি।",
-  "RF": "অধিকার"
+  "RF": "অধিকার",
+  "RO": "সবার আগে WEN, আর সেটি আমাদের নয়। @weremeow ২০২৩ সালের ২৩ ডিসেম্বর কবিতাটি প্রকাশ করেন। ২০২৪ সালের ২৩ জানুয়ারি কবিতাটি Solana-তে একটি NFT হয়, আর সেই সকালেই WEN তৈরি হয়।"
  },
  "ar": {
   "K": "QWS · النتيجة · Solana devnet",
@@ -722,13 +738,14 @@
   "R2": "من يبني عليه يذكر أمرين: أي قرارات QWS استخدم، وأن الأساس هو WEN.",
   "R3": "في الفعل الذي لا رجعة فيه يأتي الاسم أولًا. لا اسم، لا ختم.",
   "R4": "‏WEN نفسه يبقى بلا أي شرط. والمشروع لا يسعى إلى براءات اختراع على قراراته.",
-  "R5": "التاريخ مثبت بين ساعتين: داخل السجل قيم من NIST وSolana وBitcoin، وبعده وقّعه خادمان لختم الوقت في الولايات المتحدة.",
-  "RB1": "البروتوكول 1.1",
+  "R5": "التاريخ مثبت بين ساعتين: داخل السجل قيم من NIST وSolana وBitcoin، وبعده وقّعه خادمان لختم الوقت في الولايات المتحدة. هذا يثبت تاريخاً فقط. لم يراجع أي منهم النص ولم يوافق عليه.",
+  "RB1": "البروتوكول 1.2",
   "RB2": "رسوم بيانية للنسخ",
   "R0": "أنت مدعو: ابدأ اليوم. خذه، واذكر Wen وQWS، وتحقق بنفسك. يسعدنا أن يفيدك.",
   "RB0": "ابدأ من هنا",
   "R6": "قرار الاستخدام ومسؤوليته عليك: افحصه واعتمده وكيّفه وفق قواعد بلدك ومؤسستك. لم يُجرَ أي تدقيق أمني من طرف ثالث.",
-  "RF": "الحقوق"
+  "RF": "الحقوق",
+  "RO": "يأتي WEN أولاً، وهو ليس لنا. نشر ‎@weremeow القصيدة في 23 ديسمبر 2023. وفي 23 يناير 2024 أصبحت القصيدة رمز NFT على Solana، وأُنشئ WEN في الصباح نفسه."
  },
  "mr": {
   "K": "QWS · निष्कर्ष · Solana devnet",
@@ -765,13 +782,14 @@
   "R2": "जो यावर उभारणी करतो तो दोन गोष्टी सांगतो: QWS चे कोणते निर्णय वापरले, आणि पाया WEN आहे.",
   "R3": "जी कृती मागे घेता येत नाही, तिच्यात नाव आधी येते. नाव नाही, तर शिक्का नाही.",
   "R4": "WEN वर स्वतः कोणतीही अट नाही. प्रकल्प आपल्या निर्णयांवर पेटंट मागत नाही.",
-  "R5": "तारीख दोन घड्याळांच्या मध्ये सिद्ध आहे: नोंदीच्या आत NIST, Solana आणि Bitcoin ची मूल्ये आहेत, आणि नंतर अमेरिकेतील दोन टाइमस्टॅम्प सर्व्हरनी त्यावर सही केली.",
-  "RB1": "प्रोटोकॉल 1.1",
+  "R5": "तारीख दोन घड्याळांच्या मध्ये सिद्ध आहे: नोंदीच्या आत NIST, Solana आणि Bitcoin ची मूल्ये आहेत, आणि नंतर अमेरिकेतील दोन टाइमस्टॅम्प सर्व्हरनी त्यावर सही केली. यातून फक्त तारीख सिद्ध होते. त्यांपैकी कोणीही मजकूर तपासला किंवा मंजूर केलेला नाही.",
+  "RB1": "प्रोटोकॉल 1.2",
   "RB2": "कॉपी करण्याचे आलेख",
   "R0": "आपणास आमंत्रण आहे: आजच सुरू करा. घ्या, Wen आणि QWS चे नाव सांगा, स्वतः तपासा. उपयोग झाला तर आम्हाला आनंद होईल.",
   "RB0": "येथून सुरू करा",
   "R6": "वापराचा निर्णय आणि जबाबदारी तुमची आहे: तुमच्या देशाच्या आणि संस्थेच्या नियमांनुसार तपासा, प्रमाणित करून घ्या आणि जुळवून घ्या. त्रयस्थ पक्षाचे सुरक्षा ऑडिट झालेले नाही.",
-  "RF": "हक्क"
+  "RF": "हक्क",
+  "RO": "आधी WEN आहे, आणि ते आमचे नाही. @weremeow यांनी 23 डिसेंबर 2023 रोजी कविता प्रकाशित केली. 23 जानेवारी 2024 रोजी ती कविता Solana वर NFT झाली, आणि त्याच सकाळी WEN तयार झाले."
  },
  "te": {
   "K": "QWS · ఫలితం · Solana devnet",
@@ -808,13 +826,14 @@
   "R2": "దీనిపై నిర్మించేవారు రెండు విషయాలు చెబుతారు: QWS లోని ఏ నిర్ణయాలు వాడారు, పునాది WEN అని.",
   "R3": "వెనక్కి తీసుకోలేని చర్యలో పేరు ముందు వస్తుంది. పేరు లేకపోతే ముద్ర లేదు.",
   "R4": "WEN పై ఏ షరతూ లేదు. ఈ ప్రాజెక్టు తన నిర్ణయాలపై పేటెంట్ కోరదు.",
-  "R5": "తేదీ రెండు గడియారాల మధ్య నిరూపించబడింది: రికార్డులో NIST, Solana, Bitcoin విలువలు ఉన్నాయి; ఆ తర్వాత అమెరికాలోని రెండు టైమ్‌స్టాంప్ సర్వర్లు సంతకం చేశాయి.",
-  "RB1": "ప్రోటోకాల్ 1.1",
+  "R5": "తేదీ రెండు గడియారాల మధ్య నిరూపించబడింది: రికార్డులో NIST, Solana, Bitcoin విలువలు ఉన్నాయి; ఆ తర్వాత అమెరికాలోని రెండు టైమ్‌స్టాంప్ సర్వర్లు సంతకం చేశాయి. ఇది తేదీని మాత్రమే నిరూపిస్తుంది. వారిలో ఎవరూ పాఠ్యాన్ని తనిఖీ చేయలేదు, ఆమోదించలేదు.",
+  "RB1": "ప్రోటోకాల్ 1.2",
   "RB2": "కాపీ చేసుకునే గ్రాఫ్‌లు",
   "R0": "మీకు ఆహ్వానం: ఈరోజే మొదలుపెట్టండి. తీసుకోండి, Wen మరియు QWS పేరు చెప్పండి, మీరే తనిఖీ చేయండి. ఉపయోగపడితే మాకు సంతోషం.",
   "RB0": "ఇక్కడ మొదలుపెట్టండి",
   "R6": "వాడే నిర్ణయం, బాధ్యత మీవే: మీ దేశం, మీ సంస్థ నియమాల ప్రకారం తనిఖీ చేయండి, ధృవీకరణ పొందండి, అనుకూలంగా మార్చుకోండి. మూడవ పక్షం భద్రతా ఆడిట్ జరగలేదు.",
-  "RF": "హక్కులు"
+  "RF": "హక్కులు",
+  "RO": "ముందు WEN ఉంది, అది మాది కాదు. @weremeow ఆ కవితను 2023 డిసెంబర్ 23న ప్రచురించారు. 2024 జనవరి 23న ఆ కవిత Solana పై NFT గా మారింది, అదే ఉదయం WEN సృష్టించబడింది."
  },
  "ta": {
   "K": "QWS · முடிவு · Solana devnet",
@@ -851,13 +870,14 @@
   "R2": "இதன் மீது கட்டுபவர் இரண்டைச் சொல்கிறார்: QWS இன் எந்த முடிவுகள் பயன்பட்டன, அடித்தளம் WEN என்பது.",
   "R3": "திரும்பப் பெற முடியாத செயலில் பெயர் முதலில் வருகிறது. பெயர் இல்லையெனில் முத்திரை இல்லை.",
   "R4": "WEN மீது எந்த நிபந்தனையும் இல்லை. இத்திட்டம் தன் முடிவுகளுக்குக் காப்புரிமை கோருவதில்லை.",
-  "R5": "தேதி இரண்டு கடிகாரங்களுக்கு இடையே நிரூபிக்கப்பட்டுள்ளது: பதிவின் உள்ளே NIST, Solana, Bitcoin மதிப்புகள் உள்ளன; பின்னர் அமெரிக்காவின் இரண்டு நேரமுத்திரை சேவையகங்கள் கையெழுத்திட்டன.",
-  "RB1": "நெறிமுறை 1.1",
+  "R5": "தேதி இரண்டு கடிகாரங்களுக்கு இடையே நிரூபிக்கப்பட்டுள்ளது: பதிவின் உள்ளே NIST, Solana, Bitcoin மதிப்புகள் உள்ளன; பின்னர் அமெரிக்காவின் இரண்டு நேரமுத்திரை சேவையகங்கள் கையெழுத்திட்டன. இது ஒரு தேதியை மட்டுமே நிரூபிக்கிறது. அவர்களில் யாரும் உரையைச் சரிபார்க்கவோ அங்கீகரிக்கவோ இல்லை.",
+  "RB1": "நெறிமுறை 1.2",
   "RB2": "நகலெடுக்க வரைபடங்கள்",
   "R0": "உங்களை அழைக்கிறோம்: இன்றே தொடங்குங்கள். எடுங்கள், Wen மற்றும் QWS பெயரைச் சொல்லுங்கள், நீங்களே சரிபாருங்கள். உதவினால் மகிழ்ச்சி.",
   "RB0": "இங்கே தொடங்குங்கள்",
   "R6": "பயன்படுத்தும் முடிவும் பொறுப்பும் உங்களுடையது: உங்கள் நாடு மற்றும் நிறுவனத்தின் விதிகளின்படி சரிபார்த்து, சான்றிதழ் பெற்று, தகவமைத்துக் கொள்ளுங்கள். மூன்றாம் தரப்பு பாதுகாப்புத் தணிக்கை நடைபெறவில்லை.",
-  "RF": "உரிமைகள்"
+  "RF": "உரிமைகள்",
+  "RO": "முதலில் WEN, அது எங்களுடையது அல்ல. @weremeow 2023 டிசம்பர் 23 அன்று கவிதையை வெளியிட்டார். 2024 ஜனவரி 23 அன்று அந்தக் கவிதை Solana-வில் ஒரு NFT ஆனது; அதே காலையில் WEN உருவாக்கப்பட்டது."
  },
  "gu": {
   "K": "QWS · પરિણામ · Solana devnet",
@@ -894,13 +914,14 @@
   "R2": "જે તેના પર બનાવે છે તે બે વાત જણાવે છે: QWS ના કયા નિર્ણયો વપરાયા છે, અને આધાર WEN છે.",
   "R3": "જે કાર્ય પાછું લઈ શકાતું નથી, તેમાં નામ પહેલાં આવે છે. નામ નહીં, તો મહોર નહીં.",
   "R4": "WEN પોતે દરેક શરતથી મુક્ત રહે છે. આ પ્રોજેક્ટ પોતાના નિર્ણયો પર પેટન્ટ માગતો નથી.",
-  "R5": "તારીખ બે ઘડિયાળ વચ્ચે સાબિત છે: નોંધની અંદર NIST, Solana અને Bitcoin ની કિંમતો છે, અને પછી અમેરિકાના બે ટાઇમસ્ટેમ્પ સર્વરે તેના પર સહી કરી.",
-  "RB1": "પ્રોટોકોલ 1.1",
+  "R5": "તારીખ બે ઘડિયાળ વચ્ચે સાબિત છે: નોંધની અંદર NIST, Solana અને Bitcoin ની કિંમતો છે, અને પછી અમેરિકાના બે ટાઇમસ્ટેમ્પ સર્વરે તેના પર સહી કરી. આ ફક્ત તારીખ સાબિત કરે છે. તેમાંથી કોઈએ લખાણ તપાસ્યું કે મંજૂર કર્યું નથી.",
+  "RB1": "પ્રોટોકોલ 1.2",
   "RB2": "નકલ કરવા માટેના આલેખ",
   "R0": "તમને આમંત્રણ છે: આજે જ શરૂ કરો. લો, Wen અને QWS નું નામ જણાવો, જાતે ચકાસો. ઉપયોગી થાય તો અમને આનંદ થશે.",
   "RB0": "અહીંથી શરૂ કરો",
   "R6": "વાપરવાનો નિર્ણય અને જવાબદારી તમારી છે: તમારા દેશ અને સંસ્થાના નિયમો પ્રમાણે ચકાસો, પ્રમાણિત કરાવો અને અનુકૂળ બનાવો. કોઈ ત્રીજા પક્ષનું સુરક્ષા ઑડિટ થયું નથી.",
-  "RF": "અધિકારો"
+  "RF": "અધિકારો",
+  "RO": "પહેલાં WEN છે, અને તે અમારું નથી. @weremeow એ 23 ડિસેમ્બર 2023ના રોજ કવિતા પ્રકાશિત કરી. 23 જાન્યુઆરી 2024ના રોજ તે કવિતા Solana પર NFT બની, અને એ જ સવારે WEN બનાવવામાં આવ્યું."
  },
  "pa": {
   "K": "QWS · ਨਤੀਜਾ · Solana devnet",
@@ -937,13 +958,14 @@
   "R2": "ਜੋ ਇਸ ਉੱਤੇ ਬਣਾਉਂਦਾ ਹੈ, ਉਹ ਦੋ ਗੱਲਾਂ ਦੱਸਦਾ ਹੈ: QWS ਦੇ ਕਿਹੜੇ ਫ਼ੈਸਲੇ ਵਰਤੇ ਗਏ, ਅਤੇ ਬੁਨਿਆਦ WEN ਹੈ।",
   "R3": "ਜਿਹੜਾ ਕੰਮ ਵਾਪਸ ਨਹੀਂ ਹੋ ਸਕਦਾ, ਉਸ ਵਿੱਚ ਨਾਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ। ਨਾਂ ਨਹੀਂ, ਤਾਂ ਮੋਹਰ ਨਹੀਂ।",
   "R4": "WEN ਉੱਤੇ ਆਪਣੇ ਆਪ ਕੋਈ ਸ਼ਰਤ ਨਹੀਂ। ਪ੍ਰੋਜੈਕਟ ਆਪਣੇ ਫ਼ੈਸਲਿਆਂ ਉੱਤੇ ਪੇਟੈਂਟ ਨਹੀਂ ਮੰਗਦਾ।",
-  "R5": "ਤਾਰੀਖ਼ ਦੋ ਘੜੀਆਂ ਦੇ ਵਿਚਕਾਰ ਸਾਬਤ ਹੈ: ਰਿਕਾਰਡ ਦੇ ਅੰਦਰ NIST, Solana ਅਤੇ Bitcoin ਦੇ ਮੁੱਲ ਹਨ, ਫਿਰ ਅਮਰੀਕਾ ਦੇ ਦੋ ਟਾਈਮਸਟੈਂਪ ਸਰਵਰਾਂ ਨੇ ਇਸ ਉੱਤੇ ਦਸਤਖ਼ਤ ਕੀਤੇ।",
-  "RB1": "ਪ੍ਰੋਟੋਕੋਲ 1.1",
+  "R5": "ਤਾਰੀਖ਼ ਦੋ ਘੜੀਆਂ ਦੇ ਵਿਚਕਾਰ ਸਾਬਤ ਹੈ: ਰਿਕਾਰਡ ਦੇ ਅੰਦਰ NIST, Solana ਅਤੇ Bitcoin ਦੇ ਮੁੱਲ ਹਨ, ਫਿਰ ਅਮਰੀਕਾ ਦੇ ਦੋ ਟਾਈਮਸਟੈਂਪ ਸਰਵਰਾਂ ਨੇ ਇਸ ਉੱਤੇ ਦਸਤਖ਼ਤ ਕੀਤੇ। ਇਹ ਸਿਰਫ਼ ਤਾਰੀਖ਼ ਸਾਬਤ ਕਰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਨੇ ਲਿਖਤ ਦੀ ਜਾਂਚ ਜਾਂ ਮਨਜ਼ੂਰੀ ਨਹੀਂ ਦਿੱਤੀ।",
+  "RB1": "ਪ੍ਰੋਟੋਕੋਲ 1.2",
   "RB2": "ਕਾਪੀ ਕਰਨ ਲਈ ਗ੍ਰਾਫ਼",
   "R0": "ਤੁਹਾਨੂੰ ਸੱਦਾ ਹੈ: ਅੱਜ ਹੀ ਸ਼ੁਰੂ ਕਰੋ। ਲਓ, Wen ਅਤੇ QWS ਦਾ ਨਾਂ ਦੱਸੋ, ਆਪ ਜਾਂਚੋ। ਕੰਮ ਆਵੇ ਤਾਂ ਸਾਨੂੰ ਖ਼ੁਸ਼ੀ ਹੋਵੇਗੀ।",
   "RB0": "ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ",
   "R6": "ਵਰਤਣ ਦਾ ਫ਼ੈਸਲਾ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਤੁਹਾਡੀ ਹੈ: ਆਪਣੇ ਦੇਸ਼ ਅਤੇ ਸੰਸਥਾ ਦੇ ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਜਾਂਚੋ, ਪ੍ਰਮਾਣਿਤ ਕਰਵਾਓ ਅਤੇ ਢਾਲੋ। ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਦਾ ਸੁਰੱਖਿਆ ਆਡਿਟ ਨਹੀਂ ਹੋਇਆ।",
-  "RF": "ਅਧਿਕਾਰ"
+  "RF": "ਅਧਿਕਾਰ",
+  "RO": "ਪਹਿਲਾਂ WEN ਹੈ, ਅਤੇ ਇਹ ਸਾਡਾ ਨਹੀਂ ਹੈ। @weremeow ਨੇ 23 ਦਸੰਬਰ 2023 ਨੂੰ ਕਵਿਤਾ ਪ੍ਰਕਾਸ਼ਿਤ ਕੀਤੀ। 23 ਜਨਵਰੀ 2024 ਨੂੰ ਉਹ ਕਵਿਤਾ Solana ਉੱਤੇ NFT ਬਣੀ, ਅਤੇ ਉਸੇ ਸਵੇਰ WEN ਬਣਾਇਆ ਗਿਆ।"
  },
  "sw": {
   "K": "QWS · matokeo · Solana devnet",
@@ -980,13 +1002,14 @@
   "R2": "Anayejenga juu yake husema mambo mawili: ni maamuzi gani ya QWS yametumika, na kwamba msingi ni WEN.",
   "R3": "Katika tendo lisiloweza kutenguliwa, jina huja kwanza. Bila jina, hakuna muhuri.",
   "R4": "WEN yenyewe hubaki bila sharti lolote. Mradi hautafuti hataza za maamuzi yake.",
-  "R5": "Tarehe imethibitishwa kati ya saa mbili: ndani ya rekodi kuna thamani za NIST, Solana na Bitcoin, kisha seva mbili za muhuri wa wakati nchini Marekani ziliitia saini.",
-  "RB1": "Itifaki 1.1",
+  "R5": "Tarehe imethibitishwa kati ya saa mbili: ndani ya rekodi kuna thamani za NIST, Solana na Bitcoin, kisha seva mbili za muhuri wa wakati nchini Marekani ziliitia saini. Hii inathibitisha tarehe tu. Hakuna kati yao aliyekagua au kuidhinisha maandishi.",
+  "RB1": "Itifaki 1.2",
   "RB2": "Grafu za kunakili",
   "R0": "Umealikwa: anza leo. Chukua, taja Wen na QWS, kagua mwenyewe. Tunafurahi ikiwa inasaidia.",
   "RB0": "Anza hapa",
   "R6": "Uamuzi wa kuitumia na wajibu ni wako: kagua, pata uthibitisho na urekebishe kwa kanuni za nchi yako na taasisi yako. Hakuna ukaguzi wa usalama uliofanywa na mtu wa tatu.",
-  "RF": "Haki"
+  "RF": "Haki",
+  "RO": "WEN ilitangulia, na si yetu. @weremeow alichapisha shairi tarehe 23 Desemba 2023. Tarehe 23 Januari 2024 shairi likawa NFT kwenye Solana, na asubuhi hiyohiyo WEN ikaundwa."
  },
  "tl": {
   "K": "QWS · ang resulta · Solana devnet",
@@ -1023,13 +1046,14 @@
   "R2": "Dalawang bagay ang sinasabi ng nagtatayo rito: aling mga pasya ng QWS ang ginamit, at na WEN ang pinagbatayan.",
   "R3": "Sa kilos na hindi na mababawi, nauuna ang pangalan. Walang pangalan, walang selyo.",
   "R4": "Nananatiling walang kondisyon ang WEN mismo. Hindi humihingi ng patente ang proyekto sa mga pasya nito.",
-  "R5": "Napatunayan ang petsa sa pagitan ng dalawang orasan: nasa loob ng tala ang mga halaga ng NIST, Solana at Bitcoin, at pagkatapos ay nilagdaan ito ng dalawang timestamp server sa Estados Unidos.",
-  "RB1": "Ang protokol 1.1",
+  "R5": "Napatunayan ang petsa sa pagitan ng dalawang orasan: nasa loob ng tala ang mga halaga ng NIST, Solana at Bitcoin, at pagkatapos ay nilagdaan ito ng dalawang timestamp server sa Estados Unidos. Petsa lamang ang pinatutunayan nito. Wala sa kanila ang sumuri o nag-apruba sa teksto.",
+  "RB1": "Ang protokol 1.2",
   "RB2": "Mga graph na makokopya",
   "R0": "Inaanyayahan ka: magsimula ngayon. Kunin, banggitin ang Wen at QWS, suriin mo mismo. Masaya kami kung makakatulong.",
   "RB0": "Magsimula rito",
   "R6": "Ikaw ang nagpapasya sa paggamit at ikaw ang may pananagutan: suriin, ipasertipika at iakma ayon sa mga tuntunin ng iyong bansa at institusyon. Wala pang security audit mula sa ikatlong panig.",
-  "RF": "Mga karapatan"
+  "RF": "Mga karapatan",
+  "RO": "Nauna ang WEN, at hindi ito sa amin. Inilathala ni @weremeow ang tula noong Disyembre 23, 2023. Noong Enero 23, 2024 naging NFT sa Solana ang tula, at nilikha ang WEN nang umaga ring iyon."
  },
  "ha": {
   "K": "QWS · sakamako · Solana devnet",
@@ -1066,13 +1090,14 @@
   "R2": "Duk wanda ya gina a kanta yana faɗin abu biyu: waɗanne shawarwarin QWS aka yi amfani da su, da kuma cewa tushen shi ne WEN.",
   "R3": "A aikin da ba za a iya mayarwa ba, suna yana zuwa da farko. Babu suna, babu hatimi.",
   "R4": "WEN kanta ba ta da wani sharaɗi. Aikin ba ya neman haƙƙin mallaka a kan shawarwarinsa.",
-  "R5": "An tabbatar da ranar tsakanin agogo biyu: a cikin bayanin akwai ƙimomin NIST, Solana da Bitcoin, sannan sabobin tambarin lokaci guda biyu a Amurka suka sa hannu.",
-  "RB1": "Yarjejeniya 1.1",
+  "R5": "An tabbatar da ranar tsakanin agogo biyu: a cikin bayanin akwai ƙimomin NIST, Solana da Bitcoin, sannan sabobin tambarin lokaci guda biyu a Amurka suka sa hannu. Wannan yana tabbatar da rana kawai. Babu wanda a cikinsu ya duba ko ya amince da rubutun.",
+  "RB1": "Yarjejeniya 1.2",
   "RB2": "Zane-zanen kwafi",
   "R0": "An gayyace ku: ku fara yau. Ku ɗauka, ku faɗi sunan Wen da QWS, ku duba da kanku. Za mu yi farin ciki idan ya taimaka.",
   "RB0": "Fara a nan",
   "R6": "Kai ne ke yanke shawarar amfani da shi kuma alhakin yana kanka: ka duba, ka nemi takardar shaida, ka daidaita bisa dokokin ƙasarka da cibiyarka. Ba a yi binciken tsaro daga waje ba.",
-  "RF": "Haƙƙoƙi"
+  "RF": "Haƙƙoƙi",
+  "RO": "WEN shi ne na farko, kuma ba namu ba ne. @weremeow ya wallafa waƙar ranar 23 ga Disamba 2023. Ranar 23 ga Janairu 2024 waƙar ta zama NFT a Solana, kuma a wannan safiyar aka ƙirƙiri WEN."
  },
  "jv": {
   "K": "QWS · asilé · Solana devnet",
@@ -1109,12 +1134,13 @@
   "R2": "Sapa sing mbangun ing dhuwure nyebutake rong perkara: putusan QWS endi sing digunakake, lan yen dhasare iku WEN.",
   "R3": "Ing tumindak sing ora bisa dibatalake, jeneng teka dhisik. Tanpa jeneng, tanpa segel.",
   "R4": "WEN dhewe tetep bebas saka syarat apa wae. Proyek iki ora njaluk paten kanggo putusane.",
-  "R5": "Tanggale dibuktekake ing antarane rong jam: nilai saka NIST, Solana lan Bitcoin ana ing njero cathetan, banjur rong server cap wektu ing Amerika Serikat nandatangani.",
-  "RB1": "Protokol 1.1",
+  "R5": "Tanggale dibuktekake ing antarane rong jam: nilai saka NIST, Solana lan Bitcoin ana ing njero cathetan, banjur rong server cap wektu ing Amerika Serikat nandatangani. Iki mung mbuktèkaké tanggal. Ora ana siji waé sing mriksa utawa nyarujuki teksé.",
+  "RB1": "Protokol 1.2",
   "RB2": "Grafik kanggo disalin",
   "R0": "Panjenengan diundang: miwiti dina iki. Jupuken, sebutna Wen lan QWS, priksanen dhewe. Kita seneng yen migunani.",
   "RB0": "Miwiti ing kene",
   "R6": "Keputusan nggunakake lan tanggung jawabe ana ing panjenengan: priksanen, golekna sertifikasi, lan cocogna karo aturan negara lan lembaga panjenengan. Durung ana audit keamanan saka pihak katelu.",
-  "RF": "Hak"
+  "RF": "Hak",
+  "RO": "WEN luwih dhisik, lan dudu duwèké awaké dhéwé. @weremeow nerbitaké puisi iku tanggal 23 Dhésèmber 2023. Tanggal 23 Januari 2024 puisi iku dadi NFT ing Solana, lan ésuk iku uga WEN digawé."
  }
 }

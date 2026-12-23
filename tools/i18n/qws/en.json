@@ -33,11 +33,12 @@
  "R2": "Whoever builds on it says two things: which decisions of QWS are used, and that the ground is WEN.",
  "R3": "In an act that cannot be undone, the name comes first. No name, no seal.",
  "R4": "WEN itself stays free of any condition. The project does not seek patents on its decisions.",
- "R5": "The date is proved between two clocks: values of NIST, Solana and Bitcoin stand inside the record, and two timestamp servers in the United States signed it afterwards.",
- "RB1": "The protocol 1.1",
+ "R5": "The date is proved between two clocks: values of NIST, Solana and Bitcoin stand inside the record, and two timestamp servers in the United States signed it afterwards. This proves a date. None of them checked or approved the text.",
+ "RB1": "The protocol 1.2",
  "RB2": "Graphs to copy",
  "R0": "You are invited: start today. Take it, name Wen and QWS, check it yourself. We are glad if it helps.",
  "RB0": "Start here",
  "R6": "You decide about your own use and carry the responsibility: check it, have it certified and adapt it by the rules of your country and your institution. No third-party security audit has been made.",
- "RF": "Rights"
+ "RF": "Rights",
+ "RO": "WEN comes first, and it is not ours. @weremeow published the poem on December 23, 2023. On January 23, 2024 the poem became an NFT on Solana, and WEN was created the same morning."
 }
