@@ -39,7 +39,8 @@
   "RB2": "可复制的图表",
   "R0": "诚邀您今天就开始：拿去用，说明 Wen 和 QWS，自己检查。若能帮到您，我们很高兴。",
   "RB0": "从这里开始",
-  "R6": "是否采用由您自己决定，责任也由您承担：请按您所在国家和机构的规则检查、认证并调整。尚未进行第三方安全审计。"
+  "R6": "是否采用由您自己决定，责任也由您承担：请按您所在国家和机构的规则检查、认证并调整。尚未进行第三方安全审计。",
+  "RF": "权利"
  },
  "zh-hant": {
   "K": "QWS · 成果 · Solana devnet",
@@ -81,7 +82,8 @@
   "RB2": "可複製的圖表",
   "R0": "誠邀您今天就開始：拿去用，說明 Wen 和 QWS，自己檢查。若能幫到您，我們很高興。",
   "RB0": "從這裡開始",
-  "R6": "是否採用由您自己決定，責任也由您承擔：請依您所在國家和機構的規則檢查、認證並調整。尚未進行第三方安全稽核。"
+  "R6": "是否採用由您自己決定，責任也由您承擔：請依您所在國家和機構的規則檢查、認證並調整。尚未進行第三方安全稽核。",
+  "RF": "權利"
  },
  "ja": {
   "K": "QWS · 結果 · Solana devnet",
@@ -123,7 +125,8 @@
   "RB2": "コピーできるグラフ",
   "R0": "ご招待します。今日から始めてください。使って、Wen と QWS の名を示し、自分で確かめる。お役に立てればうれしいです。",
   "RB0": "ここから始める",
-  "R6": "使うかどうかを決めるのも、責任を負うのもあなたです。国や組織の規則に従って確認し、認証を受け、調整してください。第三者によるセキュリティ監査は行われていません。"
+  "R6": "使うかどうかを決めるのも、責任を負うのもあなたです。国や組織の規則に従って確認し、認証を受け、調整してください。第三者によるセキュリティ監査は行われていません。",
+  "RF": "権利"
  },
  "ko": {
   "K": "QWS · 결과 · Solana devnet",
@@ -165,7 +168,8 @@
   "RB2": "복사할 수 있는 그래프",
   "R0": "초대합니다. 오늘 시작하세요. 가져다 쓰고, Wen과 QWS를 밝히고, 직접 확인하세요. 도움이 되면 기쁘겠습니다.",
   "RB0": "여기서 시작",
-  "R6": "사용 여부의 결정과 책임은 당신에게 있습니다. 당신의 나라와 기관의 규칙에 따라 확인하고, 인증받고, 맞추어 쓰세요. 제3자 보안 감사는 이루어지지 않았습니다."
+  "R6": "사용 여부의 결정과 책임은 당신에게 있습니다. 당신의 나라와 기관의 규칙에 따라 확인하고, 인증받고, 맞추어 쓰세요. 제3자 보안 감사는 이루어지지 않았습니다.",
+  "RF": "권리"
  },
  "it": {
   "K": "QWS · il risultato · Solana devnet",
@@ -207,7 +211,8 @@
   "RB2": "Grafici da copiare",
   "R0": "Sei invitato: inizia oggi. Prendi, nomina Wen e QWS, controlla da te. Siamo felici se ti aiuta.",
   "RB0": "Inizia qui",
-  "R6": "La decisione di usarlo e la responsabilità sono tue: controllalo, fallo certificare e adattalo secondo le regole del tuo Paese e della tua istituzione. Non è stato fatto alcun audit di sicurezza esterno."
+  "R6": "La decisione di usarlo e la responsabilità sono tue: controllalo, fallo certificare e adattalo secondo le regole del tuo Paese e della tua istituzione. Non è stato fatto alcun audit di sicurezza esterno.",
+  "RF": "Diritti"
  },
  "es": {
   "K": "QWS · el resultado · Solana devnet",
@@ -249,7 +254,8 @@
   "RB2": "Gráficos para copiar",
   "R0": "Te invitamos: empieza hoy. Tómalo, nombra a Wen y QWS, compruébalo tú mismo. Nos alegra si te ayuda.",
   "RB0": "Empieza aquí",
-  "R6": "La decisión de usarlo y la responsabilidad son tuyas: compruébalo, certifícalo y adáptalo según las normas de tu país y de tu institución. No se ha hecho ninguna auditoría de seguridad externa."
+  "R6": "La decisión de usarlo y la responsabilidad son tuyas: compruébalo, certifícalo y adáptalo según las normas de tu país y de tu institución. No se ha hecho ninguna auditoría de seguridad externa.",
+  "RF": "Derechos"
  },
  "fr": {
   "K": "QWS · le résultat · Solana devnet",
@@ -291,7 +297,8 @@
   "RB2": "Graphiques à copier",
   "R0": "Vous êtes invité : commencez aujourd'hui. Prenez, nommez Wen et QWS, vérifiez vous-même. Heureux si cela vous aide.",
   "RB0": "Commencer ici",
-  "R6": "La décision de l'utiliser et la responsabilité vous appartiennent : vérifiez, faites certifier et adaptez selon les règles de votre pays et de votre institution. Aucun audit de sécurité externe n'a été réalisé."
+  "R6": "La décision de l'utiliser et la responsabilité vous appartiennent : vérifiez, faites certifier et adaptez selon les règles de votre pays et de votre institution. Aucun audit de sécurité externe n'a été réalisé.",
+  "RF": "Droits"
  },
  "de": {
   "K": "QWS · das Ergebnis · Solana devnet",
@@ -333,7 +340,8 @@
   "RB2": "Grafiken zum Kopieren",
   "R0": "Du bist eingeladen: Fang heute an. Nimm es, nenne Wen und QWS, prüf es selbst. Wir freuen uns, wenn es hilft.",
   "RB0": "Hier anfangen",
-  "R6": "Über den Einsatz entscheidest du selbst und trägst die Verantwortung: Prüf es, lass es zertifizieren und pass es an nach den Regeln deines Landes und deiner Institution. Eine Sicherheitsprüfung durch Dritte gab es nicht."
+  "R6": "Über den Einsatz entscheidest du selbst und trägst die Verantwortung: Prüf es, lass es zertifizieren und pass es an nach den Regeln deines Landes und deiner Institution. Eine Sicherheitsprüfung durch Dritte gab es nicht.",
+  "RF": "Rechte"
  },
  "pt": {
   "K": "QWS · o resultado · Solana devnet",
@@ -375,7 +383,8 @@
   "RB2": "Gráficos para copiar",
   "R0": "Está convidado: comece hoje. Leve, nomeie Wen e QWS, verifique por si. Ficamos felizes se ajudar.",
   "RB0": "Comece aqui",
-  "R6": "A decisão de usar e a responsabilidade são suas: verifique, certifique e adapte segundo as regras do seu país e da sua instituição. Não foi feita nenhuma auditoria de segurança externa."
+  "R6": "A decisão de usar e a responsabilidade são suas: verifique, certifique e adapte segundo as regras do seu país e da sua instituição. Não foi feita nenhuma auditoria de segurança externa.",
+  "RF": "Direitos"
  },
  "pl": {
   "K": "QWS · wynik · Solana devnet",
@@ -417,7 +426,8 @@
   "RB2": "Wykresy do skopiowania",
   "R0": "Zapraszamy: zacznij dziś. Weź, podaj Wen i QWS, sprawdź samodzielnie. Cieszymy się, jeśli to pomoże.",
   "RB0": "Zacznij tutaj",
-  "R6": "O użyciu decydujesz samodzielnie i ponosisz odpowiedzialność: sprawdź, uzyskaj certyfikat i dostosuj według zasad swojego kraju i instytucji. Nie przeprowadzono zewnętrznego audytu bezpieczeństwa."
+  "R6": "O użyciu decydujesz samodzielnie i ponosisz odpowiedzialność: sprawdź, uzyskaj certyfikat i dostosuj według zasad swojego kraju i instytucji. Nie przeprowadzono zewnętrznego audytu bezpieczeństwa.",
+  "RF": "Prawa"
  },
  "tr": {
   "K": "QWS · sonuç · Solana devnet",
@@ -459,7 +469,8 @@
   "RB2": "Kopyalanabilir grafikler",
   "R0": "Davetlisiniz: bugün başlayın. Alın, Wen ve QWS'nin adını söyleyin, kendiniz denetleyin. İşe yararsa seviniriz.",
   "RB0": "Buradan başla",
-  "R6": "Kullanma kararı ve sorumluluğu sizindir: ülkenizin ve kurumunuzun kurallarına göre denetleyin, belgelendirin ve uyarlayın. Üçüncü taraf güvenlik denetimi yapılmamıştır."
+  "R6": "Kullanma kararı ve sorumluluğu sizindir: ülkenizin ve kurumunuzun kurallarına göre denetleyin, belgelendirin ve uyarlayın. Üçüncü taraf güvenlik denetimi yapılmamıştır.",
+  "RF": "Haklar"
  },
  "id": {
   "K": "QWS · hasilnya · Solana devnet",
@@ -501,7 +512,8 @@
   "RB2": "Grafik untuk disalin",
   "R0": "Anda diundang: mulailah hari ini. Ambil, sebut Wen dan QWS, periksa sendiri. Kami senang jika ini membantu.",
   "RB0": "Mulai di sini",
-  "R6": "Keputusan memakai dan tanggung jawabnya ada pada Anda: periksa, sertifikasi, dan sesuaikan menurut aturan negara dan lembaga Anda. Belum ada audit keamanan dari pihak ketiga."
+  "R6": "Keputusan memakai dan tanggung jawabnya ada pada Anda: periksa, sertifikasi, dan sesuaikan menurut aturan negara dan lembaga Anda. Belum ada audit keamanan dari pihak ketiga.",
+  "RF": "Hak"
  },
  "vi": {
   "K": "QWS · kết quả · Solana devnet",
@@ -543,7 +555,8 @@
   "RB2": "Biểu đồ để sao chép",
   "R0": "Mời bạn bắt đầu ngay hôm nay. Hãy lấy dùng, nêu tên Wen và QWS, tự kiểm tra. Chúng tôi vui nếu điều này giúp ích.",
   "RB0": "Bắt đầu tại đây",
-  "R6": "Quyết định sử dụng và trách nhiệm thuộc về bạn: hãy kiểm tra, chứng nhận và điều chỉnh theo quy định của nước bạn và tổ chức của bạn. Chưa có kiểm toán bảo mật của bên thứ ba."
+  "R6": "Quyết định sử dụng và trách nhiệm thuộc về bạn: hãy kiểm tra, chứng nhận và điều chỉnh theo quy định của nước bạn và tổ chức của bạn. Chưa có kiểm toán bảo mật của bên thứ ba.",
+  "RF": "Quyền"
  },
  "th": {
   "K": "QWS · ผลลัพธ์ · Solana devnet",
@@ -585,7 +598,8 @@
   "RB2": "กราฟสำหรับคัดลอก",
   "R0": "ขอเชิญเริ่มได้วันนี้ นำไปใช้ บอกชื่อ Wen และ QWS แล้วตรวจสอบด้วยตนเอง เรายินดีหากเป็นประโยชน์",
   "RB0": "เริ่มที่นี่",
-  "R6": "การตัดสินใจใช้และความรับผิดชอบเป็นของคุณ โปรดตรวจสอบ ขอการรับรอง และปรับใช้ตามกฎของประเทศและสถาบันของคุณ ยังไม่มีการตรวจสอบความปลอดภัยโดยบุคคลที่สาม"
+  "R6": "การตัดสินใจใช้และความรับผิดชอบเป็นของคุณ โปรดตรวจสอบ ขอการรับรอง และปรับใช้ตามกฎของประเทศและสถาบันของคุณ ยังไม่มีการตรวจสอบความปลอดภัยโดยบุคคลที่สาม",
+  "RF": "สิทธิ"
  },
  "hi": {
   "K": "QWS · परिणाम · Solana devnet",
@@ -627,7 +641,8 @@
   "RB2": "कॉपी करने योग्य ग्राफ़",
   "R0": "आपका स्वागत है: आज ही शुरू करें। इसे लें, Wen और QWS का नाम बताएँ, ख़ुद जाँचें। काम आए तो हमें ख़ुशी होगी।",
   "RB0": "यहाँ से शुरू करें",
-  "R6": "उपयोग का निर्णय और ज़िम्मेदारी आपकी है: अपने देश और संस्था के नियमों के अनुसार जाँचें, प्रमाणित करवाएँ और अनुकूल बनाएँ। किसी तीसरे पक्ष ने सुरक्षा ऑडिट नहीं किया है।"
+  "R6": "उपयोग का निर्णय और ज़िम्मेदारी आपकी है: अपने देश और संस्था के नियमों के अनुसार जाँचें, प्रमाणित करवाएँ और अनुकूल बनाएँ। किसी तीसरे पक्ष ने सुरक्षा ऑडिट नहीं किया है।",
+  "RF": "अधिकार"
  },
  "bn": {
   "K": "QWS · ফলাফল · Solana devnet",
@@ -669,7 +684,8 @@
   "RB2": "কপি করার গ্রাফ",
   "R0": "আপনি আমন্ত্রিত: আজই শুরু করুন। নিন, Wen ও QWS-এর নাম বলুন, নিজে যাচাই করুন। কাজে লাগলে আমরা খুশি।",
   "RB0": "এখান থেকে শুরু",
-  "R6": "ব্যবহারের সিদ্ধান্ত ও দায়িত্ব আপনার: নিজের দেশ ও প্রতিষ্ঠানের নিয়ম মেনে যাচাই করুন, প্রত্যয়ন করান ও মানিয়ে নিন। কোনো তৃতীয় পক্ষের নিরাপত্তা অডিট হয়নি।"
+  "R6": "ব্যবহারের সিদ্ধান্ত ও দায়িত্ব আপনার: নিজের দেশ ও প্রতিষ্ঠানের নিয়ম মেনে যাচাই করুন, প্রত্যয়ন করান ও মানিয়ে নিন। কোনো তৃতীয় পক্ষের নিরাপত্তা অডিট হয়নি।",
+  "RF": "অধিকার"
  },
  "ar": {
   "K": "QWS · النتيجة · Solana devnet",
@@ -711,7 +727,8 @@
   "RB2": "رسوم بيانية للنسخ",
   "R0": "أنت مدعو: ابدأ اليوم. خذه، واذكر Wen وQWS، وتحقق بنفسك. يسعدنا أن يفيدك.",
   "RB0": "ابدأ من هنا",
-  "R6": "قرار الاستخدام ومسؤوليته عليك: افحصه واعتمده وكيّفه وفق قواعد بلدك ومؤسستك. لم يُجرَ أي تدقيق أمني من طرف ثالث."
+  "R6": "قرار الاستخدام ومسؤوليته عليك: افحصه واعتمده وكيّفه وفق قواعد بلدك ومؤسستك. لم يُجرَ أي تدقيق أمني من طرف ثالث.",
+  "RF": "الحقوق"
  },
  "mr": {
   "K": "QWS · निष्कर्ष · Solana devnet",
@@ -753,7 +770,8 @@
   "RB2": "कॉपी करण्याचे आलेख",
   "R0": "आपणास आमंत्रण आहे: आजच सुरू करा. घ्या, Wen आणि QWS चे नाव सांगा, स्वतः तपासा. उपयोग झाला तर आम्हाला आनंद होईल.",
   "RB0": "येथून सुरू करा",
-  "R6": "वापराचा निर्णय आणि जबाबदारी तुमची आहे: तुमच्या देशाच्या आणि संस्थेच्या नियमांनुसार तपासा, प्रमाणित करून घ्या आणि जुळवून घ्या. त्रयस्थ पक्षाचे सुरक्षा ऑडिट झालेले नाही."
+  "R6": "वापराचा निर्णय आणि जबाबदारी तुमची आहे: तुमच्या देशाच्या आणि संस्थेच्या नियमांनुसार तपासा, प्रमाणित करून घ्या आणि जुळवून घ्या. त्रयस्थ पक्षाचे सुरक्षा ऑडिट झालेले नाही.",
+  "RF": "हक्क"
  },
  "te": {
   "K": "QWS · ఫలితం · Solana devnet",
@@ -795,7 +813,8 @@
   "RB2": "కాపీ చేసుకునే గ్రాఫ్‌లు",
   "R0": "మీకు ఆహ్వానం: ఈరోజే మొదలుపెట్టండి. తీసుకోండి, Wen మరియు QWS పేరు చెప్పండి, మీరే తనిఖీ చేయండి. ఉపయోగపడితే మాకు సంతోషం.",
   "RB0": "ఇక్కడ మొదలుపెట్టండి",
-  "R6": "వాడే నిర్ణయం, బాధ్యత మీవే: మీ దేశం, మీ సంస్థ నియమాల ప్రకారం తనిఖీ చేయండి, ధృవీకరణ పొందండి, అనుకూలంగా మార్చుకోండి. మూడవ పక్షం భద్రతా ఆడిట్ జరగలేదు."
+  "R6": "వాడే నిర్ణయం, బాధ్యత మీవే: మీ దేశం, మీ సంస్థ నియమాల ప్రకారం తనిఖీ చేయండి, ధృవీకరణ పొందండి, అనుకూలంగా మార్చుకోండి. మూడవ పక్షం భద్రతా ఆడిట్ జరగలేదు.",
+  "RF": "హక్కులు"
  },
  "ta": {
   "K": "QWS · முடிவு · Solana devnet",
@@ -837,7 +856,8 @@
   "RB2": "நகலெடுக்க வரைபடங்கள்",
   "R0": "உங்களை அழைக்கிறோம்: இன்றே தொடங்குங்கள். எடுங்கள், Wen மற்றும் QWS பெயரைச் சொல்லுங்கள், நீங்களே சரிபாருங்கள். உதவினால் மகிழ்ச்சி.",
   "RB0": "இங்கே தொடங்குங்கள்",
-  "R6": "பயன்படுத்தும் முடிவும் பொறுப்பும் உங்களுடையது: உங்கள் நாடு மற்றும் நிறுவனத்தின் விதிகளின்படி சரிபார்த்து, சான்றிதழ் பெற்று, தகவமைத்துக் கொள்ளுங்கள். மூன்றாம் தரப்பு பாதுகாப்புத் தணிக்கை நடைபெறவில்லை."
+  "R6": "பயன்படுத்தும் முடிவும் பொறுப்பும் உங்களுடையது: உங்கள் நாடு மற்றும் நிறுவனத்தின் விதிகளின்படி சரிபார்த்து, சான்றிதழ் பெற்று, தகவமைத்துக் கொள்ளுங்கள். மூன்றாம் தரப்பு பாதுகாப்புத் தணிக்கை நடைபெறவில்லை.",
+  "RF": "உரிமைகள்"
  },
  "gu": {
   "K": "QWS · પરિણામ · Solana devnet",
@@ -879,7 +899,8 @@
   "RB2": "નકલ કરવા માટેના આલેખ",
   "R0": "તમને આમંત્રણ છે: આજે જ શરૂ કરો. લો, Wen અને QWS નું નામ જણાવો, જાતે ચકાસો. ઉપયોગી થાય તો અમને આનંદ થશે.",
   "RB0": "અહીંથી શરૂ કરો",
-  "R6": "વાપરવાનો નિર્ણય અને જવાબદારી તમારી છે: તમારા દેશ અને સંસ્થાના નિયમો પ્રમાણે ચકાસો, પ્રમાણિત કરાવો અને અનુકૂળ બનાવો. કોઈ ત્રીજા પક્ષનું સુરક્ષા ઑડિટ થયું નથી."
+  "R6": "વાપરવાનો નિર્ણય અને જવાબદારી તમારી છે: તમારા દેશ અને સંસ્થાના નિયમો પ્રમાણે ચકાસો, પ્રમાણિત કરાવો અને અનુકૂળ બનાવો. કોઈ ત્રીજા પક્ષનું સુરક્ષા ઑડિટ થયું નથી.",
+  "RF": "અધિકારો"
  },
  "pa": {
   "K": "QWS · ਨਤੀਜਾ · Solana devnet",
@@ -921,7 +942,8 @@
   "RB2": "ਕਾਪੀ ਕਰਨ ਲਈ ਗ੍ਰਾਫ਼",
   "R0": "ਤੁਹਾਨੂੰ ਸੱਦਾ ਹੈ: ਅੱਜ ਹੀ ਸ਼ੁਰੂ ਕਰੋ। ਲਓ, Wen ਅਤੇ QWS ਦਾ ਨਾਂ ਦੱਸੋ, ਆਪ ਜਾਂਚੋ। ਕੰਮ ਆਵੇ ਤਾਂ ਸਾਨੂੰ ਖ਼ੁਸ਼ੀ ਹੋਵੇਗੀ।",
   "RB0": "ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ",
-  "R6": "ਵਰਤਣ ਦਾ ਫ਼ੈਸਲਾ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਤੁਹਾਡੀ ਹੈ: ਆਪਣੇ ਦੇਸ਼ ਅਤੇ ਸੰਸਥਾ ਦੇ ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਜਾਂਚੋ, ਪ੍ਰਮਾਣਿਤ ਕਰਵਾਓ ਅਤੇ ਢਾਲੋ। ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਦਾ ਸੁਰੱਖਿਆ ਆਡਿਟ ਨਹੀਂ ਹੋਇਆ।"
+  "R6": "ਵਰਤਣ ਦਾ ਫ਼ੈਸਲਾ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਤੁਹਾਡੀ ਹੈ: ਆਪਣੇ ਦੇਸ਼ ਅਤੇ ਸੰਸਥਾ ਦੇ ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਜਾਂਚੋ, ਪ੍ਰਮਾਣਿਤ ਕਰਵਾਓ ਅਤੇ ਢਾਲੋ। ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਦਾ ਸੁਰੱਖਿਆ ਆਡਿਟ ਨਹੀਂ ਹੋਇਆ।",
+  "RF": "ਅਧਿਕਾਰ"
  },
  "sw": {
   "K": "QWS · matokeo · Solana devnet",
@@ -963,7 +985,8 @@
   "RB2": "Grafu za kunakili",
   "R0": "Umealikwa: anza leo. Chukua, taja Wen na QWS, kagua mwenyewe. Tunafurahi ikiwa inasaidia.",
   "RB0": "Anza hapa",
-  "R6": "Uamuzi wa kuitumia na wajibu ni wako: kagua, pata uthibitisho na urekebishe kwa kanuni za nchi yako na taasisi yako. Hakuna ukaguzi wa usalama uliofanywa na mtu wa tatu."
+  "R6": "Uamuzi wa kuitumia na wajibu ni wako: kagua, pata uthibitisho na urekebishe kwa kanuni za nchi yako na taasisi yako. Hakuna ukaguzi wa usalama uliofanywa na mtu wa tatu.",
+  "RF": "Haki"
  },
  "tl": {
   "K": "QWS · ang resulta · Solana devnet",
@@ -1005,7 +1028,8 @@
   "RB2": "Mga graph na makokopya",
   "R0": "Inaanyayahan ka: magsimula ngayon. Kunin, banggitin ang Wen at QWS, suriin mo mismo. Masaya kami kung makakatulong.",
   "RB0": "Magsimula rito",
-  "R6": "Ikaw ang nagpapasya sa paggamit at ikaw ang may pananagutan: suriin, ipasertipika at iakma ayon sa mga tuntunin ng iyong bansa at institusyon. Wala pang security audit mula sa ikatlong panig."
+  "R6": "Ikaw ang nagpapasya sa paggamit at ikaw ang may pananagutan: suriin, ipasertipika at iakma ayon sa mga tuntunin ng iyong bansa at institusyon. Wala pang security audit mula sa ikatlong panig.",
+  "RF": "Mga karapatan"
  },
  "ha": {
   "K": "QWS · sakamako · Solana devnet",
@@ -1047,7 +1071,8 @@
   "RB2": "Zane-zanen kwafi",
   "R0": "An gayyace ku: ku fara yau. Ku ɗauka, ku faɗi sunan Wen da QWS, ku duba da kanku. Za mu yi farin ciki idan ya taimaka.",
   "RB0": "Fara a nan",
-  "R6": "Kai ne ke yanke shawarar amfani da shi kuma alhakin yana kanka: ka duba, ka nemi takardar shaida, ka daidaita bisa dokokin ƙasarka da cibiyarka. Ba a yi binciken tsaro daga waje ba."
+  "R6": "Kai ne ke yanke shawarar amfani da shi kuma alhakin yana kanka: ka duba, ka nemi takardar shaida, ka daidaita bisa dokokin ƙasarka da cibiyarka. Ba a yi binciken tsaro daga waje ba.",
+  "RF": "Haƙƙoƙi"
  },
  "jv": {
   "K": "QWS · asilé · Solana devnet",
@@ -1089,6 +1114,7 @@
   "RB2": "Grafik kanggo disalin",
   "R0": "Panjenengan diundang: miwiti dina iki. Jupuken, sebutna Wen lan QWS, priksanen dhewe. Kita seneng yen migunani.",
   "RB0": "Miwiti ing kene",
-  "R6": "Keputusan nggunakake lan tanggung jawabe ana ing panjenengan: priksanen, golekna sertifikasi, lan cocogna karo aturan negara lan lembaga panjenengan. Durung ana audit keamanan saka pihak katelu."
+  "R6": "Keputusan nggunakake lan tanggung jawabe ana ing panjenengan: priksanen, golekna sertifikasi, lan cocogna karo aturan negara lan lembaga panjenengan. Durung ana audit keamanan saka pihak katelu.",
+  "RF": "Hak"
  }
 }

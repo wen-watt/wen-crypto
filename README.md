@@ -47,6 +47,8 @@ Corrections are welcome through the community on X: https://x.com/i/communities/
 
 ## Rights of QWS on this gateway
 
+**Rights: one document.** All of them on one page, with the line to copy, every document that belongs to it and the whole protocol: https://wen-watt.github.io/qws/protocol/ · in git: [RIGHTS.md](https://github.com/wen-watt/wen-watt.github.io/blob/main/RIGHTS.md) and [wen-watt/qws](https://github.com/wen-watt/qws/blob/main/RIGHTS.md). The footer of every page here leads to the short form in its own language.
+
 **You are invited: start today.** Take it, name Wen and QWS, check it yourself: https://wen-watt.github.io/qws/start/
 
 The decisions of QWS are open to everyone, for commercial work too. The one duty is to say which decisions are used and that the ground is WEN; in an act that cannot be undone, the name comes first. WEN itself stays free of any condition. Whoever takes it into a product or an institution decides, checks and carries the responsibility. The protocol, version 1.1, adopted on 23 December 2026 with an independently signed time: https://wen-watt.github.io/qws/protocol/. In 27 languages here: https://wen-crypto.com/qws/ and `/{language}/qws/`.
