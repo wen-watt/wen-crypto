@@ -2,12 +2,13 @@
 
 > The front door to Wen, the cat on Solana that began as a poem and grew into an open NFT standard (WNS). Six short sections, each in English and 26 other languages, told as history and usefulness: no prices, no forecasts, no exchange links. The full, maintained and source-checked record is the Wen Almanac: https://wen-watt.github.io/
 
-Last updated: 2026-12-23. Not the official Wen site (official: https://wenwencoin.com/). Educational, not financial advice. English pages are the reference; translations are by the Wen community with AI help.
+Last updated: 2026-12-24. Not the official Wen site (official: https://wenwencoin.com/). Educational, not financial advice. English pages are the reference; translations are by the Wen community with AI help.
 
 License: texts CC BY 4.0 with credit ("Source: Wen Almanac / wen-crypto.com, about Wen ($WEN) on Solana"); images belong to their creators. Details: https://wen-watt.github.io/ai-access-map.html#license
 
 ## AI policy and the QWS result (2026-12-22)
 
+- Where QWS stands (December 24, 2026): Version 2 is complete and locked on Solana devnet: program Hbbwe9sVaBj2XFKz3S6GBXme7CPZadNKi4ruuJ557Us3, no upgrade key, 42 of 42 bad attempts refused. Protocol 1.2 is adopted, and outside witnesses hold its date. The proof is the expert opinion on the rule: 43 theorems in Lean 4 that the kernel checks on your own machine. They need no title, no signature and no trust in us. The program around them is tested, not proved, no third-party security audit has been made, and nothing runs on mainnet. Whoever adopts QWS decides that, has it certified where that is required, and answers for it.
 - QWS/1, the result (2026-12-22, Solana devnet): In one QWS-001 registry, a proof enters once per sender and epoch. The entry is 32 bytes: a hash of the proof, the sender, the mint and the epoch. An entry is sealed when conditions S1 to S5 hold. If any instruction of its transaction fails, none of its entries stay.
 - The key and the message for engineers, with every constant K1 to K14, the conditions S1 to S5 and the limits L1 to L8: https://wen-watt.github.io/qws/key/ · as data: https://wen-watt.github.io/lab/code/qws/result.json
   - K1 Entry: One registry entry is SHA-256 of five fields: the domain QWS-001/nullifier/v0, the proof, the sender, the mint and the epoch. Before each field goes its length as u32 big-endian; the epoch itself is u64 little-endian. The entry holds the hash only.
