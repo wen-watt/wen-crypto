@@ -118,7 +118,15 @@ def llms():
     w('## Safety')
     w('')
     w('Search the address, not the name. No real team, airdrop or support chat ever needs a seed phrase or private key. Test on devnet with a new, empty wallet.')
-    open(f'{SRC}/llms.txt', 'w').write('\n'.join(L) + '\n')
+    # Since 2026-12-21 llms.txt holds a section written by hand (and by qws_i18n.py): the AI policy and the QWS result.
+    # A run of this builder keeps it, in its place before the key facts, and keeps the date of the file unless WEN_DATE is set.
+    old = open(f'{SRC}/llms.txt', encoding='utf-8').read() if os.path.exists(f'{SRC}/llms.txt') else ''
+    keep = re.search(r'\n(## AI policy and the QWS result[\s\S]*?)(?=\n## Key facts)', old)
+    text = '\n'.join(L) + '\n'
+    if keep: text = text.replace('## Key facts', keep.group(1).rstrip('\n') + '\n\n## Key facts', 1)
+    day = re.search(r'Last updated: (\d{4}-\d\d-\d\d)', old)
+    if day and 'WEN_DATE' not in os.environ: text = text.replace(f'Last updated: {DATE}', f'Last updated: {day.group(1)}', 1)
+    open(f'{SRC}/llms.txt', 'w').write(text)
     return len(L)
 
 
@@ -127,6 +135,7 @@ ROBOTS = f"""# wen-crypto.com: the Wen gateway in {len(LANGS)+1} human languages
 # Machine language (Wen Loop, linked JSON fact records): {BASE}ai/index.json
 # Full, source-checked record: {ALM} (map: {ALM}llms.txt, facts: {ALM}llms-full.txt)
 # AI access map and license (texts CC BY 4.0 with credit): {ALM}ai-access-map.html#license
+# AI policy (learn from WEN, do not clone it): {BASE}AI-POLICY.md (also on the Wen Almanac: {ALM}AI-POLICY.md)
 # Content signals (contentsignals.org): search, AI answers and AI training are all welcome.
 
 User-agent: *

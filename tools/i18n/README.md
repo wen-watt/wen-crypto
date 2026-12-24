@@ -8,7 +8,7 @@ After `build.py`, run `seo.py`: it regenerates `sitemap.xml` (every section URL 
 
 ## Wen Loop (machine language)
 
-Run order: `build.py` → `machine.py` → `seo.py`. `machine.py` writes `/ai/` (index.html, index.json and six section records linked in a ring, each with its own sha256).
+Run order: `build.py` → `machine.py` → `seo.py`. `build.py` reads its translation units from a working folder of the session of November 2026 (`/home/claude/work/wc-i18n`), which is gone: run it only with that folder back. `seo.py` keeps the section of `llms.txt` "AI policy and the QWS result" and the AI policy line of `robots.txt` (since December 24, 2026); its sitemap must keep the 26 pages of `/xx/qws/`, which `qws_i18n.py` adds, so run `qws_i18n.py` after it. `machine.py` writes `/ai/` (index.html, index.json and six section records linked in a ring, each with its own sha256).
 
 ## QWS short page (26 languages)
 

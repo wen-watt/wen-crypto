@@ -1,0 +1,19 @@
+# AI-POLICY.md here is a copy of the original on the Wen Almanac. This check fails when the copy falls behind:
+# then run  python3 tools/meta/policy.py PATH/TO/wen-watt.github.io/AI-POLICY.md  and commit.
+name: AI policy is the original
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  same:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/meta/policy.py --check https://raw.githubusercontent.com/wen-watt/wen-watt.github.io/main/AI-POLICY.md
