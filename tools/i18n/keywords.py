@@ -46,5 +46,7 @@ for f in subprocess.check_output(['git', '-c', 'core.quotepath=off', 'ls-files',
             return m[0][:-1] + f' title="Open in the Wen Almanac: {html.escape(TITLES[u])}">' if u in TITLES else m[0]
         t = re.sub(r'(<a\b[^>]*?href=")([^"]*)("[^>]*>)', a, t)
     t = rights(t, f)
+    if not re.search(r'<meta name="robots"', t) and 'http-equiv="refresh"' not in t:  # the pictures of a page may be shown large in search
+        t = t.replace('</title>', '</title>\n<meta name="robots" content="max-image-preview:large">', 1)
     if t != s: open(f, 'w', encoding='utf8').write(t); n += 1
 print(n, 'pages')
