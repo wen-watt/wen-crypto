@@ -19,7 +19,7 @@ e = html.escape
 def update_block(S):
     items = ''.join(f'<li>{e(S[f"I{i}"])}</li>' for i in range(1, 9)) + ''.join(f'<li>{e(S[k])}</li>' for k in ('E2', 'E3', 'E5'))
     return (f'<section class="qr-up" id="qws-dec21" aria-labelledby="qws-dec21-t" style="border-top:1px solid var(--line);padding:22px 0">'
-            f'<p class="small" style="color:#14f195">{e(S["K"])}</p><h2 id="qws-dec21-t">{e(S["T"])}</h2>'
+            f'<p class="small" style="color:#14f195">{e(S["K"])}</p><h2 id="qws-dec21-t">{e(S["T"])}</h2><p class="small" id="qws-v1-note"><strong>{e(S["V1"])}</strong></p>'
             f'<img src="{IMG}" alt="{e(S["ALT"])}" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px;display:block;margin:10px 0">'
             f'<p>{e(S["L"])}</p><ol>{items}</ol><p>{e(S["N"])}</p><p class="small">{e(S["B"])}</p>'
             f'<p class="qr-links"><a class="btn primary" href="{U["key"]}">QWS/1 · K1–K14</a> <a class="btn" href="{U["live"]}">{e(S["A1"])}</a> <a class="btn" href="{U["proof"]}">64 / 64</a> <a class="btn" href="{U["repo"]}">{e(S["A2"])}</a> '

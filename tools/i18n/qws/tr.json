@@ -41,7 +41,8 @@
   "RB0": "从这里开始",
   "R6": "是否采用由您自己决定，责任也由您承担：请按您所在国家和机构的规则检查、认证并调整。尚未进行第三方安全审计。",
   "RF": "权利",
-  "RO": "WEN 在先，它不属于我们。@weremeow 于 2023年12月23日发表了那首诗。2024年1月23日，这首诗在 Solana 上成为一枚 NFT，同一天早晨 WEN 诞生。"
+  "RO": "WEN 在先，它不属于我们。@weremeow 于 2023年12月23日发表了那首诗。2024年1月23日，这首诗在 Solana 上成为一枚 NFT，同一天早晨 WEN 诞生。",
+  "V1": "版本 1（PQ-6，2026-12-21 和 22）：两次部署各拒绝 22 / 22，30 条定理。版本 2 自 2026-12-22 起锁定在 devnet 上：拒绝 42 / 42，77 条定理，其中 47 条属于版本 2。"
  },
  "zh-hant": {
   "K": "QWS · 成果 · Solana devnet",
@@ -85,7 +86,8 @@
   "RB0": "從這裡開始",
   "R6": "是否採用由您自己決定，責任也由您承擔：請依您所在國家和機構的規則檢查、認證並調整。尚未進行第三方安全稽核。",
   "RF": "權利",
-  "RO": "WEN 在先，它不屬於我們。@weremeow 於 2023年12月23日發表了那首詩。2024年1月23日，這首詩在 Solana 上成為一枚 NFT，同一天早晨 WEN 誕生。"
+  "RO": "WEN 在先，它不屬於我們。@weremeow 於 2023年12月23日發表了那首詩。2024年1月23日，這首詩在 Solana 上成為一枚 NFT，同一天早晨 WEN 誕生。",
+  "V1": "版本 1（PQ-6，2026-12-21 與 22）：兩次部署各拒絕 22 / 22，30 條定理。版本 2 自 2026-12-22 起鎖定在 devnet 上：拒絕 42 / 42，77 條定理，其中 47 條屬於版本 2。"
  },
  "ja": {
   "K": "QWS · 結果 · Solana devnet",
@@ -129,7 +131,8 @@
   "RB0": "ここから始める",
   "R6": "使うかどうかを決めるのも、責任を負うのもあなたです。国や組織の規則に従って確認し、認証を受け、調整してください。第三者によるセキュリティ監査は行われていません。",
   "RF": "権利",
-  "RO": "まず WEN があり、それは私たちのものではありません。@weremeow が 2023年12月23日に詩を発表しました。2024年1月23日、その詩は Solana 上で NFT になり、同じ朝に WEN が作られました。"
+  "RO": "まず WEN があり、それは私たちのものではありません。@weremeow が 2023年12月23日に詩を発表しました。2024年1月23日、その詩は Solana 上で NFT になり、同じ朝に WEN が作られました。",
+  "V1": "バージョン 1（PQ-6、2026-12-21 と 22）：二つのデプロイでそれぞれ 22 / 22 を拒否、定理は 30。バージョン 2 は 2026-12-22 から devnet でロック：42 / 42 を拒否、定理は 77、うち 47 がバージョン 2。"
  },
  "ko": {
   "K": "QWS · 결과 · Solana devnet",
@@ -173,7 +176,8 @@
   "RB0": "여기서 시작",
   "R6": "사용 여부의 결정과 책임은 당신에게 있습니다. 당신의 나라와 기관의 규칙에 따라 확인하고, 인증받고, 맞추어 쓰세요. 제3자 보안 감사는 이루어지지 않았습니다.",
   "RF": "권리",
-  "RO": "WEN이 먼저이며, 우리의 것이 아닙니다. @weremeow가 2023년 12월 23일에 시를 발표했습니다. 2024년 1월 23일 그 시는 Solana에서 NFT가 되었고, 같은 날 아침 WEN이 만들어졌습니다."
+  "RO": "WEN이 먼저이며, 우리의 것이 아닙니다. @weremeow가 2023년 12월 23일에 시를 발표했습니다. 2024년 1월 23일 그 시는 Solana에서 NFT가 되었고, 같은 날 아침 WEN이 만들어졌습니다.",
+  "V1": "버전 1(PQ-6, 2026-12-21과 22): 두 배포에서 각각 22 / 22 거부, 정리 30개. 버전 2는 2026-12-22부터 devnet에 잠김: 42 / 42 거부, 정리 77개, 그중 47개가 버전 2."
  },
  "it": {
   "K": "QWS · il risultato · Solana devnet",
@@ -217,7 +221,8 @@
   "RB0": "Inizia qui",
   "R6": "La decisione di usarlo e la responsabilità sono tue: controllalo, fallo certificare e adattalo secondo le regole del tuo Paese e della tua istituzione. Non è stato fatto alcun audit di sicurezza esterno.",
   "RF": "Diritti",
-  "RO": "WEN viene prima, e non è nostro. @weremeow ha pubblicato la poesia il 23 dicembre 2023. Il 23 gennaio 2024 la poesia è diventata un NFT su Solana, e la stessa mattina è stato creato WEN."
+  "RO": "WEN viene prima, e non è nostro. @weremeow ha pubblicato la poesia il 23 dicembre 2023. Il 23 gennaio 2024 la poesia è diventata un NFT su Solana, e la stessa mattina è stato creato WEN.",
+  "V1": "Versione 1 (PQ-6, 2026-12-21 e 22): 22 su 22 rifiutati su ciascuno dei due deployment, 30 teoremi. Versione 2, bloccata su devnet dal 2026-12-22: 42 su 42 rifiutati, 77 teoremi, 47 per la versione 2."
  },
  "es": {
   "K": "QWS · el resultado · Solana devnet",
@@ -261,7 +266,8 @@
   "RB0": "Empieza aquí",
   "R6": "La decisión de usarlo y la responsabilidad son tuyas: compruébalo, certifícalo y adáptalo según las normas de tu país y de tu institución. No se ha hecho ninguna auditoría de seguridad externa.",
   "RF": "Derechos",
-  "RO": "WEN va primero, y no es nuestro. @weremeow publicó el poema el 23 de diciembre de 2023. El 23 de enero de 2024 el poema se convirtió en un NFT en Solana, y esa misma mañana se creó WEN."
+  "RO": "WEN va primero, y no es nuestro. @weremeow publicó el poema el 23 de diciembre de 2023. El 23 de enero de 2024 el poema se convirtió en un NFT en Solana, y esa misma mañana se creó WEN.",
+  "V1": "Versión 1 (PQ-6, 2026-12-21 y 22): 22 de 22 rechazados en cada uno de los dos despliegues, 30 teoremas. Versión 2, bloqueada en devnet desde el 2026-12-22: 42 de 42 rechazados, 77 teoremas, 47 de ellos para la versión 2."
  },
  "fr": {
   "K": "QWS · le résultat · Solana devnet",
@@ -305,7 +311,8 @@
   "RB0": "Commencer ici",
   "R6": "La décision de l'utiliser et la responsabilité vous appartiennent : vérifiez, faites certifier et adaptez selon les règles de votre pays et de votre institution. Aucun audit de sécurité externe n'a été réalisé.",
   "RF": "Droits",
-  "RO": "WEN vient en premier, et il n'est pas à nous. @weremeow a publié le poème le 23 décembre 2023. Le 23 janvier 2024, le poème est devenu un NFT sur Solana, et WEN a été créé le même matin."
+  "RO": "WEN vient en premier, et il n'est pas à nous. @weremeow a publié le poème le 23 décembre 2023. Le 23 janvier 2024, le poème est devenu un NFT sur Solana, et WEN a été créé le même matin.",
+  "V1": "Version 1 (PQ-6, 2026-12-21 et 22) : 22 sur 22 refusés sur chacun des deux déploiements, 30 théorèmes. Version 2, verrouillée sur devnet depuis le 2026-12-22 : 42 sur 42 refusés, 77 théorèmes, dont 47 pour la version 2."
  },
  "de": {
   "K": "QWS · das Ergebnis · Solana devnet",
@@ -349,7 +356,8 @@
   "RB0": "Hier anfangen",
   "R6": "Über den Einsatz entscheidest du selbst und trägst die Verantwortung: Prüf es, lass es zertifizieren und pass es an nach den Regeln deines Landes und deiner Institution. Eine Sicherheitsprüfung durch Dritte gab es nicht.",
   "RF": "Rechte",
-  "RO": "WEN kommt zuerst, und es gehört nicht uns. @weremeow veröffentlichte das Gedicht am 23. Dezember 2023. Am 23. Januar 2024 wurde das Gedicht auf Solana zu einem NFT, und am selben Morgen entstand WEN."
+  "RO": "WEN kommt zuerst, und es gehört nicht uns. @weremeow veröffentlichte das Gedicht am 23. Dezember 2023. Am 23. Januar 2024 wurde das Gedicht auf Solana zu einem NFT, und am selben Morgen entstand WEN.",
+  "V1": "Version 1 (PQ-6, 2026-12-21 und 22): 22 von 22 abgelehnt auf jeder der beiden Bereitstellungen, 30 Theoreme. Version 2, seit 2026-12-22 auf devnet gesperrt: 42 von 42 abgelehnt, 77 Theoreme, davon 47 für Version 2."
  },
  "pt": {
   "K": "QWS · o resultado · Solana devnet",
@@ -393,7 +401,8 @@
   "RB0": "Comece aqui",
   "R6": "A decisão de usar e a responsabilidade são suas: verifique, certifique e adapte segundo as regras do seu país e da sua instituição. Não foi feita nenhuma auditoria de segurança externa.",
   "RF": "Direitos",
-  "RO": "WEN vem primeiro, e não é nosso. @weremeow publicou o poema em 23 de dezembro de 2023. Em 23 de janeiro de 2024 o poema tornou-se um NFT na Solana, e na mesma manhã foi criado o WEN."
+  "RO": "WEN vem primeiro, e não é nosso. @weremeow publicou o poema em 23 de dezembro de 2023. Em 23 de janeiro de 2024 o poema tornou-se um NFT na Solana, e na mesma manhã foi criado o WEN.",
+  "V1": "Versão 1 (PQ-6, 2026-12-21 e 22): 22 de 22 recusados em cada uma das duas implantações, 30 teoremas. Versão 2, bloqueada na devnet desde 2026-12-22: 42 de 42 recusados, 77 teoremas, 47 deles da versão 2."
  },
  "pl": {
   "K": "QWS · wynik · Solana devnet",
@@ -437,7 +446,8 @@
   "RB0": "Zacznij tutaj",
   "R6": "O użyciu decydujesz samodzielnie i ponosisz odpowiedzialność: sprawdź, uzyskaj certyfikat i dostosuj według zasad swojego kraju i instytucji. Nie przeprowadzono zewnętrznego audytu bezpieczeństwa.",
   "RF": "Prawa",
-  "RO": "WEN jest pierwszy i nie jest nasz. @weremeow opublikował wiersz 23 grudnia 2023 r. 23 stycznia 2024 r. wiersz stał się NFT na Solanie, a tego samego ranka powstał WEN."
+  "RO": "WEN jest pierwszy i nie jest nasz. @weremeow opublikował wiersz 23 grudnia 2023 r. 23 stycznia 2024 r. wiersz stał się NFT na Solanie, a tego samego ranka powstał WEN.",
+  "V1": "Wersja 1 (PQ-6, 2026-12-21 i 22): 22 z 22 odrzucone w każdym z dwóch wdrożeń, 30 twierdzeń. Wersja 2, zablokowana w devnet od 2026-12-22: 42 z 42 odrzucone, 77 twierdzeń, z czego 47 dla wersji 2."
  },
  "tr": {
   "K": "QWS · sonuç · Solana devnet",
@@ -481,7 +491,8 @@
   "RB0": "Buradan başla",
   "R6": "Kullanma kararı ve sorumluluğu sizindir: ülkenizin ve kurumunuzun kurallarına göre denetleyin, belgelendirin ve uyarlayın. Üçüncü taraf güvenlik denetimi yapılmamıştır.",
   "RF": "Haklar",
-  "RO": "Önce WEN gelir ve o bizim değildir. @weremeow şiiri 23 Aralık 2023'te yayımladı. 23 Ocak 2024'te şiir Solana üzerinde bir NFT oldu ve aynı sabah WEN oluşturuldu."
+  "RO": "Önce WEN gelir ve o bizim değildir. @weremeow şiiri 23 Aralık 2023'te yayımladı. 23 Ocak 2024'te şiir Solana üzerinde bir NFT oldu ve aynı sabah WEN oluşturuldu.",
+  "V1": "Sürüm 1 (PQ-6, 2026-12-21 ve 22): iki dağıtımın her birinde 22'de 22 reddedildi, 30 teorem. Sürüm 2, 2026-12-22'den beri devnet'te kilitli: 42'de 42 reddedildi, 77 teorem, bunların 47'si sürüm 2 için."
  },
  "id": {
   "K": "QWS · hasilnya · Solana devnet",
@@ -525,7 +536,8 @@
   "RB0": "Mulai di sini",
   "R6": "Keputusan memakai dan tanggung jawabnya ada pada Anda: periksa, sertifikasi, dan sesuaikan menurut aturan negara dan lembaga Anda. Belum ada audit keamanan dari pihak ketiga.",
   "RF": "Hak",
-  "RO": "WEN datang lebih dulu, dan itu bukan milik kami. @weremeow menerbitkan puisinya pada 23 Desember 2023. Pada 23 Januari 2024 puisi itu menjadi NFT di Solana, dan pada pagi yang sama WEN dibuat."
+  "RO": "WEN datang lebih dulu, dan itu bukan milik kami. @weremeow menerbitkan puisinya pada 23 Desember 2023. Pada 23 Januari 2024 puisi itu menjadi NFT di Solana, dan pada pagi yang sama WEN dibuat.",
+  "V1": "Versi 1 (PQ-6, 2026-12-21 dan 22): 22 dari 22 ditolak di masing-masing dari dua penerapan, 30 teorema. Versi 2, terkunci di devnet sejak 2026-12-22: 42 dari 42 ditolak, 77 teorema, 47 di antaranya untuk versi 2."
  },
  "vi": {
   "K": "QWS · kết quả · Solana devnet",
@@ -569,7 +581,8 @@
   "RB0": "Bắt đầu tại đây",
   "R6": "Quyết định sử dụng và trách nhiệm thuộc về bạn: hãy kiểm tra, chứng nhận và điều chỉnh theo quy định của nước bạn và tổ chức của bạn. Chưa có kiểm toán bảo mật của bên thứ ba.",
   "RF": "Quyền",
-  "RO": "WEN có trước, và không phải của chúng tôi. @weremeow đăng bài thơ ngày 23 tháng 12 năm 2023. Ngày 23 tháng 1 năm 2024, bài thơ trở thành một NFT trên Solana, và WEN được tạo ra ngay sáng hôm đó."
+  "RO": "WEN có trước, và không phải của chúng tôi. @weremeow đăng bài thơ ngày 23 tháng 12 năm 2023. Ngày 23 tháng 1 năm 2024, bài thơ trở thành một NFT trên Solana, và WEN được tạo ra ngay sáng hôm đó.",
+  "V1": "Phiên bản 1 (PQ-6, 2026-12-21 và 22): 22 trên 22 bị từ chối trên mỗi lần triển khai trong hai lần, 30 định lý. Phiên bản 2, khóa trên devnet từ 2026-12-22: 42 trên 42 bị từ chối, 77 định lý, trong đó 47 cho phiên bản 2."
  },
  "th": {
   "K": "QWS · ผลลัพธ์ · Solana devnet",
@@ -613,7 +626,8 @@
   "RB0": "เริ่มที่นี่",
   "R6": "การตัดสินใจใช้และความรับผิดชอบเป็นของคุณ โปรดตรวจสอบ ขอการรับรอง และปรับใช้ตามกฎของประเทศและสถาบันของคุณ ยังไม่มีการตรวจสอบความปลอดภัยโดยบุคคลที่สาม",
   "RF": "สิทธิ",
-  "RO": "WEN มาก่อน และไม่ใช่ของเรา @weremeow เผยแพร่บทกวีเมื่อวันที่ 23 ธันวาคม 2023 วันที่ 23 มกราคม 2024 บทกวีกลายเป็น NFT บน Solana และ WEN ถูกสร้างขึ้นในเช้าวันเดียวกัน"
+  "RO": "WEN มาก่อน และไม่ใช่ของเรา @weremeow เผยแพร่บทกวีเมื่อวันที่ 23 ธันวาคม 2023 วันที่ 23 มกราคม 2024 บทกวีกลายเป็น NFT บน Solana และ WEN ถูกสร้างขึ้นในเช้าวันเดียวกัน",
+  "V1": "เวอร์ชัน 1 (PQ-6, 2026-12-21 และ 22): ถูกปฏิเสธ 22 จาก 22 ในการติดตั้งแต่ละครั้งจากสองครั้ง ทฤษฎีบท 30 ข้อ เวอร์ชัน 2 ล็อกบน devnet ตั้งแต่ 2026-12-22: ถูกปฏิเสธ 42 จาก 42 ทฤษฎีบท 77 ข้อ ในนั้น 47 ข้อเป็นของเวอร์ชัน 2"
  },
  "hi": {
   "K": "QWS · परिणाम · Solana devnet",
@@ -657,7 +671,8 @@
   "RB0": "यहाँ से शुरू करें",
   "R6": "उपयोग का निर्णय और ज़िम्मेदारी आपकी है: अपने देश और संस्था के नियमों के अनुसार जाँचें, प्रमाणित करवाएँ और अनुकूल बनाएँ। किसी तीसरे पक्ष ने सुरक्षा ऑडिट नहीं किया है।",
   "RF": "अधिकार",
-  "RO": "सबसे पहले WEN है, और वह हमारा नहीं है। @weremeow ने 23 दिसंबर 2023 को कविता प्रकाशित की। 23 जनवरी 2024 को वह कविता Solana पर NFT बनी, और उसी सुबह WEN बनाया गया।"
+  "RO": "सबसे पहले WEN है, और वह हमारा नहीं है। @weremeow ने 23 दिसंबर 2023 को कविता प्रकाशित की। 23 जनवरी 2024 को वह कविता Solana पर NFT बनी, और उसी सुबह WEN बनाया गया।",
+  "V1": "संस्करण 1 (PQ-6, 2026-12-21 और 22): दोनों तैनातियों में से हर एक पर 22 में 22 अस्वीकार, 30 प्रमेय। संस्करण 2, 2026-12-22 से devnet पर लॉक: 42 में 42 अस्वीकार, 77 प्रमेय, जिनमें 47 संस्करण 2 के।"
  },
  "bn": {
   "K": "QWS · ফলাফল · Solana devnet",
@@ -701,7 +716,8 @@
   "RB0": "এখান থেকে শুরু",
   "R6": "ব্যবহারের সিদ্ধান্ত ও দায়িত্ব আপনার: নিজের দেশ ও প্রতিষ্ঠানের নিয়ম মেনে যাচাই করুন, প্রত্যয়ন করান ও মানিয়ে নিন। কোনো তৃতীয় পক্ষের নিরাপত্তা অডিট হয়নি।",
   "RF": "অধিকার",
-  "RO": "সবার আগে WEN, আর সেটি আমাদের নয়। @weremeow ২০২৩ সালের ২৩ ডিসেম্বর কবিতাটি প্রকাশ করেন। ২০২৪ সালের ২৩ জানুয়ারি কবিতাটি Solana-তে একটি NFT হয়, আর সেই সকালেই WEN তৈরি হয়।"
+  "RO": "সবার আগে WEN, আর সেটি আমাদের নয়। @weremeow ২০২৩ সালের ২৩ ডিসেম্বর কবিতাটি প্রকাশ করেন। ২০২৪ সালের ২৩ জানুয়ারি কবিতাটি Solana-তে একটি NFT হয়, আর সেই সকালেই WEN তৈরি হয়।",
+  "V1": "সংস্করণ ১ (PQ-6, 2026-12-21 ও 22): দুটি স্থাপনার প্রতিটিতে ২২-এ ২২ প্রত্যাখ্যাত, ৩০টি উপপাদ্য। সংস্করণ ২, 2026-12-22 থেকে devnet-এ লক করা: ৪২-এ ৪২ প্রত্যাখ্যাত, ৭৭টি উপপাদ্য, যার ৪৭টি সংস্করণ ২-এর।"
  },
  "ar": {
   "K": "QWS · النتيجة · Solana devnet",
@@ -745,7 +761,8 @@
   "RB0": "ابدأ من هنا",
   "R6": "قرار الاستخدام ومسؤوليته عليك: افحصه واعتمده وكيّفه وفق قواعد بلدك ومؤسستك. لم يُجرَ أي تدقيق أمني من طرف ثالث.",
   "RF": "الحقوق",
-  "RO": "يأتي WEN أولاً، وهو ليس لنا. نشر ‎@weremeow القصيدة في 23 ديسمبر 2023. وفي 23 يناير 2024 أصبحت القصيدة رمز NFT على Solana، وأُنشئ WEN في الصباح نفسه."
+  "RO": "يأتي WEN أولاً، وهو ليس لنا. نشر ‎@weremeow القصيدة في 23 ديسمبر 2023. وفي 23 يناير 2024 أصبحت القصيدة رمز NFT على Solana، وأُنشئ WEN في الصباح نفسه.",
+  "V1": "الإصدار 1 (PQ-6، 2026-12-21 و22): رُفض 22 من 22 في كل واحد من النشرين، و30 مبرهنة. الإصدار 2 مقفل على devnet منذ 2026-12-22: رُفض 42 من 42، و77 مبرهنة، منها 47 للإصدار 2."
  },
  "mr": {
   "K": "QWS · निष्कर्ष · Solana devnet",
@@ -789,7 +806,8 @@
   "RB0": "येथून सुरू करा",
   "R6": "वापराचा निर्णय आणि जबाबदारी तुमची आहे: तुमच्या देशाच्या आणि संस्थेच्या नियमांनुसार तपासा, प्रमाणित करून घ्या आणि जुळवून घ्या. त्रयस्थ पक्षाचे सुरक्षा ऑडिट झालेले नाही.",
   "RF": "हक्क",
-  "RO": "आधी WEN आहे, आणि ते आमचे नाही. @weremeow यांनी 23 डिसेंबर 2023 रोजी कविता प्रकाशित केली. 23 जानेवारी 2024 रोजी ती कविता Solana वर NFT झाली, आणि त्याच सकाळी WEN तयार झाले."
+  "RO": "आधी WEN आहे, आणि ते आमचे नाही. @weremeow यांनी 23 डिसेंबर 2023 रोजी कविता प्रकाशित केली. 23 जानेवारी 2024 रोजी ती कविता Solana वर NFT झाली, आणि त्याच सकाळी WEN तयार झाले.",
+  "V1": "आवृत्ती 1 (PQ-6, 2026-12-21 आणि 22): दोन्ही उपयोजनांपैकी प्रत्येकावर 22 पैकी 22 नाकारले, 30 प्रमेये. आवृत्ती 2, 2026-12-22 पासून devnet वर लॉक: 42 पैकी 42 नाकारले, 77 प्रमेये, त्यांपैकी 47 आवृत्ती 2 साठी."
  },
  "te": {
   "K": "QWS · ఫలితం · Solana devnet",
@@ -833,7 +851,8 @@
   "RB0": "ఇక్కడ మొదలుపెట్టండి",
   "R6": "వాడే నిర్ణయం, బాధ్యత మీవే: మీ దేశం, మీ సంస్థ నియమాల ప్రకారం తనిఖీ చేయండి, ధృవీకరణ పొందండి, అనుకూలంగా మార్చుకోండి. మూడవ పక్షం భద్రతా ఆడిట్ జరగలేదు.",
   "RF": "హక్కులు",
-  "RO": "ముందు WEN ఉంది, అది మాది కాదు. @weremeow ఆ కవితను 2023 డిసెంబర్ 23న ప్రచురించారు. 2024 జనవరి 23న ఆ కవిత Solana పై NFT గా మారింది, అదే ఉదయం WEN సృష్టించబడింది."
+  "RO": "ముందు WEN ఉంది, అది మాది కాదు. @weremeow ఆ కవితను 2023 డిసెంబర్ 23న ప్రచురించారు. 2024 జనవరి 23న ఆ కవిత Solana పై NFT గా మారింది, అదే ఉదయం WEN సృష్టించబడింది.",
+  "V1": "వెర్షన్ 1 (PQ-6, 2026-12-21 మరియు 22): రెండు డిప్లాయ్‌మెంట్లలో ప్రతిదానిలో 22కి 22 తిరస్కరించబడ్డాయి, 30 సిద్ధాంతాలు. వెర్షన్ 2, 2026-12-22 నుండి devnet‌లో లాక్ చేయబడింది: 42కి 42 తిరస్కరించబడ్డాయి, 77 సిద్ధాంతాలు, వాటిలో 47 వెర్షన్ 2 కోసం."
  },
  "ta": {
   "K": "QWS · முடிவு · Solana devnet",
@@ -877,7 +896,8 @@
   "RB0": "இங்கே தொடங்குங்கள்",
   "R6": "பயன்படுத்தும் முடிவும் பொறுப்பும் உங்களுடையது: உங்கள் நாடு மற்றும் நிறுவனத்தின் விதிகளின்படி சரிபார்த்து, சான்றிதழ் பெற்று, தகவமைத்துக் கொள்ளுங்கள். மூன்றாம் தரப்பு பாதுகாப்புத் தணிக்கை நடைபெறவில்லை.",
   "RF": "உரிமைகள்",
-  "RO": "முதலில் WEN, அது எங்களுடையது அல்ல. @weremeow 2023 டிசம்பர் 23 அன்று கவிதையை வெளியிட்டார். 2024 ஜனவரி 23 அன்று அந்தக் கவிதை Solana-வில் ஒரு NFT ஆனது; அதே காலையில் WEN உருவாக்கப்பட்டது."
+  "RO": "முதலில் WEN, அது எங்களுடையது அல்ல. @weremeow 2023 டிசம்பர் 23 அன்று கவிதையை வெளியிட்டார். 2024 ஜனவரி 23 அன்று அந்தக் கவிதை Solana-வில் ஒரு NFT ஆனது; அதே காலையில் WEN உருவாக்கப்பட்டது.",
+  "V1": "பதிப்பு 1 (PQ-6, 2026-12-21 மற்றும் 22): இரண்டு நிறுவல்களில் ஒவ்வொன்றிலும் 22-இல் 22 நிராகரிக்கப்பட்டன, 30 தேற்றங்கள். பதிப்பு 2, 2026-12-22 முதல் devnet-இல் பூட்டப்பட்டது: 42-இல் 42 நிராகரிக்கப்பட்டன, 77 தேற்றங்கள், அவற்றில் 47 பதிப்பு 2-க்கு."
  },
  "gu": {
   "K": "QWS · પરિણામ · Solana devnet",
@@ -921,7 +941,8 @@
   "RB0": "અહીંથી શરૂ કરો",
   "R6": "વાપરવાનો નિર્ણય અને જવાબદારી તમારી છે: તમારા દેશ અને સંસ્થાના નિયમો પ્રમાણે ચકાસો, પ્રમાણિત કરાવો અને અનુકૂળ બનાવો. કોઈ ત્રીજા પક્ષનું સુરક્ષા ઑડિટ થયું નથી.",
   "RF": "અધિકારો",
-  "RO": "પહેલાં WEN છે, અને તે અમારું નથી. @weremeow એ 23 ડિસેમ્બર 2023ના રોજ કવિતા પ્રકાશિત કરી. 23 જાન્યુઆરી 2024ના રોજ તે કવિતા Solana પર NFT બની, અને એ જ સવારે WEN બનાવવામાં આવ્યું."
+  "RO": "પહેલાં WEN છે, અને તે અમારું નથી. @weremeow એ 23 ડિસેમ્બર 2023ના રોજ કવિતા પ્રકાશિત કરી. 23 જાન્યુઆરી 2024ના રોજ તે કવિતા Solana પર NFT બની, અને એ જ સવારે WEN બનાવવામાં આવ્યું.",
+  "V1": "આવૃત્તિ 1 (PQ-6, 2026-12-21 અને 22): બંને ડિપ્લોયમેન્ટમાંથી દરેક પર 22 માંથી 22 નકારાયા, 30 પ્રમેયો. આવૃત્તિ 2, 2026-12-22 થી devnet પર લૉક: 42 માંથી 42 નકારાયા, 77 પ્રમેયો, તેમાંથી 47 આવૃત્તિ 2 માટે."
  },
  "pa": {
   "K": "QWS · ਨਤੀਜਾ · Solana devnet",
@@ -965,7 +986,8 @@
   "RB0": "ਇੱਥੋਂ ਸ਼ੁਰੂ ਕਰੋ",
   "R6": "ਵਰਤਣ ਦਾ ਫ਼ੈਸਲਾ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਤੁਹਾਡੀ ਹੈ: ਆਪਣੇ ਦੇਸ਼ ਅਤੇ ਸੰਸਥਾ ਦੇ ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਜਾਂਚੋ, ਪ੍ਰਮਾਣਿਤ ਕਰਵਾਓ ਅਤੇ ਢਾਲੋ। ਕਿਸੇ ਤੀਜੀ ਧਿਰ ਦਾ ਸੁਰੱਖਿਆ ਆਡਿਟ ਨਹੀਂ ਹੋਇਆ।",
   "RF": "ਅਧਿਕਾਰ",
-  "RO": "ਪਹਿਲਾਂ WEN ਹੈ, ਅਤੇ ਇਹ ਸਾਡਾ ਨਹੀਂ ਹੈ। @weremeow ਨੇ 23 ਦਸੰਬਰ 2023 ਨੂੰ ਕਵਿਤਾ ਪ੍ਰਕਾਸ਼ਿਤ ਕੀਤੀ। 23 ਜਨਵਰੀ 2024 ਨੂੰ ਉਹ ਕਵਿਤਾ Solana ਉੱਤੇ NFT ਬਣੀ, ਅਤੇ ਉਸੇ ਸਵੇਰ WEN ਬਣਾਇਆ ਗਿਆ।"
+  "RO": "ਪਹਿਲਾਂ WEN ਹੈ, ਅਤੇ ਇਹ ਸਾਡਾ ਨਹੀਂ ਹੈ। @weremeow ਨੇ 23 ਦਸੰਬਰ 2023 ਨੂੰ ਕਵਿਤਾ ਪ੍ਰਕਾਸ਼ਿਤ ਕੀਤੀ। 23 ਜਨਵਰੀ 2024 ਨੂੰ ਉਹ ਕਵਿਤਾ Solana ਉੱਤੇ NFT ਬਣੀ, ਅਤੇ ਉਸੇ ਸਵੇਰ WEN ਬਣਾਇਆ ਗਿਆ।",
+  "V1": "ਸੰਸਕਰਣ 1 (PQ-6, 2026-12-21 ਅਤੇ 22): ਦੋਵਾਂ ਤੈਨਾਤੀਆਂ ਵਿੱਚੋਂ ਹਰ ਇੱਕ ਉੱਤੇ 22 ਵਿੱਚੋਂ 22 ਰੱਦ, 30 ਪ੍ਰਮੇਯ। ਸੰਸਕਰਣ 2, 2026-12-22 ਤੋਂ devnet ਉੱਤੇ ਲੌਕ: 42 ਵਿੱਚੋਂ 42 ਰੱਦ, 77 ਪ੍ਰਮੇਯ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ 47 ਸੰਸਕਰਣ 2 ਦੇ।"
  },
  "sw": {
   "K": "QWS · matokeo · Solana devnet",
@@ -1009,7 +1031,8 @@
   "RB0": "Anza hapa",
   "R6": "Uamuzi wa kuitumia na wajibu ni wako: kagua, pata uthibitisho na urekebishe kwa kanuni za nchi yako na taasisi yako. Hakuna ukaguzi wa usalama uliofanywa na mtu wa tatu.",
   "RF": "Haki",
-  "RO": "WEN ilitangulia, na si yetu. @weremeow alichapisha shairi tarehe 23 Desemba 2023. Tarehe 23 Januari 2024 shairi likawa NFT kwenye Solana, na asubuhi hiyohiyo WEN ikaundwa."
+  "RO": "WEN ilitangulia, na si yetu. @weremeow alichapisha shairi tarehe 23 Desemba 2023. Tarehe 23 Januari 2024 shairi likawa NFT kwenye Solana, na asubuhi hiyohiyo WEN ikaundwa.",
+  "V1": "Toleo la 1 (PQ-6, 2026-12-21 na 22): 22 kati ya 22 yalikataliwa katika kila moja ya usambazaji mbili, nadharia 30. Toleo la 2, limefungwa kwenye devnet tangu 2026-12-22: 42 kati ya 42 yalikataliwa, nadharia 77, 47 kati yake kwa toleo la 2."
  },
  "tl": {
   "K": "QWS · ang resulta · Solana devnet",
@@ -1053,7 +1076,8 @@
   "RB0": "Magsimula rito",
   "R6": "Ikaw ang nagpapasya sa paggamit at ikaw ang may pananagutan: suriin, ipasertipika at iakma ayon sa mga tuntunin ng iyong bansa at institusyon. Wala pang security audit mula sa ikatlong panig.",
   "RF": "Mga karapatan",
-  "RO": "Nauna ang WEN, at hindi ito sa amin. Inilathala ni @weremeow ang tula noong Disyembre 23, 2023. Noong Enero 23, 2024 naging NFT sa Solana ang tula, at nilikha ang WEN nang umaga ring iyon."
+  "RO": "Nauna ang WEN, at hindi ito sa amin. Inilathala ni @weremeow ang tula noong Disyembre 23, 2023. Noong Enero 23, 2024 naging NFT sa Solana ang tula, at nilikha ang WEN nang umaga ring iyon.",
+  "V1": "Bersyon 1 (PQ-6, 2026-12-21 at 22): 22 sa 22 ang tinanggihan sa bawat isa sa dalawang deployment, 30 teorema. Bersyon 2, naka-lock sa devnet mula 2026-12-22: 42 sa 42 ang tinanggihan, 77 teorema, 47 dito para sa bersyon 2."
  },
  "ha": {
   "K": "QWS · sakamako · Solana devnet",
@@ -1097,7 +1121,8 @@
   "RB0": "Fara a nan",
   "R6": "Kai ne ke yanke shawarar amfani da shi kuma alhakin yana kanka: ka duba, ka nemi takardar shaida, ka daidaita bisa dokokin ƙasarka da cibiyarka. Ba a yi binciken tsaro daga waje ba.",
   "RF": "Haƙƙoƙi",
-  "RO": "WEN shi ne na farko, kuma ba namu ba ne. @weremeow ya wallafa waƙar ranar 23 ga Disamba 2023. Ranar 23 ga Janairu 2024 waƙar ta zama NFT a Solana, kuma a wannan safiyar aka ƙirƙiri WEN."
+  "RO": "WEN shi ne na farko, kuma ba namu ba ne. @weremeow ya wallafa waƙar ranar 23 ga Disamba 2023. Ranar 23 ga Janairu 2024 waƙar ta zama NFT a Solana, kuma a wannan safiyar aka ƙirƙiri WEN.",
+  "V1": "Siga ta 1 (PQ-6, 2026-12-21 da 22): an ƙi 22 cikin 22 a kowane ɗaya daga cikin turawa biyu, ka'idoji 30. Siga ta 2, an kulle ta a devnet tun 2026-12-22: an ƙi 42 cikin 42, ka'idoji 77, 47 daga cikinsu na siga ta 2."
  },
  "jv": {
   "K": "QWS · asilé · Solana devnet",
@@ -1141,6 +1166,7 @@
   "RB0": "Miwiti ing kene",
   "R6": "Keputusan nggunakake lan tanggung jawabe ana ing panjenengan: priksanen, golekna sertifikasi, lan cocogna karo aturan negara lan lembaga panjenengan. Durung ana audit keamanan saka pihak katelu.",
   "RF": "Hak",
-  "RO": "WEN luwih dhisik, lan dudu duwèké awaké dhéwé. @weremeow nerbitaké puisi iku tanggal 23 Dhésèmber 2023. Tanggal 23 Januari 2024 puisi iku dadi NFT ing Solana, lan ésuk iku uga WEN digawé."
+  "RO": "WEN luwih dhisik, lan dudu duwèké awaké dhéwé. @weremeow nerbitaké puisi iku tanggal 23 Dhésèmber 2023. Tanggal 23 Januari 2024 puisi iku dadi NFT ing Solana, lan ésuk iku uga WEN digawé.",
+  "V1": "Versi 1 (PQ-6, 2026-12-21 lan 22): 22 saka 22 ditolak ing saben saka rong penyebaran, 30 téoréma. Versi 2, dikunci ing devnet wiwit 2026-12-22: 42 saka 42 ditolak, 77 téoréma, 47 ing antarané kanggo versi 2."
  }
 }
