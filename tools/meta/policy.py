@@ -7,7 +7,7 @@
 The copy says first where the original is; relative links of the original become links to the Almanac.
 On December 21, 2026 a copy was put here by hand, and two days later it missed four sections of the original.
 """
-import os, re, sys, urllib.request
+import os, re, sys, time, urllib.error, urllib.request
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 ALM = 'https://wen-watt.github.io/'
@@ -23,8 +23,16 @@ def copy(text):
 
 def read(src):
     if src.startswith('http'):
-        with urllib.request.urlopen(src, timeout=30) as r:
-            return r.read().decode('utf-8')
+        # a busy server is not a changed policy: try again, and say plainly if the original could not be read
+        for wait in (0, 10, 30, 60):
+            time.sleep(wait)
+            try:
+                with urllib.request.urlopen(src, timeout=30) as r:
+                    return r.read().decode('utf-8')
+            except (urllib.error.URLError, TimeoutError) as e:
+                last = e
+        print(f'the original could not be read ({last}); nothing was compared')
+        sys.exit(2)
     return open(src, encoding='utf-8').read()
 
 

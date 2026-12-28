@@ -1,5 +1,6 @@
 # AI-POLICY.md here is a copy of the original on the Wen Almanac. This check fails when the copy falls behind:
 # then run  python3 tools/meta/policy.py PATH/TO/wen-watt.github.io/AI-POLICY.md  and commit.
+# Exit 1 = the copy is behind; exit 2 = the original could not be read (nothing compared).
 name: AI policy is the original
 on:
   pull_request:
@@ -16,4 +17,11 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
-      - run: python3 tools/meta/policy.py --check https://raw.githubusercontent.com/wen-watt/wen-watt.github.io/main/AI-POLICY.md
+      # the original is read by git from the Wen Almanac, not from the raw file server (it answered 503 on 2026-12-26 and 27)
+      - uses: actions/checkout@v5
+        with:
+          repository: wen-watt/wen-watt.github.io
+          path: original
+          sparse-checkout: AI-POLICY.md
+          sparse-checkout-cone-mode: false
+      - run: python3 tools/meta/policy.py --check original/AI-POLICY.md
