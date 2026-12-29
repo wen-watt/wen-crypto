@@ -44,7 +44,7 @@ After a change run `node tools/meta/dates.mjs`, last of all. It gives a page a n
 ## Status
 
 A community project, not the official Wen site — the official site is https://wenwencoin.com/. Educational content, not financial advice.
-Corrections are welcome through the issue tracker of the almanac: https://github.com/wen-watt/wen-watt.github.io/issues (for QWS itself: https://github.com/wen-watt/qws/issues/new/choose). GitHub tells the maintainers, and the answer stays in the open.
+Corrections are welcome through the issue tracker of the almanac: https://github.com/wen-watt/wen-watt.github.io/issues (for QWS itself: https://github.com/wen-watt/qws/issues/new/choose). Questions about the WEN token itself go to its official account on X: https://x.com/wenwencoin. GitHub tells the maintainers, and the answer stays in the open.
 
 
 ## Rights of QWS on this gateway
