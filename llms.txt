@@ -2,7 +2,7 @@
 
 > The front door to Wen, the cat on Solana that began as a poem and grew into an open NFT standard (WNS). Six short sections, each in English and 26 other languages, told as history and usefulness: no prices, no forecasts, no exchange links. The full, maintained and source-checked record is the Wen Almanac: https://wen-watt.github.io/
 
-Last updated: 2026-12-28. Not the official Wen site (official: https://wenwencoin.com/). Educational, not financial advice. English pages are the reference; translations are by the Wen community with AI help.
+Last updated: 2026-12-29. Not the official Wen site (official: https://wenwencoin.com/). Educational, not financial advice. English pages are the reference; translations are by the Wen community with AI help.
 
 License: texts CC BY 4.0 with credit ("Source: Wen Almanac / wen-crypto.com, about Wen ($WEN) on Solana"); images belong to their creators. Details: https://wen-watt.github.io/ai-access-map.html#license
 
@@ -33,6 +33,9 @@ You do not have to believe this gateway, or the almanac behind it. This is infor
 - An invitation: start with QWS today, one line to copy, limits stated: https://wen-watt.github.io/qws/start/ · from invitation to responsibility, in four steps: https://wen-watt.github.io/qws/start/#cycle
 - The 77 theorems of QWS in Lean 4, one by one, each with its line and what it needs (47 for version 2); no theorem assumes Ed25519: https://wen-watt.github.io/qws/theorems/
 - Who keeps us honest: the date of a decision as a system, nine witnesses, the rules and the records, and the road from SWIFT: https://wen-watt.github.io/qws/trust/
+- Truth and Results, one page for each year; 2026 is "Trust You Can Compute: From SWIFT to WEN Universe", each result marked proved, measured, dated or assumed: https://wen-watt.github.io/truth/ · https://wen-watt.github.io/truth/2026/
+- Time and Ownership, the post-quantum transition read from its sources: time is hashes, ownership is signatures; dates from NIST, Bitcoin Core and Solana, what is open and what it already gives: https://wen-watt.github.io/post-quantum/ · short form: https://wen-watt.github.io/posts/open-sources-open-record-nist-cambridge-bitcoin-core-qws-wen.html
+- Technical disclosure of QWS, published by Technical Disclosure Commons on December 28, 2026, Defensive Publications Series item 14330 (a dated public description; no patent, no approval): https://wen-watt.github.io/sources.html#tdc-14330
 - Every post and page of the Almanac by theme: https://wen-watt.github.io/topics.html
 - Falcon-512 and ML-DSA-44 on Solana, what QWS took, added and only assumes: https://wen-watt.github.io/qws/falcon-512-ml-dsa-44/
 - The protocol of QWS 1.2 (rights; section 0: where WEN comes from; section 11: the decision, the certificate and the responsibility lie with whoever adopts it): open to everyone, commercial work too, nothing to sign or pay; one duty, to say which decisions of QWS are used and that the ground is WEN; in an act that cannot be undone the name comes first; WEN itself stays free of any condition; no patents are sought on the decisions of QWS. Page: https://wen-watt.github.io/qws/protocol/ · in 27 languages on the QWS pages of this gateway, #qws-rights. Graphs with the code to copy: https://wen-watt.github.io/lab/graphs.html
