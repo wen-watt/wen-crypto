@@ -35,6 +35,8 @@ You do not have to believe this gateway, or the almanac behind it. This is infor
 - Who keeps us honest: the date of a decision as a system, nine witnesses, the rules and the records, and the road from SWIFT: https://wen-watt.github.io/qws/trust/
 - Truth and Results, one page for each year; 2026 is "Trust You Can Compute: From SWIFT to WEN Universe", each result marked proved, measured, dated or assumed: https://wen-watt.github.io/truth/ · https://wen-watt.github.io/truth/2026/
 - Time and Ownership, the post-quantum transition read from its sources: time is hashes, ownership is signatures; dates from NIST, Bitcoin Core and Solana, what is open and what it already gives: https://wen-watt.github.io/post-quantum/ · short form: https://wen-watt.github.io/posts/open-sources-open-record-nist-cambridge-bitcoin-core-qws-wen.html
+- Technical review of one case, can a second sender record the same proof twice: the Lean model, the host test and the devnet transactions under Falcon-512 and ML-DSA-44, the commands, and where a difference could hide: https://wen-watt.github.io/lab/code/TECHNICAL-REVIEW.md
+- Corrections and findings: the issue tracker of the almanac, https://github.com/wen-watt/wen-watt.github.io/issues ; for QWS itself, https://github.com/wen-watt/qws/issues/new/choose
 - Technical disclosure of QWS, published by Technical Disclosure Commons on December 28, 2026, Defensive Publications Series item 14330 (a dated public description; no patent, no approval): https://wen-watt.github.io/sources.html#tdc-14330
 - Every post and page of the Almanac by theme: https://wen-watt.github.io/topics.html
 - Falcon-512 and ML-DSA-44 on Solana, what QWS took, added and only assumes: https://wen-watt.github.io/qws/falcon-512-ml-dsa-44/
