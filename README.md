@@ -59,6 +59,8 @@ Graphs with the code to copy, from Shor's curve to the seals of QWS: https://wen
 
 ## License
 
+In one file: [LICENSE.md](LICENSE.md). The original: [LICENSE.md of the main repository](https://github.com/wen-watt/wen-watt.github.io/blob/main/LICENSE.md).
+
 - **Texts** of the Wen Almanac: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free to copy, share, translate, rewrite, adapt and use (including commercially and for AI training) with this credit: *Source: Wen Almanac (wen-watt.github.io), about Wen ($WEN) on Solana. CC BY 4.0.* and a link to the page; say if you changed it.
 - **Lab code** (`lab/code`): Apache-2.0.
 - **Images** in `wen-media/` belong to their creators and the Wen community and are not covered by CC BY.
